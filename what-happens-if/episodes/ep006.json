@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "flow",
+  "videoTitle": "What If You Jumped Into a Hole Through the Earth?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.75,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "HOLE THROUGH THE EARTH?!",
+      "highlightText": "THE EARTH?!",
+      "narration": "A giant hole cuts straight through Earth. Standing in Madrid, you jump right in while your dog watches.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot jumps into a deep stone-rimmed dirt pit in a dusk Madrid park while a golden dog watches from above."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "A giant hole cuts straight through Earth.",
+          "visualPurpose": "Introduce the impossible Earth-spanning tunnel and Madrid dusk setting immediately on Frame 1.",
+          "layout": "hook-title",
+          "onScreenText": "HOLE THROUGH EARTH?!",
+          "visualIdea": "Cute white-headed stick-figure cartoon mascot with cyan wristband stands excited at the stone edge of a huge mysterious circular dirt pit in a dusk city park while a cute cartoon golden puppy sits beside the pit looking down.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Character leans eagerly over the stone rim pointing into the deep glowing pit while the golden puppy watches.",
+          "cameraDirection": "Vertical dusk wide-medium framing keeping upper 24% dark twilight sky calm behind headline.",
+          "transitionToNext": "Mascot leaps joyfully feet-first into the pit.",
+          "hudTelemetry": {
+            "eyebrow": "YOU JUMP IN",
+            "valueFrom": 1.8,
+            "valueTo": 0,
+            "unit": "s",
+            "decimals": 1,
+            "locationLabel": "MADRID, SPAIN",
+            "contextLabel": "OTHER END · NEW ZEALAND",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0,
+            "radarProgressTo": 0
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "pit",
+                "syncToText": "giant hole",
+                "motion": "lean over stone pit rim pointing excitedly downward",
+                "intensity": 1.1
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-01-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, expressive eyes, black stick torso and legs, white gloved hands, and small cyan wristband facing three-quarters toward camera. The mascot peers down in amazed excitement at the giant dark circular dirt pit rimmed with gray stones in the dusk Madrid park, gesturing toward the abyss while the cute golden cartoon puppy tilts its head curiously on the stone rim. Keep upper twilight sky uncluttered, smooth 24fps cartoon motion, zero jump cuts, no text or numbers."
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "Standing in Madrid, you jump right in while your dog watches.",
+          "visualPurpose": "Show the mascot actually jumping in while the golden dog watches from above.",
+          "layout": "hook-title",
+          "onScreenText": "JUMPING IN!",
+          "visualIdea": "Our round white-headed cartoon mascot with cyan wristband drops cheerfully feet-first down the dirt pit with white-gloved arms raised in playful surprise, looking up toward the circular opening where the cute golden cartoon puppy peers over the rim against the dusk sky.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character plunges downward into the dirt shaft looking upward at the dog peering from the rim.",
+          "cameraDirection": "Vertical tracking shot falling smoothly alongside the mascot looking slightly up toward the hole rim.",
+          "transitionToNext": "Shaft darkens into bare deep rock with rushing airless speed lines.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 34,
+            "valueTo": 77,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DEPTH 23 M",
+            "contextLabel": "TOPSOIL · 16 °C",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0,
+            "radarProgressTo": 0.03
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump",
+                "target": "pit",
+                "syncToText": "you jump",
+                "motion": "joyful leap downward into vertical shaft waving up",
+                "intensity": 1.2
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-01-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold black ink outlines, white gloved hands, and cyan wristband facing three-quarters upward toward the camera. The mascot drops rapidly feet-first down the vertical dirt tunnel with playful startled eyes and waving white-gloved hands as brown soil and small rocks streak upward past it, while far above at the shrinking bright dusk circle of sky, the cute cartoon golden puppy peers straight down over the rim. Smooth continuous vertical drop, zero jump cuts, no text or numbers."
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Free Fall",
+      "layout": "stat-counter",
+      "kicker": "EARTH CRUST",
+      "headline": "NO AIR TO SLOW DOWN",
+      "highlightText": "NO AIR",
+      "narration": "No air means nothing slows you down. Seconds later, you smash twelve kilometers deep!",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 165,
+        "statTo": 2176,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot rockets through Earth's deep rocky crust with rushing speed streaks and flying boulders."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "No air means nothing slows you down. Seconds later, you smash twelve kilometers deep!",
+          "visualPurpose": "Show vacuum free-fall acceleration deeper than any borehole ever drilled.",
+          "layout": "stat-counter",
+          "onScreenText": "12 KM DEEP!",
+          "visualIdea": "Round white-headed cartoon mascot with cyan wristband streaks rapidly downward through a deep charcoal-gray rocky subterranean tunnel surrounded by dramatic crisp white cartoon speed lines and tumbling angular rock chunks.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character rockets feet-first in a stream of speed streaks holding onto its round white head in astonishment.",
+          "cameraDirection": "Vertical dynamic tracking shot keeping upper dark cavern calm behind headline and mascot crisp in mid-lower frame.",
+          "transitionToNext": "Tunnel rock warms into glowing molten amber walls.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 165,
+            "valueTo": 2176,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DEPTH 19 KM",
+            "contextLabel": "CRUST · 301 °C",
+            "badgeLabel": "TIME-LAPSE 19x",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.03,
+            "radarProgressTo": 0.14
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "tunnel",
+                "syncToText": "twelve kilometers",
+                "motion": "wind-swept hypersonic plummet bracing head",
+                "intensity": 1.2
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-02-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold dark ink outlines, black stick torso and legs, white gloved hands, and cyan wristband clearly facing camera in three-quarter front view. The mascot rockets swiftly downward through the dark rocky cavern shaft as crisp white speed lines and rocky boulders streak upward along the tunnel walls; mascot braces its round head with wide amazed eyes. Dark clean rock gloom near top border, smooth 24fps motion, no text or numbers."
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Mantle",
+      "layout": "warning-alert",
+      "kicker": "EXTREME HEAT",
+      "headline": "WALLS GLOW AT 2,000°C!",
+      "highlightText": "2,000°C!",
+      "narration": "Then the tunnel walls start glowing orange! You blast through solid mantle rock burning at two thousand degrees!",
+      "characterPose": "exhausted",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": 3668,
+        "statTo": 15782,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot rockets past blazing orange glowing magma fissures in Earth's mantle."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "Then the tunnel walls start glowing orange! You blast through solid mantle rock burning at two thousand degrees!",
+          "visualPurpose": "Escalate danger and visual temperature inside the solid glowing mantle.",
+          "layout": "warning-alert",
+          "onScreenText": "MANTLE · 2,000°C!",
+          "visualIdea": "Round white-headed cartoon mascot with cyan wristband plunges rapidly down a blazing burnt-orange cracked rock tunnel glowing with molten amber magma veins, mascot gasping with comic wide eyes and waving arms.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character reacts comically to extreme glowing heat walls while rocketing downward.",
+          "cameraDirection": "High-energy vertical tracking shot centered on the brightly lit mascot inside glowing orange shaft.",
+          "transitionToNext": "Orange solid mantle melts into swirling liquid iron.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 3668,
+            "valueTo": 15782,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DEPTH 1,069 KM",
+            "contextLabel": "LOWER MANTLE · 2,230 °C",
+            "badgeLabel": "TIME-LAPSE 99x",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.14,
+            "radarProgressTo": 0.3
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "magma",
+                "syncToText": "two thousand degrees",
+                "motion": "comical wide-eyed shock fanning face from orange glow",
+                "intensity": 1.3
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-03-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold black ink outlines, white gloves, and cyan wristband facing forward toward camera. The mascot plunges furiously downward inside an intensely glowing burnt-orange rock shaft streaked with bright molten gold lines rushing upward at extreme speed; warm amber rim light illuminates the white head while mascot flaps its white-gloved hands in playful wide-eyed astonishment. Clean darker ember shadow at top border, smooth fluid animation, no text or numbers."
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Core",
+      "layout": "stat-counter",
+      "kicker": "PLANETARY CORE",
+      "headline": "28,460 KM/H TOP SPEED!",
+      "highlightText": "28,460 KM/H",
+      "narration": "Next lies an ocean of liquid iron. At Earth's blinding core, you hit top speed—faster than the Space Station!",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": 25863,
+        "statTo": 28460,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot zooms past golden liquid iron outer core into the blinding pale gold inner core center."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "Next lies an ocean of liquid iron.",
+          "visualPurpose": "Visualize the Outer Core ocean of swirling liquid iron.",
+          "layout": "stat-counter",
+          "onScreenText": "LIQUID IRON OCEAN",
+          "visualIdea": "Round white-headed cartoon mascot with cyan wristband zooms past swirling glowing golden molten waves of liquid iron forming the tunnel walls, protected inside a thin shimmering cyan aura bubble as mascot points in wonder.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points enthusiastically at the glowing liquid iron walls whirling past.",
+          "cameraDirection": "Vertical dynamic tracking shot with deep bronze-amber top vignette and golden swirls below.",
+          "transitionToNext": "Golden liquid iron erupts into blinding star-bright white inner core.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 15782,
+            "valueTo": 25863,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DEPTH 3,723 KM",
+            "contextLabel": "OUTER CORE · 4,180 °C",
+            "badgeLabel": "TIME-LAPSE 67x",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.3,
+            "radarProgressTo": 0.44
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "liquid_iron",
+                "syncToText": "liquid iron",
+                "motion": "point eagerly at glowing swirling golden liquid iron walls",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-04-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold dark outlines, white gloves, and cyan wristband facing three-quarters toward camera inside a subtle glowing cyan protective force bubble. Glowing molten gold and orange liquid iron ripples rush vertically upward past the tunnel sides as the mascot points excitedly toward the shimmering golden metal waves with wide curious eyes. Keep top border cleanly darkened behind title area, smooth 24fps animation, no text or numbers."
+        },
+        {
+          "shotId": "scene-04-shot-02",
+          "narrationSegment": "At Earth's blinding core, you hit top speed—faster than the Space Station!",
+          "visualPurpose": "Deliver the peak speed climax at Earth's 5,280°C inner core.",
+          "layout": "warning-alert",
+          "onScreenText": "FASTER THAN THE ISS!",
+          "visualIdea": "Round white-headed cartoon mascot with cyan wristband blasts through the blazing pale-gold and white star-bright center chamber of Earth's inner core as dramatic shockwave light rays burst outward around the mascot.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character stretches arms wide in cosmic awe as hypersonic shock rings pulse around its glowing white body.",
+          "cameraDirection": "Dramatic center-weighted vertical climax shot with glowing amber-darkened upper ceiling fade.",
+          "transitionToNext": "Camera flips upward as gravity begins pulling mascot back.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 28350,
+            "valueTo": 28460,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "CENTER · 6,348 KM",
+            "contextLabel": "INNER CORE · 5,280 °C",
+            "badgeLabel": "REAL TIME · > ISS",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.44,
+            "radarProgressTo": 0.52
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump_back",
+                "target": "core",
+                "syncToText": "top speed",
+                "motion": "weightless hypersonic burst spreading arms wide in shock",
+                "intensity": 1.3
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-04-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold dark ink outlines, black stick torso and legs, white gloved hands, and cyan wristband clearly visible facing camera. Blinding pale gold and glowing cream-white core light rays streak radially around the mascot as subtle cartoon shockwave rings ripple outward at peak hypersonic velocity; mascot's mouth drops open with thrilled shocked eyes. Deep darker bronze vignette along top 24% edge, smooth fluid motion, no text or numbers."
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Ascent",
+      "layout": "timeline-flow",
+      "kicker": "GRAVITY REVERSES",
+      "headline": "GRAVITY PULLS YOU BACK!",
+      "highlightText": "PULLS YOU BACK!",
+      "narration": "Beyond the center, gravity pulls backward, slowing you toward a tiny dot of daylight!",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": 27444,
+        "statTo": 8466,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot zooms upright toward a shrinking warm-to-cool tunnel exit showing a pinpoint of bright blue New Zealand daylight far above."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "Beyond the center, gravity pulls backward, slowing you toward a tiny dot of daylight!",
+          "visualPurpose": "Show deceleration during the return climb from outer core toward daylight.",
+          "layout": "timeline-flow",
+          "onScreenText": "A LIGHT ABOVE!",
+          "visualIdea": "Round white-headed cartoon mascot with cyan wristband shoots smoothly upward head-first through the cooling charcoal rock tunnel while glancing eagerly upward at a glowing blue pinpoint of daylight sky expanding far above the shaft.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character rockets upward glancing eagerly toward the bright blue sky opening overhead.",
+          "cameraDirection": "Low-angle vertical upward shot keeping upper edges dark cavern frame around distant sky dot.",
+          "transitionToNext": "Distant sky opens wide into bright New Zealand meadows.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 27444,
+            "valueTo": 8466,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "TO SURFACE 253 KM",
+            "contextLabel": "UPPER MANTLE · 1,180 °C",
+            "badgeLabel": "TIME-LAPSE 190x",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.52,
+            "radarProgressTo": 0.9
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "daylight",
+                "syncToText": "daylight",
+                "motion": "soar upward gazing excitedly toward expanding blue sky circle",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-05-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold ink outlines, white gloved hands, and cyan wristband facing three-quarters toward camera while soaring upward inside a deep dark slate-rock cavern shaft. Subtle golden ember glow fades beneath while a bright crisp circle of sunlit blue sky expands ahead far above the mascot as speed lines soften gently; mascot smiles hopefully raising one hand upward. Keep outer upper border dark slate rock, smooth 24fps animation, no text or numbers."
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "chapter": "Surface Stop",
+      "layout": "outro-twist",
+      "kicker": "NEW ZEALAND · 42 MIN",
+      "headline": "GRAB THE EDGE!",
+      "highlightText": "THE EDGE!",
+      "narration": "Forty-two minutes after jumping, you stop right at New Zealand ground level. Grab the edge!",
+      "characterPose": "bracing",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 33,
+        "statTo": 0,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot pops out at ground level in sunny New Zealand green hills with fluffy sheep and grabs the rim."
+      },
+      "shots": [
+        {
+          "shotId": "scene-06-shot-01",
+          "narrationSegment": "Forty-two minutes after jumping, you stop right at New Zealand ground level. Grab the edge!",
+          "visualPurpose": "Deliver the iconic 42-minute zero-speed punchline as mascot grabs the grassy rim surrounded by sheep.",
+          "layout": "outro-twist",
+          "onScreenText": "42 MINUTES · 0 KM/H!",
+          "visualIdea": "Lush sunny New Zealand green rolling hills with fluffy white cartoon sheep with cute black faces grazing in front of blue snow-capped mountains; our round white-headed cartoon mascot with cyan wristband hovers up gently right to ground level at the circular stone pit rim and grabs the grassy edge with both white-gloved hands smiling brightly in triumphant relief.",
+          "characterPose": "bracing",
+          "characterEmotion": "happy",
+          "characterAction": "Character floats gently to a complete stop right at rim height and grabs the stone edge safely while sheep watch.",
+          "cameraDirection": "Crisp sunny vertical medium shot with calm deep blue upper sky behind headline and bright meadow foreground.",
+          "transitionToNext": "Hold cleanly for seamless loop.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 33,
+            "valueTo": 0,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "NEW ZEALAND · SURFACE",
+            "contextLabel": "42 MIN 11 S AFTER JUMP",
+            "badgeLabel": "ZERO SPEED · GRAB RIM!",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.9,
+            "radarProgressTo": 1
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "grab",
+                "target": "pit_rim",
+                "syncToText": "Grab the edge",
+                "motion": "reach out both white-gloved hands grabbing the stone pit rim with relieved grin",
+                "intensity": 1.2
+              }
+            ]
+          },
+          "shotImage": "shots/ep006/scene-06-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing smoothly from the exact start frame: Keep the exact round white-headed stick-figure cartoon mascot with bold dark ink outlines, white gloved hands, and cyan wristband facing three-quarters toward camera. On bright lush green New Zealand rolling hills with fluffy white cartoon sheep and distant snow-capped mountains under a clean blue sky, the mascot rises gently to a gentle hover-stop right at the circular stone pit opening and happily grabs onto the mossy rim with both white-gloved hands as a nearby fluffy sheep blinks in curiosity. Smooth gentle camera settle, clean top blue sky, no text or numbers."
+        }
+      ]
+    }
+  ]
+}

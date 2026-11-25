@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "rig",
+  "videoTitle": "What If Gravity Stopped for 5 Seconds?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.45,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "ZERO CREDITS · LIVE RIG SHORT",
+      "headline": "GRAVITY STOPS FOR 5 SECONDS",
+      "highlightText": "5 SECONDS",
+      "narration": "What if gravity vanished for five seconds? Every loose thing around you lifts instantly off the floor.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot braces and floats upward off grassy ground."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "What if gravity vanished for five seconds?",
+          "visualPurpose": "Immediate physical hook as mascot floats off grass.",
+          "layout": "hook-title",
+          "onScreenText": "ZERO GRAVITY",
+          "visualIdea": "Mascot jumps in surprise as downward gravity disappears.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot jumps upward startled when gravity turns off.",
+          "cameraDirection": "9:16 center vertical stage",
+          "transitionToNext": "Float higher watching objects lift.",
+          "worldEvents": [
+            {
+              "id": "ev-g0",
+              "type": "number_counter",
+              "target": "gravity",
+              "syncToText": "five seconds",
+              "fromValue": 9.8,
+              "toValue": 0,
+              "unit": "m/s^2",
+              "label": "EARTH GRAVITY"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {"x": 0.5, "y": 0, "facing": "right", "posture": "standing"},
+            "actions": [
+              {
+                "type": "jump",
+                "target": null,
+                "syncToText": "vanished",
+                "motion": "Mascot pops off ground in shock as gravity vanishes.",
+                "intensity": 1.25
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "Every loose thing around you lifts instantly off the floor.",
+          "visualPurpose": "Mascot tracks floating objects rising around it.",
+          "layout": "narrator-explain",
+          "onScreenText": "LOOSE OBJECTS RISE",
+          "visualIdea": "Mascot reaches and tracks rising ball overhead.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot tracks floating objects rising upward.",
+          "cameraDirection": "9:16 center vertical tracking",
+          "transitionToNext": "Cut to tangential spin speed.",
+          "worldEvents": [
+            {
+              "id": "ev-obj",
+              "type": "object_move",
+              "target": "apple",
+              "syncToText": "lifts instantly",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "FLOATING"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {"x": 0.5, "y": 0, "facing": "right", "posture": "standing"},
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "apple",
+                "syncToText": "lifts instantly",
+                "motion": "Mascot gazes upward tracking floating prop.",
+                "intensity": 1.1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Sideways Drift",
+      "layout": "stat-counter",
+      "kicker": "INERTIA KICKS IN",
+      "headline": "EARTH SPINS UNDER YOUR FEET",
+      "highlightText": "SPINS",
+      "narration": "Earth keeps rotating at over sixteen hundred kilometers an hour while you drift sideways at rocket speed.",
+      "characterPose": "running",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 0,
+        "statTo": 1670,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Speed counter climbs as mascot waves and runs in air."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Earth keeps rotating at over sixteen hundred kilometers an hour while you drift sideways at rocket speed.",
+          "visualPurpose": "Mascot runs wildly mid-air as ground rotates below.",
+          "layout": "stat-counter",
+          "onScreenText": "1,670 KM/H SPIN",
+          "visualIdea": "Mascot paddles legs mid-air looking sideways at spinning planet.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot runs mid-air chasing spinning horizon.",
+          "cameraDirection": "9:16 dynamic vertical",
+          "transitionToNext": "Five-second countdown finishes.",
+          "worldEvents": [
+            {
+              "id": "ev-spin",
+              "type": "number_counter",
+              "target": "spin",
+              "syncToText": "sixteen hundred",
+              "fromValue": 0,
+              "toValue": 1670,
+              "unit": "km/h",
+              "label": "EARTH SPIN"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {"x": 0.45, "y": 0, "facing": "right", "posture": "standing"},
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "drift sideways",
+                "motion": "Mascot sprints rapidly across frame matching sideways speed.",
+                "intensity": 1.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "The Snap Back",
+      "layout": "warning-alert",
+      "kicker": "SECOND FIVE",
+      "headline": "GRAVITY SLAMS BACK ON",
+      "highlightText": "SLAMS BACK",
+      "narration": "At second five, gravity switches right back on, pulling buildings, oceans, and you straight down hard.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot braces and recoils on hard ground landing."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "At second five, gravity switches right back on, pulling buildings, oceans, and you straight down hard.",
+          "visualPurpose": "Mascot recoils hard as gravity snaps back.",
+          "layout": "warning-alert",
+          "onScreenText": "9.8 M/S^2 RETURNS",
+          "visualIdea": "Mascot braces with wide eyes recoiling on sudden drop.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot recoils and crouches gripping ground as gravity returns.",
+          "cameraDirection": "9:16 impact shake",
+          "transitionToNext": "Dust settles on dizzy mascot.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {"x": 0.5, "y": 0, "facing": "right", "posture": "standing"},
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "straight down",
+                "motion": "Mascot recoils cleanly on sudden gravity slam.",
+                "intensity": 1.3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Twist",
+      "layout": "outro-twist",
+      "kicker": "SURVIVAL CHECK",
+      "headline": "FIVE SECONDS SEEMS SHORT...",
+      "highlightText": "SEEMS SHORT",
+      "narration": "Five seconds sounds tiny, until you realize oceans and rooftops just dropped from orbit height—subscribe for more!",
+      "characterPose": "exhausted",
+      "characterEmotion": "tired",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot rubs eyes and waves goodbye."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "Five seconds sounds tiny, until you realize oceans and rooftops just dropped from orbit height—subscribe for more!",
+          "visualPurpose": "Mascot rubs eyes dizzy then waves to viewers.",
+          "layout": "outro-twist",
+          "onScreenText": "5 SECONDS IS ENOUGH",
+          "visualIdea": "Mascot shakes head dizzy then waves cheerfully.",
+          "characterPose": "exhausted",
+          "characterEmotion": "tired",
+          "characterAction": "Mascot rubs eyes then waves cheerfully.",
+          "cameraDirection": "9:16 centered outro",
+          "transitionToNext": "End.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {"x": 0.5, "y": 0, "facing": "right", "posture": "standing"},
+            "actions": [
+              {
+                "type": "rub_eyes",
+                "target": null,
+                "syncToText": "sounds tiny",
+                "motion": "Mascot rubs eyes recovering from shock.",
+                "intensity": 1.0
+              },
+              {
+                "type": "wave",
+                "target": null,
+                "syncToText": "subscribe",
+                "motion": "Mascot waves happily to camera.",
+                "intensity": 1.0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

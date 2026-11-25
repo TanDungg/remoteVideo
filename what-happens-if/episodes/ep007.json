@@ -1,0 +1,3215 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "flow",
+  "videoTitle": "What If You Sped Up and Couldn't Stop?",
+  "aspectRatio": "16:9",
+  "targetMinutes": 8.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "You Can't Slow Down",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "YOU SPED UP AND COULDN'T STOP?",
+      "highlightText": "COULDN'T STOP?",
+      "narration": "Something goes wrong inside your legs on an ordinary morning jog, and suddenly you start speeding up—and no matter what you try, you cannot slow down. You slam your heels into the pavement trying desperately to brake, yet every single stride doubles your pace down your quiet neighborhood street.",
+      "characterPose": "running",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot jogging in sunny suburb suddenly accelerates uncontrollably."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "Something goes wrong inside your legs on an ordinary morning jog, and suddenly you start speeding up—and no matter what you try, you cannot slow down.",
+          "visualPurpose": "Immediate Frame-1 premise hook as normal jog accelerates uncontrollably.",
+          "layout": "hook-title",
+          "onScreenText": "YOU CAN'T SLOW DOWN!",
+          "visualIdea": "Cute round white-headed cartoon mascot with single cyan wristband jogging along a sunny tree-lined suburban sidewalk suddenly gasps in wide-eyed shock as its black stick legs start pumping rapidly on their own with cyan motion sparks at its feet.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot gasps in shock as legs pump faster automatically.",
+          "cameraDirection": "Wide 16:9 side-front tracking shot along suburban sidewalk leaving top corners darker twilight blue.",
+          "transitionToNext": "Mascot panics trying to brake.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 12,
+            "valueTo": 48,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "YOUR STREET",
+            "contextLabel": "ACCELERATION LOCKED ON",
+            "nextLabel": "NEXT · CITY TRAFFIC · 80 KM/H",
+            "badgeLabel": "CANNOT BRAKE",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0,
+            "radarProgressTo": 0.02,
+            "secondaryEyebrow": "YOUR TIME · 00:10",
+            "secondaryValueFrom": 1,
+            "secondaryValueTo": 10,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "start speeding up",
+                "motion": "Mascot gasps in shock as legs pump faster automatically.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-01-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot tries to plant its heels to slow down on the suburban sidewalk, but its legs pump faster automatically with wide startled eyes and waving white-gloved hands as houses blur behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-01-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "You slam your heels into the pavement trying desperately to brake, yet every single stride doubles your pace down your quiet neighborhood street.",
+          "visualPurpose": "Escalate panic as feet turn into a cartoon blur on the home street.",
+          "layout": "hook-title",
+          "onScreenText": "FASTER EVERY SECOND!",
+          "visualIdea": "Mascot leans backward clutching its round white head while its black stick legs spin in a rapid blurred cartoon dash past a shocked mailbox and parked cars.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot leans back bracing head as legs blur down street.",
+          "cameraDirection": "16:9 low-angle tracking shot moving backward ahead of accelerating mascot.",
+          "transitionToNext": "Cut onto busy street overtaking cars.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 48,
+            "valueTo": 92,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "YOUR STREET",
+            "contextLabel": "FASTER THAN CITY CARS",
+            "nextLabel": "NEXT · BUS & TAXI · 180 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.02,
+            "radarProgressTo": 0.04,
+            "secondaryEyebrow": "YOUR TIME · 00:20",
+            "secondaryValueFrom": 11,
+            "secondaryValueTo": 20,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "doubles your pace",
+                "motion": "Mascot leans back bracing head as legs blur down street.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-01-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot leans backward bracing its round head with both white-gloved hands as its legs blur down the road kicking up white dust swirls past parked cars. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-01-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Your Street",
+      "layout": "stat-counter",
+      "kicker": "NEIGHBORHOOD RUSH",
+      "headline": "OUTRUNNING YOUR OWN STREET",
+      "highlightText": "OWN STREET",
+      "narration": "Within seconds you blow straight past morning commuters on your own street, leaving cyclists and drivers staring open-mouthed behind you in complete confusion. Streetlights smear into solid ribbons of gold as you weave around a bright red city bus at nearly two hundred kilometers an hour.",
+      "characterPose": "running",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot sprints past commuters and weaving bicycles."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Within seconds you blow straight past morning commuters on your own street, leaving cyclists and drivers staring open-mouthed behind you in complete confusion.",
+          "visualPurpose": "Mascot sprints faster than neighborhood sedans and cyclists.",
+          "layout": "stat-counter",
+          "onScreenText": "PASSING NEIGHBORHOOD TRAFFIC",
+          "visualIdea": "Mascot with cyan wristband sprints rapidly alongside a surprised cartoon sedan and cyclist blurring backward under evening trees and streetlamps.",
+          "characterPose": "running",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot darts cleanly past blurry suburban traffic.",
+          "cameraDirection": "16:9 sweeping side tracking shot showing street and traffic.",
+          "transitionToNext": "Overtake city bus at downtown avenue.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 92,
+            "valueTo": 165,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "CITY AVENUE",
+            "contextLabel": "SUBURBAN TRAFFIC PASSED",
+            "nextLabel": "NEXT · EXPRESS BUS · 240 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.04,
+            "radarProgressTo": 0.06,
+            "secondaryEyebrow": "YOUR TIME · 00:30",
+            "secondaryValueFrom": 21,
+            "secondaryValueTo": 30,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "morning commuters",
+                "motion": "Mascot darts cleanly past blurry suburban traffic.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-02-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot sprints past a red sedan and yellow taxi on the avenue, glancing sideways in amazement as streetlamps streak smoothly backward. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-02-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-02-shot-02",
+          "narrationSegment": "Streetlights smear into solid ribbons of gold as you weave around a bright red city bus at nearly two hundred kilometers an hour.",
+          "visualPurpose": "Show speed intensifying past heavy urban vehicles.",
+          "layout": "stat-counter",
+          "onScreenText": "200 KM/H THROUGH TOWN!",
+          "visualIdea": "Mascot zooms forward past a giant red cartoon city bus with glowing golden speed streaks along the asphalt avenue under an evening indigo sky.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot surges past giant city bus with glowing wind lines.",
+          "cameraDirection": "16:9 dynamic angled tracking shot with dark upper indigo sky.",
+          "transitionToNext": "Hit sports car pace onto open road.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 165,
+            "valueTo": 245,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DOWNTOWN CORRIDOR",
+            "contextLabel": "EXPRESS BUS OUTRUN",
+            "nextLabel": "NEXT · SUPERCAR · 300 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.06,
+            "radarProgressTo": 0.08,
+            "secondaryEyebrow": "YOUR TIME · 00:40",
+            "secondaryValueFrom": 31,
+            "secondaryValueTo": 40,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "city bus",
+                "motion": "Mascot surges past giant city bus with glowing wind lines.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-02-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot leans sharply forward sprinting past the towering red city bus as golden streetlight ribbons smear past and fierce wind gusts curl off its head. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-02-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Your Street",
+      "layout": "timeline-flow",
+      "kicker": "300 KM/H+",
+      "headline": "FASTER THAN ANY SUPERCAR",
+      "highlightText": "SUPERCAR",
+      "narration": "Even a roaring red supercar pressing flat to the floor vanishes in your rearview dust the instant you cross three hundred kilometers an hour. Leaving the city behind, wind slams against your chest like a rushing waterfall, yet your feet keep biting cleanly into open asphalt.",
+      "characterPose": "running",
+      "characterEmotion": "happy",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot leaves supercars far behind onto the open expressway."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "Even a roaring red supercar pressing flat to the floor vanishes in your rearview dust the instant you cross three hundred kilometers an hour.",
+          "visualPurpose": "Reach 320 km/h supercar speeds.",
+          "layout": "timeline-flow",
+          "onScreenText": "300 KM/H · SUPERCAR PASSED",
+          "visualIdea": "Mascot streaks triumphantly ahead of a sleek red cartoon sports car kicking up cyan wind vortices along a wide twilight expressway.",
+          "characterPose": "running",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot rockets past red supercar with thrilled wide eyes.",
+          "cameraDirection": "16:9 front-three-quarter tracking view down open expressway.",
+          "transitionToNext": "Exit city onto wide desert highway.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 245,
+            "valueTo": 325,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "EXPRESSWAY EXIT",
+            "contextLabel": "SUPERCAR PACE SURPASSED",
+            "nextLabel": "NEXT · BULLET TRAIN · 320 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.08,
+            "radarProgressTo": 0.1,
+            "secondaryEyebrow": "YOUR TIME · 00:50",
+            "secondaryValueFrom": 41,
+            "secondaryValueTo": 50,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "roaring red supercar",
+                "motion": "Mascot rockets past red supercar with thrilled wide eyes.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-03-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot pumps its white-gloved arms forward overtaking the red sports car in bright wind swirls as the open expressway stretches infinitely ahead. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-03-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-03-shot-02",
+          "narrationSegment": "Leaving the city behind, wind slams against your chest like a rushing waterfall, yet your feet keep biting cleanly into open asphalt.",
+          "visualPurpose": "Transition cleanly from urban streets to wide high-speed highway.",
+          "layout": "narrator-explain",
+          "onScreenText": "ONTO THE OPEN HIGHWAY",
+          "visualIdea": "Mascot sprints smoothly down a wide empty dusk highway lined with glowing wind streaks framing the horizon.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot leans low slicing through fierce aerodynamic wind streams.",
+          "cameraDirection": "16:9 wide open dusk highway composition.",
+          "transitionToNext": "Catch high-speed bullet train alongside tracks.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 325,
+            "valueTo": 410,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "OPEN HIGHWAY",
+            "contextLabel": "AERODYNAMIC DRAG BUILDING",
+            "nextLabel": "NEXT · BULLET TRAIN · 450 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.1,
+            "radarProgressTo": 0.11,
+            "secondaryEyebrow": "YOUR TIME · 01:00",
+            "secondaryValueFrom": 51,
+            "secondaryValueTo": 60,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "rushing waterfall",
+                "motion": "Mascot leans low slicing through fierce aerodynamic wind streams.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-03-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot tucks forward slicing rapidly through dense wind lines across the wide empty dusk highway with focused wide eyes. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-03-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Highway",
+      "layout": "timeline-flow",
+      "kicker": "HIGH SPEED",
+      "headline": "OUTRUNNING TRAINS AND JETS",
+      "highlightText": "TRAINS AND JETS",
+      "narration": "Beside the open highway, you catch a gleaming white bullet train gliding down elevated rails and breeze right past every carriage. Next you outrun a commercial passenger jetliner cruising across the sky above, shattering nine hundred kilometers an hour at ground level. Air molecules pile up invisibly right in front of your face, crushing together into a trembling invisible wall ready to explode.",
+      "characterPose": "pointing",
+      "characterEmotion": "shocked",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot overtakes bullet train and commercial airliner."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "Beside the open highway, you catch a gleaming white bullet train gliding down elevated rails and breeze right past every carriage.",
+          "visualPurpose": "Overtake a high-speed bullet train.",
+          "layout": "timeline-flow",
+          "onScreenText": "PASSING A BULLET TRAIN!",
+          "visualIdea": "Mascot races rapidly alongside an elevated sleek white high-speed cartoon bullet train curving beside the highway, pointing back in surprise.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot points excitedly at the bullet train while passing it.",
+          "cameraDirection": "Wide 16:9 highway and elevated rail vista.",
+          "transitionToNext": "Look upward at commercial jetliner.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 410,
+            "valueTo": 620,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "HIGHWAY CORRIDOR",
+            "contextLabel": "BULLET TRAIN OUTRUN",
+            "nextLabel": "NEXT · AIRLINER · 900 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.11,
+            "radarProgressTo": 0.13,
+            "secondaryEyebrow": "YOUR TIME · 01:10",
+            "secondaryValueFrom": 61,
+            "secondaryValueTo": 70,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "bullet train",
+                "motion": "Mascot points excitedly at the bullet train while passing it.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-04-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot streaks down the highway pointing in delighted disbelief toward the white bullet train dropping cleanly behind on parallel elevated rails. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-04-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-04-shot-02",
+          "narrationSegment": "Next you outrun a commercial passenger jetliner cruising across the sky above, shattering nine hundred kilometers an hour at ground level.",
+          "visualPurpose": "Surpass commercial airliner cruise velocity (~900 km/h).",
+          "layout": "stat-counter",
+          "onScreenText": "900 KM/H · JETLINER PACE!",
+          "visualIdea": "Mascot sprints across an open desert highway glancing up as a white commercial cartoon airplane falls behind in the upper dusk sky.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot gazes upward overtaking a commercial airplane overhead.",
+          "cameraDirection": "Low-angle 16:9 wide shot framing mascot below and airplane above.",
+          "transitionToNext": "Sound pressure wall forms ahead.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 620,
+            "valueTo": 980,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "DESERT EXPRESSWAY",
+            "contextLabel": "JETLINER SPEED EXCEEDED",
+            "nextLabel": "NEXT · SOUND BARRIER · 1,235 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.13,
+            "radarProgressTo": 0.15,
+            "secondaryEyebrow": "YOUR TIME · 01:20",
+            "secondaryValueFrom": 71,
+            "secondaryValueTo": 80,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "passenger jetliner",
+                "motion": "Mascot gazes upward overtaking a commercial airplane overhead.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-04-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot races across the desert highway glancing upward at the commercial airliner dropping behind in the twilight sky while fierce wind trails whip past its round head. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-04-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-04-shot-03",
+          "narrationSegment": "Air molecules pile up invisibly right in front of your face, crushing together into a trembling invisible wall ready to explode.",
+          "visualPurpose": "Build compression tension right before Mach 1 sonic boom.",
+          "layout": "warning-alert",
+          "onScreenText": "APPROACHING MACH 1!",
+          "visualIdea": "Mascot leans hard into swirling white-cyan compressed air shock ripples stacking tightly around its front silhouette on a trembling road.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot pushes hard against compressed air ripples.",
+          "cameraDirection": "Tight dynamic 16:9 medium shot capturing compressed shock ripples.",
+          "transitionToNext": "Sonic boom vapor cone explodes.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 980,
+            "valueTo": 1230,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "SONIC THRESHOLD",
+            "contextLabel": "AIR COMPRESSION PEAK",
+            "nextLabel": "NEXT · MACH 1 · 1,235 KM/H",
+            "badgeLabel": "COMPRESSION WARNING",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.15,
+            "radarProgressTo": 0.16,
+            "secondaryEyebrow": "YOUR TIME · 01:30",
+            "secondaryValueFrom": 81,
+            "secondaryValueTo": 90,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "trembling invisible wall",
+                "motion": "Mascot pushes hard against compressed air ripples.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-04-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot braces both white-gloved arms forward pushing against thick shimmering white air compression waves forming right in front of its white head. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-04-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Faster Than Sound",
+      "layout": "warning-alert",
+      "kicker": "SONIC BOOM · 1,235 KM/H",
+      "headline": "FASTER THAN YOUR OWN SOUND!",
+      "highlightText": "OWN SOUND!",
+      "narration": "At one thousand two hundred thirty-five kilometers an hour, a booming white vapor cone erupts around your shoulders—you just outran sound itself. Ahead of you lies eerie silence, because every shout or thunderous footstep you make gets trapped inside a conical wake trailing strictly behind you. Every second that ticks past doubles the pressure wave behind you, rattling distant city windows miles away while your own footsteps glide smoothly forward.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot breaks the sound barrier at 1,235 km/h with a dramatic vapor cone."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "At one thousand two hundred thirty-five kilometers an hour, a booming white vapor cone erupts around your shoulders—you just outran sound itself.",
+          "visualPurpose": "Iconic Mach 1 Prandtl-Glauert vapor cone explosion.",
+          "layout": "warning-alert",
+          "onScreenText": "MACH 1 · 1,235 KM/H!",
+          "visualIdea": "Dramatic white-cyan aerodynamic Mach 1 vapor cone ring explodes cleanly behind the startled mascot blasting forward over desert asphalt.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot covers both ears in amazed shock as Mach 1 vapor cone erupts.",
+          "cameraDirection": "16:9 dramatic shot centered on mascot bursting through white vapor cone.",
+          "transitionToNext": "Mascot glances back into eerie supersonic silence.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 1230,
+            "valueTo": 1680,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "MACH 1.4 · SUPERSONIC",
+            "contextLabel": "SOUND TRAVELS AT 1,235 KM/H",
+            "nextLabel": "NEXT · MACH 3 · 3,700 KM/H",
+            "badgeLabel": "SONIC BOOM!",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.16,
+            "radarProgressTo": 0.18,
+            "secondaryEyebrow": "YOUR TIME · 01:40",
+            "secondaryValueFrom": 91,
+            "secondaryValueTo": 100,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "outran sound itself",
+                "motion": "Mascot covers both ears in amazed shock as Mach 1 vapor cone erupts.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-05-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: A dramatic white Mach 1 condensation cone explodes around the mascot as it bursts forward covering both ears with white-gloved hands in wide-eyed shock. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-05-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-05-shot-02",
+          "narrationSegment": "Ahead of you lies eerie silence, because every shout or thunderous footstep you make gets trapped inside a conical wake trailing strictly behind you.",
+          "visualPurpose": "Explain why supersonic travel is dead silent in front.",
+          "layout": "narrator-explain",
+          "onScreenText": "TRAPPED BEHIND YOUR WAKE",
+          "visualIdea": "Mascot looks back over its shoulder pointing at glowing concentric cyan sound ripples trailing behind it in a neat V-wake across the desert.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot glances back pointing at trailing concentric sound rings.",
+          "cameraDirection": "16:9 profile shot contrasting silent clear front vs rippled wake behind.",
+          "transitionToNext": "Asphalt tears apart behind supersonic feet.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 1680,
+            "valueTo": 3200,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "MACH 2.6 · SUPERSONIC",
+            "contextLabel": "SILENCE AHEAD · ROAR BEHIND",
+            "nextLabel": "NEXT · MACH 6 · 7,400 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.18,
+            "radarProgressTo": 0.2,
+            "secondaryEyebrow": "YOUR TIME · 01:50",
+            "secondaryValueFrom": 101,
+            "secondaryValueTo": 110,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": "conical wake",
+                "motion": "Mascot glances back pointing at trailing concentric sound rings.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-05-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot glances back over its shoulder pointing toward glowing cyan sound rings stretching behind it in a V-shaped wake while ahead stays crystal still. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-05-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-05-shot-03",
+          "narrationSegment": "Every second that ticks past doubles the pressure wave behind you, rattling distant city windows miles away while your own footsteps glide smoothly forward.",
+          "visualPurpose": "Reinforce supersonic shockwave scale behind mascot.",
+          "layout": "stat-counter",
+          "onScreenText": "DOUBLE MACH SHOCKWAVE!",
+          "visualIdea": "Mascot dashes effortlessly forward over desert plains while huge white-blue conical pressure waves fan wide across a distant city skyline horizon far behind.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot sprints cleanly ahead of massive expanding Mach wave cone.",
+          "cameraDirection": "16:9 panoramic shot contrasting small city skyline behind expanding Mach cone.",
+          "transitionToNext": "Asphalt cracks beneath hypersonic pace.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 2600,
+            "valueTo": 3600,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "MACH 2.9 · SUPERSONIC",
+            "contextLabel": "CONICAL SHOCKWAVE EXPANDING",
+            "nextLabel": "NEXT · HYPERSONIC · 6,000 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.19,
+            "radarProgressTo": 0.2,
+            "secondaryEyebrow": "YOUR TIME · 01:58",
+            "secondaryValueFrom": 111,
+            "secondaryValueTo": 120,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "pressure wave",
+                "motion": "Mascot sprints cleanly ahead of massive expanding Mach wave cone.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-05-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot sprints smoothly forward across open plains while a giant white conical pressure wave trails wide toward the tiny distant city skyline behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-05-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "chapter": "Faster Than Sound",
+      "layout": "stat-counter",
+      "kicker": "HYPERSONIC · MACH 6+",
+      "headline": "SHATTERING CONTINENTS BEHIND",
+      "highlightText": "CONTINENTS",
+      "narration": "Each footstep slams violent shockwaves downward, shattering asphalt highways into tumbling rubble trails miles behind your flying heels. Towns, forests, and winding rivers merge into smooth emerald ribbons below as your pace climbs cleanly toward eight thousand kilometers an hour.",
+      "characterPose": "running",
+      "characterEmotion": "shocked",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Road fractures behind mascot; countryside dissolves into pure streak lines."
+      },
+      "shots": [
+        {
+          "shotId": "scene-06-shot-01",
+          "narrationSegment": "Each footstep slams violent shockwaves downward, shattering asphalt highways into tumbling rubble trails miles behind your flying heels.",
+          "visualPurpose": "Show ground shockwave destruction trail.",
+          "layout": "warning-alert",
+          "onScreenText": "GROUND SHOCKWAVES",
+          "visualIdea": "Mascot bounds lightly forward above a cracked highway while dramatic glowing cracks and tumbling asphalt chunks erupt strictly behind its feet.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot sprints lightly forward while asphalt shatters behind.",
+          "cameraDirection": "16:9 low-angle tracking view capturing fractured wake behind mascot.",
+          "transitionToNext": "Valleys smear into pure color ribbons.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 3200,
+            "valueTo": 5800,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "MACH 4.7 · SUPERSONIC",
+            "contextLabel": "SEISMIC FOOTSTEP SHOCKWAVES",
+            "nextLabel": "NEXT · MOUNTAINS · 10,000 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.2,
+            "radarProgressTo": 0.22,
+            "secondaryEyebrow": "YOUR TIME · 02:00",
+            "secondaryValueFrom": 111,
+            "secondaryValueTo": 120,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "tumbling rubble",
+                "motion": "Mascot sprints lightly forward while asphalt shatters behind.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-06-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot leaps swiftly forward with startled eyes as bright jagged cracks split the dark road behind its black stick feet. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-06-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-06-shot-02",
+          "narrationSegment": "Towns, forests, and winding rivers merge into smooth emerald ribbons below as your pace climbs cleanly toward eight thousand kilometers an hour.",
+          "visualPurpose": "Transition landscapes into pure high-speed smears.",
+          "layout": "stat-counter",
+          "onScreenText": "8,000 KM/H · LANDSCAPES BLUR",
+          "visualIdea": "Mascot streaks across blurred sweeping green valleys and shimmering blue rivers below while wind plasma sparks glow softly around its cyan wristband.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot skims across blurred green valleys at hypersonic velocity.",
+          "cameraDirection": "16:9 panoramic wide tracking view over smeared valleys.",
+          "transitionToNext": "Snowy alpine mountains enter frame.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 5800,
+            "valueTo": 8800,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "MACH 7.1 · HYPERSONIC",
+            "contextLabel": "CROSSING WHOLE REGIONS",
+            "nextLabel": "NEXT · MOUNTAIN RANGES",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.22,
+            "radarProgressTo": 0.24,
+            "secondaryEyebrow": "YOUR TIME · 02:10",
+            "secondaryValueFrom": 121,
+            "secondaryValueTo": 130,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "run",
+                "target": null,
+                "syncToText": "emerald ribbons",
+                "motion": "Mascot skims across blurred green valleys at hypersonic velocity.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-06-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot glides forward over fast-streaking emerald valleys and shimmering river ribbons bracing its white head with amazed eyes. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-06-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "chapter": "The Mountains",
+      "layout": "timeline-flow",
+      "kicker": "PLANETARY SCALE",
+      "headline": "OVER THE MOUNTAINS",
+      "highlightText": "MOUNTAINS",
+      "narration": "Jagged snow-capped mountain ranges surge onto the horizon and disappear completely behind you in barely two seconds flat. Looking far ahead, you realize the flat world itself is bending downward—and furious friction turns the sky around you blazing orange.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot crosses snowy mountain chains and watches Earth curve."
+      },
+      "shots": [
+        {
+          "shotId": "scene-07-shot-01",
+          "narrationSegment": "Jagged snow-capped mountain ranges surge onto the horizon and disappear completely behind you in barely two seconds flat.",
+          "visualPurpose": "Cross alpine chains in seconds.",
+          "layout": "timeline-flow",
+          "onScreenText": "MOUNTAINS IN TWO SECONDS!",
+          "visualIdea": "Mascot leaps gracefully through crisp high-altitude clouds straight past jagged snow-capped cartoon alpine mountain peaks under a deep cobalt dusk sky.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot soars effortlessly past snowy mountain ridges.",
+          "cameraDirection": "16:9 majestic aerial alpine vista keeping upper sky deep dark blue.",
+          "transitionToNext": "Curved Earth horizon becomes obvious.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 8800,
+            "valueTo": 16000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "ALPINE CROSSING",
+            "contextLabel": "MACH 13 · HYPERSONIC",
+            "nextLabel": "NEXT · ORBITAL VELOCITY · 28,000 KM/H",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.24,
+            "radarProgressTo": 0.26,
+            "secondaryEyebrow": "YOUR TIME · 02:20",
+            "secondaryValueFrom": 131,
+            "secondaryValueTo": 140,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump",
+                "target": null,
+                "syncToText": "two seconds",
+                "motion": "Mascot soars effortlessly past snowy mountain ridges.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-07-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot arcs swiftly forward through puffy mountain clouds past sharp snowy peaks streaming backward underneath. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-07-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-07-shot-02",
+          "narrationSegment": "Looking far ahead, you realize the flat world itself is bending downward—and furious friction turns the sky around you blazing orange.",
+          "visualPurpose": "See Earth curve + atmospheric plasma ignition.",
+          "layout": "warning-alert",
+          "onScreenText": "HORIZON CURVES · AIR BURNS!",
+          "visualIdea": "Inside a glowing cyan protective bubble high over curving clouds, mascot points downward at Earth curving blue horizon as orange plasma flames whip past.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot points at curved Earth rim amid orange plasma glow.",
+          "cameraDirection": "High-altitude 16:9 stratospheric view with glowing plasma rims.",
+          "transitionToNext": "Lift off the ground at orbital speed.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 16000,
+            "valueTo": 27800,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "UPPER ATMOSPHERE",
+            "contextLabel": "ATMOSPHERIC PLASMA HEATING",
+            "nextLabel": "NEXT · ORBIT · 28,000 KM/H",
+            "badgeLabel": "PLASMA SHEATH ACTIVE",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.26,
+            "radarProgressTo": 0.3,
+            "secondaryEyebrow": "YOUR TIME · 02:30",
+            "secondaryValueFrom": 141,
+            "secondaryValueTo": 150,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "blazing orange",
+                "motion": "Mascot points at curved Earth rim amid orange plasma glow.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-07-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Inside a glowing cyan shield bubble, the mascot points eagerly down toward Earth curving horizon as orange atmospheric plasma trails whip cleanly behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-07-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "chapter": "Off The Ground",
+      "layout": "stat-counter",
+      "kicker": "28,000 – 40,000 KM/H",
+      "headline": "THE GROUND DROPS AWAY!",
+      "highlightText": "DROPS AWAY!",
+      "narration": "Staying in orbit takes about twenty-eight thousand kilometers an hour—and right here, Earth drops neatly away beneath your flying feet. Breaking free from Earth gravity completely requires roughly forty thousand kilometers an hour, and you punch straight through that limit into open space. Out in silent vacuum with zero drag, your speed climbs past one hundred thousand kilometers an hour toward the gleaming Moon ahead.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot hits 28,000 km/h orbital velocity then breaks free at 40,000 km/h."
+      },
+      "shots": [
+        {
+          "shotId": "scene-08-shot-01",
+          "narrationSegment": "Staying in orbit takes about twenty-eight thousand kilometers an hour—and right here, Earth drops neatly away beneath your flying feet.",
+          "visualPurpose": "Deliver 28,000 km/h orbital velocity lift-off milestone.",
+          "layout": "stat-counter",
+          "onScreenText": "ORBIT · 28,000 KM/H!",
+          "visualIdea": "Mascot floats weightlessly in starry low Earth orbit throwing both white-gloved arms wide in astonished joy above Earth glowing blue curve.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot lifts weightlessly off Earth curve in amazed joy.",
+          "cameraDirection": "Wide 16:9 orbital space vista with pitch-black upper corners.",
+          "transitionToNext": "Exceed 40,000 km/h escape velocity.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 28000,
+            "valueTo": 36000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "LOW EARTH ORBIT",
+            "contextLabel": "STAYING IN ORBIT ~28,000 KM/H",
+            "nextLabel": "NEXT · ESCAPE EARTH · 40,000 KM/H",
+            "badgeLabel": "THE GROUND DROPS AWAY",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.3,
+            "radarProgressTo": 0.34,
+            "secondaryEyebrow": "YOUR TIME · 02:40",
+            "secondaryValueFrom": 151,
+            "secondaryValueTo": 160,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump",
+                "target": null,
+                "syncToText": "drops neatly away",
+                "motion": "Mascot lifts weightlessly off Earth curve in amazed joy.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-08-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot floats cleanly above Earth glowing blue horizon in low orbit waving both white-gloved hands excitedly in zero gravity. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-08-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-08-shot-02",
+          "narrationSegment": "Breaking free from Earth gravity completely requires roughly forty thousand kilometers an hour, and you punch straight through that limit into open space.",
+          "visualPurpose": "Reach 40,000 km/h Earth escape velocity.",
+          "layout": "warning-alert",
+          "onScreenText": "ESCAPE VELOCITY · 40,000 KM/H",
+          "visualIdea": "Mascot rockets outward like a bright cyan-ringed comet away from Earth sunlit blue marble surrounded by crisp twinkling stars.",
+          "characterPose": "running",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot rockets free from Earth gravity into deep space.",
+          "cameraDirection": "16:9 deep space wide pull-away from shrinking Earth.",
+          "transitionToNext": "Cruise zero-friction cislunar space toward Moon.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 36000,
+            "valueTo": 68000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "EARTH ESCAPE VELOCITY",
+            "contextLabel": "LEAVING EARTH ~40,000 KM/H",
+            "nextLabel": "NEXT · THE MOON · 384,400 KM",
+            "badgeLabel": "GRAVITY ESCAPED",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.34,
+            "radarProgressTo": 0.38,
+            "secondaryEyebrow": "YOUR TIME · 02:50",
+            "secondaryValueFrom": 161,
+            "secondaryValueTo": 170,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump_back",
+                "target": null,
+                "syncToText": "forty thousand",
+                "motion": "Mascot rockets free from Earth gravity into deep space.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-08-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Wrapped in bright cyan trails, the mascot rockets outward into pitch-black starlit space while blue Earth shrinks smaller behind it. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-08-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-08-shot-03",
+          "narrationSegment": "Out in silent vacuum with zero drag, your speed climbs past one hundred thousand kilometers an hour toward the gleaming Moon ahead.",
+          "visualPurpose": "Cross cislunar void toward the Moon.",
+          "layout": "stat-counter",
+          "onScreenText": "NO AIR · PURE ACCELERATION",
+          "visualIdea": "Mascot glides horizontally pointing eagerly ahead toward a bright pale cratered Moon floating cleanly in crisp starry darkness.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points excitedly toward the approaching Moon.",
+          "cameraDirection": "16:9 cosmic horizon framing Earth behind and Moon ahead.",
+          "transitionToNext": "Approach Moon closely.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 68000,
+            "valueTo": 185000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "CISLUNAR SPACE",
+            "contextLabel": "DISTANCE · 384,400 KM TO MOON",
+            "nextLabel": "NEXT · LUNAR FLYBY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.38,
+            "radarProgressTo": 0.42,
+            "secondaryEyebrow": "YOUR TIME · 03:00",
+            "secondaryValueFrom": 171,
+            "secondaryValueTo": 180,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "gleaming Moon",
+                "motion": "Mascot points excitedly toward the approaching Moon.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-08-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Gliding smoothly through crisp stars, the mascot points eagerly toward the bright pale cratered Moon swelling ahead. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-08-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "chapter": "The Moon",
+      "layout": "timeline-flow",
+      "kicker": "384,400 KM OUT",
+      "headline": "PAST THE MOON IN 15 SECONDS",
+      "highlightText": "THE MOON",
+      "narration": "You pass the entire three-hundred-eighty-four-thousand-kilometer gap to the Moon in fifteen seconds, waving happily at its huge gray craters. Leaving the Moon like a pebble behind, you rocket across interplanetary space past Venus and Mars at millions of kilometers an hour. Looking backward over your shoulder, Earth and its Moon look like two tiny blue and silver marbles floating close together in endless velvet darkness.",
+      "characterPose": "pointing",
+      "characterEmotion": "happy",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot flies cleanly past the Moon 15 seconds into deep space."
+      },
+      "shots": [
+        {
+          "shotId": "scene-09-shot-01",
+          "narrationSegment": "You pass the entire three-hundred-eighty-four-thousand-kilometer gap to the Moon in fifteen seconds, waving happily at its huge gray craters.",
+          "visualPurpose": "Deliver exact 384,400 km / 15-second Moon flyby landmark.",
+          "layout": "timeline-flow",
+          "onScreenText": "THE MOON · 384,400 KM!",
+          "visualIdea": "Mascot waves cheerfully with its white-gloved cyan-wristbanded hand flashing right past the giant detailed sunlit cratered gray curve of the Moon.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot waves happily flying past sunlit gray lunar craters.",
+          "cameraDirection": "16:9 sweeping lunar flyby keeping top corners deep pitch black.",
+          "transitionToNext": "Streak past inner planets toward Sun.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 185000,
+            "valueTo": 950000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "LUNAR FLYBY",
+            "contextLabel": "MOON DISTANCE · 384,400 KM",
+            "nextLabel": "NEXT · THE SUN · 150M KM",
+            "badgeLabel": "15 SECONDS OUT",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.42,
+            "radarProgressTo": 0.45,
+            "secondaryEyebrow": "YOUR TIME · 03:12",
+            "secondaryValueFrom": 181,
+            "secondaryValueTo": 192,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "wave",
+                "target": null,
+                "syncToText": "waving happily",
+                "motion": "Mascot waves happily flying past sunlit gray lunar craters.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-09-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot waves cheerfully toward the colossal gray cratered curve of the Moon whipping backward beneath its feet. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-09-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-09-shot-02",
+          "narrationSegment": "Leaving the Moon like a pebble behind, you rocket across interplanetary space past Venus and Mars at millions of kilometers an hour.",
+          "visualPurpose": "Cross inner planetary orbits at millions of km/h.",
+          "layout": "stat-counter",
+          "onScreenText": "MILLIONS OF KM/H!",
+          "visualIdea": "Mascot zooms forward past vibrant red Mars and glowing cloudy golden Venus sweeping smoothly along starry black space.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot watches red Mars and golden Venus sweep past.",
+          "cameraDirection": "16:9 interplanetary corridor framing mascot and inner planets.",
+          "transitionToNext": "Golden solar radiance fills screen ahead.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 950000,
+            "valueTo": 14000000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "INTERPLANETARY SPACE",
+            "contextLabel": "INNER ORBITS SURPASSED",
+            "nextLabel": "NEXT · THE SUN · 150M KM",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.45,
+            "radarProgressTo": 0.48,
+            "secondaryEyebrow": "YOUR TIME · 03:24",
+            "secondaryValueFrom": 193,
+            "secondaryValueTo": 204,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (~1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": null,
+                "syncToText": "Venus and Mars",
+                "motion": "Mascot watches red Mars and golden Venus sweep past.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-09-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot glides rapidly past red Mars and golden Venus while crisp cyan light lines trace smoothly across deep starry darkness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-09-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-09-shot-03",
+          "narrationSegment": "Looking backward over your shoulder, Earth and its Moon look like two tiny blue and silver marbles floating close together in endless velvet darkness.",
+          "visualPurpose": "Classic Earth-Moon perspective scale shot before approaching the Sun.",
+          "layout": "narrator-explain",
+          "onScreenText": "EARTH & MOON SHRINK AWAY",
+          "visualIdea": "Mascot floats serenely glancing back at tiny glowing blue Earth and tiny silver Moon pairing together far behind against crisp starry space.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot gazes tenderly back at tiny paired Earth and Moon.",
+          "cameraDirection": "16:9 deep space perspective looking past mascot shoulder toward Earth-Moon pair.",
+          "transitionToNext": "Golden glow of the Sun illuminates the screen ahead.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 14000000,
+            "valueTo": 32000000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "INNER SOLAR SYSTEM",
+            "contextLabel": "EARTH & MOON PAIR SHRINKING",
+            "nextLabel": "NEXT · THE SUN · 150M KM",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.47,
+            "radarProgressTo": 0.49,
+            "secondaryEyebrow": "YOUR TIME · 03:32",
+            "secondaryValueFrom": 205,
+            "secondaryValueTo": 215,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (~1x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": "tiny blue and silver",
+                "motion": "Mascot gazes tenderly back at tiny paired Earth and Moon.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-09-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot glances warmly back over its shoulder watching blue Earth and silver Moon look like two tiny glowing marbles far behind in pitch-black space. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-09-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "chapter": "The Sun",
+      "layout": "warning-alert",
+      "kicker": "150 MILLION KM",
+      "headline": "PAST THE SUN IN 30 SECONDS!",
+      "highlightText": "THE SUN",
+      "narration": "One hundred fifty million kilometers away sits the Sun—eight full minutes away for light—yet you blast right past it in half a minute. Next, giant striped Jupiter and the gleaming golden rings of Saturn flash backward like roadside billboards as you surge past half the speed of light. Behind you, our entire Solar System collapses to one faint golden star as your velocity closes fiercely in on one billion kilometers an hour.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot passes the 150M km Sun at 30 seconds then crosses outer gas giants."
+      },
+      "shots": [
+        {
+          "shotId": "scene-10-shot-01",
+          "narrationSegment": "One hundred fifty million kilometers away sits the Sun—eight full minutes away for light—yet you blast right past it in half a minute.",
+          "visualPurpose": "Deliver exact 150M km / 8 light-minute Sun milestone in half a minute.",
+          "layout": "warning-alert",
+          "onScreenText": "THE SUN · 150 MILLION KM!",
+          "visualIdea": "Mascot zooms past a colossal blazing golden-orange cartoon Sun erupting with glowing plasma solar flare loops against deep black space.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot gasps amazed zooming past giant golden solar flares.",
+          "cameraDirection": "16:9 dramatic solar flyby keeping upper corners dark space.",
+          "transitionToNext": "Blast past outer planets Jupiter and Saturn.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 14000000,
+            "valueTo": 185000000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "SOLAR CORONA FLYBY",
+            "contextLabel": "150M KM · 8 LIGHT-MINUTES OUT",
+            "nextLabel": "NEXT · OUTER GIANTS",
+            "badgeLabel": "HALF A MINUTE IN",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.48,
+            "radarProgressTo": 0.52,
+            "secondaryEyebrow": "YOUR TIME · 03:36",
+            "secondaryValueFrom": 205,
+            "secondaryValueTo": 218,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CLOCKS ON EARTH (~1.01x)"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "half a minute",
+                "motion": "Mascot gasps amazed zooming past giant golden solar flares.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-10-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Lit by warm golden rim light, the mascot zips past huge glowing plasma solar flares along the colossal Sun in thrilled amazement. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-10-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-10-shot-02",
+          "narrationSegment": "Next, giant striped Jupiter and the gleaming golden rings of Saturn flash backward like roadside billboards as you surge past half the speed of light.",
+          "visualPurpose": "Cross outer gas giants above 0.5 c.",
+          "layout": "timeline-flow",
+          "onScreenText": "PAST SATURN AT 0.5 c!",
+          "visualIdea": "Mascot streaks cheerfully past vibrant striped Jupiter and luminous golden ringed Saturn spinning against pitch black cosmos.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot points happily as Jupiter and Saturn streak past.",
+          "cameraDirection": "16:9 vibrant planetary corridor shot keeping top sky dark.",
+          "transitionToNext": "Sun shrinks into a single tiny star behind.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 185000000,
+            "valueTo": 650000000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "OUTER SOLAR SYSTEM",
+            "contextLabel": "60% SPEED OF LIGHT REACHED",
+            "nextLabel": "NEXT · LIGHT SPEED LIMIT (c)",
+            "badgeLabel": "0.60 c · RELATIVITY",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.52,
+            "radarProgressTo": 0.56,
+            "secondaryEyebrow": "YOUR TIME · 03:48",
+            "secondaryValueFrom": 219,
+            "secondaryValueTo": 280,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "TIME DILATION · 1.25x"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "rings of Saturn",
+                "motion": "Mascot points happily as Jupiter and Saturn streak past.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-10-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot darts swiftly past Jupiter bands and Saturn golden rings, smiling happily and pointing back with its white-gloved hand. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-10-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-10-shot-03",
+          "narrationSegment": "Behind you, our entire Solar System collapses to one faint golden star as your velocity closes fiercely in on one billion kilometers an hour.",
+          "visualPurpose": "Exit Solar System closing in on speed of light (1.079B km/h).",
+          "layout": "stat-counter",
+          "onScreenText": "NEARLY 1 BILLION KM/H!",
+          "visualIdea": "Mascot floats amid deep twinkling stars looking back at our Sun shrunk to a single tiny warm point far behind.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot looks back in quiet wonder as our Sun shrinks to a dot.",
+          "cameraDirection": "16:9 serene deep-space framing before relativistic lock.",
+          "transitionToNext": "Speed hits the relativistic light wall.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 650000000,
+            "valueTo": 1079000000,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "EDGE OF SOLAR SYSTEM",
+            "contextLabel": "99.9% SPEED OF LIGHT",
+            "nextLabel": "NEXT · PROXIMA CENTAURI · 4.25 LY",
+            "badgeLabel": "0.999 c",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.56,
+            "radarProgressTo": 0.59,
+            "secondaryEyebrow": "YOUR TIME · 04:00",
+            "secondaryValueFrom": 281,
+            "secondaryValueTo": 420,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "EARTH TIME ACCELERATING"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": "faint golden star",
+                "motion": "Mascot looks back in quiet wonder as our Sun shrinks to a dot.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-10-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Looking gently back over its shoulder in deep black space, the mascot watches our entire Solar System fade to one tiny golden pinpoint star. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-10-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "chapter": "The Stars",
+      "layout": "warning-alert",
+      "kicker": "RELATIVITY · 99.999999% c",
+      "headline": "SPEED LOCKS. TIME BENDS!",
+      "highlightText": "TIME BENDS!",
+      "narration": "Nothing with mass can ever reach the speed of light, so right at ninety-nine point nine nine nine percent, your speed sticks forever. And something else gives way instead—time itself. The closer you creep toward light speed, the slower your own clock ticks inside.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Speed hits the light-speed ceiling; time dilation activates on secondary clock."
+      },
+      "shots": [
+        {
+          "shotId": "scene-11-shot-01",
+          "narrationSegment": "Nothing with mass can ever reach the speed of light, so right at ninety-nine point nine nine nine percent, your speed sticks forever.",
+          "visualPurpose": "Lock speed just beneath c as physics rule kicks in.",
+          "layout": "warning-alert",
+          "onScreenText": "LOCKED BELOW LIGHT SPEED!",
+          "visualIdea": "Mascot presses both palms against a shimmering iridescent rainbow-cyan relativistic barrier rippling gently before it in starry space.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot presses hands gently against luminous light-speed wall.",
+          "cameraDirection": "16:9 medium close cosmic framing.",
+          "transitionToNext": "Instead of speed, time bends dramatically.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.9999999999%",
+            "locationLabel": "LIGHT SPEED LIMIT",
+            "contextLabel": "AND 6 MORE NINES",
+            "nextLabel": "NEXT · PROXIMA CENTAURI · 4.25 LY",
+            "badgeLabel": "MASS CANNOT REACH c",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.59,
+            "radarProgressTo": 0.61,
+            "secondaryEyebrow": "YOUR TIME · 04:12",
+            "secondaryValueFrom": 1,
+            "secondaryValueTo": 8,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "push",
+                "target": null,
+                "syncToText": "speed sticks forever",
+                "motion": "Mascot presses hands gently against luminous light-speed wall.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-11-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot leans forward pressing both white-gloved palms against shimmering cyan relativistic light waves as crisp star streaks sweep past. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-11-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-11-shot-02",
+          "narrationSegment": "And something else gives way instead—time itself. The closer you creep toward light speed, the slower your own clock ticks inside.",
+          "visualPurpose": "Introduce Time Dilation physics directly.",
+          "layout": "narrator-explain",
+          "onScreenText": "YOUR CLOCK SLOWS DOWN",
+          "visualIdea": "Mascot gazes amazed at its glowing cyan wristwatch ticking slowly while a huge glowing golden cosmic vortex swirls far behind in deep space.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot stares in wonder at cyan wristwatch while time warps.",
+          "cameraDirection": "16:9 space shot highlighting cyan wrist and golden cosmic swirls.",
+          "transitionToNext": "Highlight the real second readout in corner.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.99999999999%",
+            "locationLabel": "TIME DILATION ACTIVE",
+            "contextLabel": "AND 6 MORE NINES",
+            "nextLabel": "NEXT · PROXIMA CENTAURI · 4.25 LY",
+            "badgeLabel": "TIME STRETCHES",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.61,
+            "radarProgressTo": 0.63,
+            "secondaryEyebrow": "YOUR TIME · 04:24",
+            "secondaryValueFrom": 8,
+            "secondaryValueTo": 42,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "slower your own clock",
+                "motion": "Mascot stares in wonder at cyan wristwatch while time warps.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-11-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot raises its left wrist gazing at its glowing cyan wristband while golden stardust trails rush rapidly past in deep starry space. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-11-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "chapter": "The Stars",
+      "layout": "stat-counter",
+      "kicker": "TIME DILATION · REAL PHYSICS",
+      "headline": "CENTURIES FLY PAST AT HOME",
+      "highlightText": "CENTURIES",
+      "narration": "Watch that second readout in the corner—those numbers are real physics too, tracking how far every clock back home has raced ahead. Four point two five light-years from Earth, you blast cleanly past our nearest neighboring star, Proxima Centauri, glowing crimson in deep space.",
+      "characterPose": "pointing",
+      "characterEmotion": "happy",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Point at secondary readout and rocket past Proxima Centauri (4.25 LY)."
+      },
+      "shots": [
+        {
+          "shotId": "scene-12-shot-01",
+          "narrationSegment": "Watch that second readout in the corner—those numbers are real physics too, tracking how far every clock back home has raced ahead.",
+          "visualPurpose": "Directly explain the top-right secondary time-dilation clock.",
+          "layout": "stat-counter",
+          "onScreenText": "REAL TIME DILATION READOUT",
+          "visualIdea": "Mascot points cheerfully upward toward the upper-right sky corner with one white-gloved hand while speeding smoothly through white-blue star streaks.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot points cheerfully upward toward the top-right clock.",
+          "cameraDirection": "16:9 balanced composition leaving upper corners dark behind HUD.",
+          "transitionToNext": "Whip past nearest star Proxima Centauri.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "INTERSTELLAR HIGHWAY",
+            "contextLabel": "AND 6 MORE NINES",
+            "nextLabel": "NEXT · PROXIMA CENTAURI · 4.25 LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.63,
+            "radarProgressTo": 0.65,
+            "secondaryEyebrow": "YOUR TIME · 04:36",
+            "secondaryValueFrom": 42,
+            "secondaryValueTo": 185,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "second readout",
+                "motion": "Mascot points cheerfully upward toward the top-right clock.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-12-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Gliding smoothly through crisp white and cyan star streaks, the mascot points cheerfully upward toward the upper-right corner with wide curious eyes. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-12-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-12-shot-02",
+          "narrationSegment": "Four point two five light-years from Earth, you blast cleanly past our nearest neighboring star, Proxima Centauri, glowing crimson in deep space.",
+          "visualPurpose": "Reach 4.25 light-years Proxima Centauri milestone.",
+          "layout": "timeline-flow",
+          "onScreenText": "NEAREST STAR · 4.25 LIGHT-YEARS",
+          "visualIdea": "Mascot flashes cleanly past a warm glowing crimson-orange dwarf star Proxima Centauri flanked by crisp orbiting exoplanet silhouettes.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot watches in wonder passing glowing crimson star Proxima Centauri.",
+          "cameraDirection": "16:9 dramatic star flyby keeping upper corners pitch black.",
+          "transitionToNext": "Speed deeper toward Orion Nebula.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "PROXIMA CENTAURI",
+            "contextLabel": "DISTANCE · 4.25 LIGHT-YEARS",
+            "nextLabel": "NEXT · ORION NEBULA · 1,300 LY",
+            "badgeLabel": null,
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.65,
+            "radarProgressTo": 0.67,
+            "secondaryEyebrow": "YOUR TIME · 04:48",
+            "secondaryValueFrom": 185,
+            "secondaryValueTo": 540,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": null,
+                "syncToText": "Proxima Centauri",
+                "motion": "Mascot watches in wonder passing glowing crimson star Proxima Centauri.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-12-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot streaks cleanly past glowing red Proxima Centauri radiating warm amber rays against deep starry void. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-12-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "chapter": "The Orion Nebula",
+      "layout": "timeline-flow",
+      "kicker": "DEEP COSMOS · 1,300 LY",
+      "headline": "THROUGH THE ORION NEBULA",
+      "highlightText": "ORION NEBULA",
+      "narration": "At one thousand three hundred light-years out, luminous pillars of violet and rose cosmic gas bloom around you—the breathtaking Orion Nebula. Notice how all the dust and stars streaking neatly past are arranged along one line so your eyes can feel the speed.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot glides through luminous magenta and violet Orion Nebula clouds."
+      },
+      "shots": [
+        {
+          "shotId": "scene-13-shot-01",
+          "narrationSegment": "At one thousand three hundred light-years out, luminous pillars of violet and rose cosmic gas bloom around you—the breathtaking Orion Nebula.",
+          "visualPurpose": "Reach 1,300 light-year Orion Nebula milestone.",
+          "layout": "timeline-flow",
+          "onScreenText": "ORION NEBULA · 1,300 LY",
+          "visualIdea": "Mascot glides gently through breathtaking glowing magenta, violet, and cyan cosmic dust pillars and bright newborn stars inside Orion Nebula.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot floats peacefully gazing around colorful glowing nebula clouds.",
+          "cameraDirection": "16:9 sweeping cosmic glide through luminous clouds.",
+          "transitionToNext": "Show newborn stars sparking inside the nebula.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "ORION NEBULA",
+            "contextLabel": "DISTANCE · 1,300 LIGHT-YEARS",
+            "nextLabel": "NEXT · MILKY WAY EDGE · 100K LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.67,
+            "radarProgressTo": 0.7,
+            "secondaryEyebrow": "YOUR TIME · 05:00",
+            "secondaryValueFrom": 540,
+            "secondaryValueTo": 1450,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "Orion Nebula",
+                "motion": "Mascot floats peacefully gazing around colorful glowing nebula clouds.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-13-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Floating gracefully inside glowing pink and cyan interstellar nebula clouds, the mascot looks around in quiet wonder as newborn stars sparkle nearby. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-13-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-13-shot-02",
+          "narrationSegment": "Notice how all the dust and stars streaking neatly past are arranged along one line so your eyes can feel the speed.",
+          "visualPurpose": "Include Minute Zero candid explanation about visual alignment.",
+          "layout": "narrator-explain",
+          "onScreenText": "REAL DATA · STYLISED PATH",
+          "visualIdea": "Mascot shrugs playfully with both white-gloved hands as orderly glowing cyan cosmic dust trails stream symmetrically past in straight parallel rays.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot shrugs cheerfully explaining aligned cosmic dust rays.",
+          "cameraDirection": "16:9 symmetrical star-highway composition.",
+          "transitionToNext": "Rise above the glowing plane of Milky Way.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "SPIRAL ARM HIGHWAY",
+            "contextLabel": "DISTANCE · 14,000 LIGHT-YEARS",
+            "nextLabel": "NEXT · MILKY WAY EDGE · 100K LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.7,
+            "radarProgressTo": 0.72,
+            "secondaryEyebrow": "YOUR TIME · 05:12",
+            "secondaryValueFrom": 1450,
+            "secondaryValueTo": 9800,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "feel the speed",
+                "motion": "Mascot shrugs cheerfully explaining aligned cosmic dust rays.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-13-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Gliding smoothly along a neat glowing highway of streaming stardust rays, the mascot gestures cheerfully with both white-gloved hands toward the viewer. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-13-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-14",
+      "chapter": "The Milky Way",
+      "layout": "stat-counter",
+      "kicker": "100,000 LIGHT-YEARS WIDE",
+      "headline": "LEAVING THE MILKY WAY!",
+      "highlightText": "MILKY WAY!",
+      "narration": "Rising clear above our galactic plane, tens of thousands of Earth years flash by while endless star clouds sink neatly beneath you. And then—for the very first time—you see our whole Milky Way galaxy, a hundred thousand light-years wide, spinning serenely behind your heels. Somewhere inside that swirling sea of four hundred billion stars sits one faint speck you used to call home—now already hundreds of millennia older.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot rises clear out of the Milky Way spiral disk."
+      },
+      "shots": [
+        {
+          "shotId": "scene-14-shot-01",
+          "narrationSegment": "Rising clear above our galactic plane, tens of thousands of Earth years flash by while endless star clouds sink neatly beneath you.",
+          "visualPurpose": "Exit the starry disk of our galaxy.",
+          "layout": "stat-counter",
+          "onScreenText": "ABOVE THE GALACTIC DISK",
+          "visualIdea": "Mascot rises steadily above a glowing golden horizon of countless Milky Way stars sprawling cleanly below against ink-black void above.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot ascends above luminous star plane pointing downward.",
+          "cameraDirection": "16:9 sweeping upward pull-out above luminous star horizon.",
+          "transitionToNext": "Reveal entire spinning Milky Way wheel.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "GALACTIC HALO",
+            "contextLabel": "DISTANCE · 55,000 LIGHT-YEARS",
+            "nextLabel": "NEXT · FULL MILKY WAY VIEW",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.72,
+            "radarProgressTo": 0.75,
+            "secondaryEyebrow": "YOUR TIME · 05:25",
+            "secondaryValueFrom": 9800,
+            "secondaryValueTo": 55000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "galactic plane",
+                "motion": "Mascot ascends above luminous star plane pointing downward.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-14-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot ascends smoothly above a sweeping golden horizon of dense starry clouds pointing down with amazed eyes. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-14-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-14-shot-02",
+          "narrationSegment": "And then—for the very first time—you see our whole Milky Way galaxy, a hundred thousand light-years wide, spinning serenely behind your heels.",
+          "visualPurpose": "Iconic full Milky Way spiral view.",
+          "layout": "stat-counter",
+          "onScreenText": "100,000 LIGHT-YEARS WIDE!",
+          "visualIdea": "Mascot hovers in dark intergalactic space spreading both arms wide in awe before the colossal tilted golden spiral wheel of the Milky Way galaxy.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot spreads arms wide admiring our whole spinning Milky Way.",
+          "cameraDirection": "16:9 awe-inspiring wide shot keeping upper corners dark black.",
+          "transitionToNext": "Cross dark intergalactic emptiness.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "MILKY WAY",
+            "contextLabel": "WIDTH · 100,000 LIGHT-YEARS",
+            "nextLabel": "NEXT · ANDROMEDA · 2.5M LY",
+            "badgeLabel": "INTERGALACTIC SPACE",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.75,
+            "radarProgressTo": 0.78,
+            "secondaryEyebrow": "YOUR TIME · 05:38",
+            "secondaryValueFrom": 55000,
+            "secondaryValueTo": 240000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump_back",
+                "target": null,
+                "syncToText": "whole Milky Way",
+                "motion": "Mascot spreads arms wide admiring our whole spinning Milky Way.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-14-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Floating serenely in dark intergalactic space, the mascot spreads both white-gloved arms wide in awe before the luminous spiral Milky Way spinning behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-14-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-14-shot-03",
+          "narrationSegment": "Somewhere inside that swirling sea of four hundred billion stars sits one faint speck you used to call home—now already hundreds of millennia older.",
+          "visualPurpose": "Emotional reflective beat showing how small home star is in the Milky Way.",
+          "layout": "narrator-explain",
+          "onScreenText": "OUR SUN IS JUST ONE SPECK",
+          "visualIdea": "Mascot points gently with one white-gloved finger toward a tiny glowing cyan marker dot resting inside one outer spiral arm of the Milky Way behind.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points gently toward tiny Solar System speck in spiral arm.",
+          "cameraDirection": "16:9 medium close galactic view with upper corners dark space.",
+          "transitionToNext": "Drift outward into deep intergalactic void.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "MILKY WAY HALO",
+            "contextLabel": "400 BILLION STARS",
+            "nextLabel": "NEXT · ANDROMEDA · 2.5M LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.77,
+            "radarProgressTo": 0.79,
+            "secondaryEyebrow": "YOUR TIME · 05:46",
+            "secondaryValueFrom": 240000,
+            "secondaryValueTo": 310000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "faint speck",
+                "motion": "Mascot points gently toward tiny Solar System speck in spiral arm.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-14-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot points gently toward one tiny sparkling golden dot nestled along the spiral arm of the huge spinning Milky Way behind it. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-14-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-15",
+      "chapter": "The Milky Way",
+      "layout": "narrator-explain",
+      "kicker": "DEEP VOID",
+      "headline": "DARKNESS BETWEEN GALAXIES",
+      "highlightText": "BETWEEN GALAXIES",
+      "narration": "Out here between galaxies, space turns almost unimaginably empty—while Earth back home silently flips through whole ice ages in a heartbeat. Slowly ahead, a gigantic tilted wheel of a trillion suns begins swelling larger until it swallows your entire field of view.",
+      "characterPose": "idle",
+      "characterEmotion": "curious",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Long quiet intergalactic crossing as millions of Earth years pass."
+      },
+      "shots": [
+        {
+          "shotId": "scene-15-shot-01",
+          "narrationSegment": "Out here between galaxies, space turns almost unimaginably empty—while Earth back home silently flips through whole ice ages in a heartbeat.",
+          "visualPurpose": "Convey intergalactic isolation while Earth enters millions of years.",
+          "layout": "narrator-explain",
+          "onScreenText": "MILLIONS OF YEARS AT HOME",
+          "visualIdea": "Tiny cute mascot floats calmly inside vast ink-black intergalactic void dotted sparsely with distant glowing golden spiral islands of galaxies.",
+          "characterPose": "idle",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot floats quietly gazing across distant golden spiral galaxies.",
+          "cameraDirection": "16:9 expansive minimalist dark void view.",
+          "transitionToNext": "Andromeda grows bright ahead.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "INTERGALACTIC VOID",
+            "contextLabel": "DISTANCE · 1.4M LIGHT-YEARS",
+            "nextLabel": "NEXT · ANDROMEDA · 2.5M LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.78,
+            "radarProgressTo": 0.8,
+            "secondaryEyebrow": "YOUR TIME · 05:52",
+            "secondaryValueFrom": 240000,
+            "secondaryValueTo": 1400000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": "ice ages",
+                "motion": "Mascot floats quietly gazing across distant golden spiral galaxies.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-15-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Surrounded by vast black emptiness dotted with distant glowing golden galaxy spirals, the mascot glides peacefully looking ahead toward a bright golden disk. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-15-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-15-shot-02",
+          "narrationSegment": "Slowly ahead, a gigantic tilted wheel of a trillion suns begins swelling larger until it swallows your entire field of view.",
+          "visualPurpose": "Build anticipation approaching Andromeda Galaxy.",
+          "layout": "timeline-flow",
+          "onScreenText": "APPROACHING ANDROMEDA",
+          "visualIdea": "Mascot leans forward excitedly reaching one white-gloved hand toward the huge glowing gold-and-blue tilted spiral disk of Andromeda approaching ahead.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot points excitedly at enormous Andromeda Galaxy ahead.",
+          "cameraDirection": "16:9 dramatic cosmic approach keeping upper corners calm dark space.",
+          "transitionToNext": "Streak right across Andromeda spiral arms.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "ANDROMEDA APPROACH",
+            "contextLabel": "DISTANCE · 2.2M LIGHT-YEARS",
+            "nextLabel": "NEXT · ANDROMEDA · 2.5M LY",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.8,
+            "radarProgressTo": 0.82,
+            "secondaryEyebrow": "YOUR TIME · 06:06",
+            "secondaryValueFrom": 1400000,
+            "secondaryValueTo": 2200000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "swallows your entire field",
+                "motion": "Mascot points excitedly at enormous Andromeda Galaxy ahead.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-15-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot leans forward pointing eagerly toward the colossal approaching gold-and-blue spiral disk of Andromeda glowing cleanly in front. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-15-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-16",
+      "chapter": "Andromeda",
+      "layout": "timeline-flow",
+      "kicker": "2.5 MILLION LIGHT-YEARS",
+      "headline": "PASSING ANDROMEDA GALAXY",
+      "highlightText": "ANDROMEDA",
+      "narration": "Two point five million light-years from home, you streak cleanly across the Andromeda Galaxy while a trillion alien suns blaze silently beneath you. Soon Andromeda shrinks to a tiny glowing oval pearl behind you as the clock back on Earth rockets past tens of millions of years.",
+      "characterPose": "pointing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot flashes past Andromeda Galaxy (2.5M LY) and clears the Local Group."
+      },
+      "shots": [
+        {
+          "shotId": "scene-16-shot-01",
+          "narrationSegment": "Two point five million light-years from home, you streak cleanly across the Andromeda Galaxy while a trillion alien suns blaze silently beneath you.",
+          "visualPurpose": "Deliver 2.5M light-year Andromeda milestone.",
+          "layout": "timeline-flow",
+          "onScreenText": "ANDROMEDA · 2.5M LIGHT-YEARS",
+          "visualIdea": "Mascot streaks dramatically across the tilted luminous blue-gold spiral arms of colossal Andromeda Galaxy gleaming softly against deep black space.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot points excitedly across luminous Andromeda disk.",
+          "cameraDirection": "16:9 widescreen galactic flyby keeping top corners dark and clean.",
+          "transitionToNext": "Leave Andromeda far behind.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "ANDROMEDA GALAXY",
+            "contextLabel": "DISTANCE · 2.5M LIGHT-YEARS",
+            "nextLabel": "NEXT · VIRGO CLUSTER · 54M LY",
+            "badgeLabel": "2.5M LY CLEARED",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.82,
+            "radarProgressTo": 0.84,
+            "secondaryEyebrow": "YOUR TIME · 06:20",
+            "secondaryValueFrom": 2200000,
+            "secondaryValueTo": 5800000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "Andromeda Galaxy",
+                "motion": "Mascot points excitedly across luminous Andromeda disk.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-16-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot sails smoothly past immense glowing blue-and-gold spiral arms of Andromeda Galaxy pointing cheerfully with wide astonished eyes. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-16-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-16-shot-02",
+          "narrationSegment": "Soon Andromeda shrinks to a tiny glowing oval pearl behind you as the clock back on Earth rockets past tens of millions of years.",
+          "visualPurpose": "Emphasize 10M+ year scale transition toward Virgo.",
+          "layout": "stat-counter",
+          "onScreenText": "TENS OF MILLIONS OF YEARS",
+          "visualIdea": "Mascot glances upward toward the upper-right sky in wide-eyed shock as Andromeda shrinks into a glowing golden oval dot behind.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot glances amazed toward upper-right Earth clock.",
+          "cameraDirection": "16:9 cosmic scale drift looking up toward top-right clock.",
+          "transitionToNext": "Enter Virgo Galaxy Cluster.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "LOCAL GROUP EXIT",
+            "contextLabel": "DISTANCE · 24M LIGHT-YEARS",
+            "nextLabel": "NEXT · VIRGO CLUSTER · 54M LY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.84,
+            "radarProgressTo": 0.86,
+            "secondaryEyebrow": "YOUR TIME · 06:34",
+            "secondaryValueFrom": 5800000,
+            "secondaryValueTo": 28000000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": "tens of millions",
+                "motion": "Mascot glances amazed toward upper-right Earth clock.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-16-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot floats smoothly glancing up toward the top-right corner in shock while bright galaxies shrink into small golden dots behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-16-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-17",
+      "chapter": "The Virgo Cluster",
+      "layout": "timeline-flow",
+      "kicker": "54 MILLION LIGHT-YEARS",
+      "headline": "THE VIRGO SUPERCLUSTER!",
+      "highlightText": "VIRGO SUPERCLUSTER",
+      "narration": "Fifty-four million light-years away lies the colossal Virgo Cluster—a dense cosmic city where thousands of galaxies drift like golden confetti. From this scale, galaxies stop looking like islands and start joining together into vast glowing spiderwebs spanning the observable universe. Even whole galaxies begin drifting past like warm glowing embers tossed on the night breeze while gravity slowly weaves them into cosmic ribbons.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot passes through the 54M light-year Virgo Cluster of thousands of galaxies."
+      },
+      "shots": [
+        {
+          "shotId": "scene-17-shot-01",
+          "narrationSegment": "Fifty-four million light-years away lies the colossal Virgo Cluster—a dense cosmic city where thousands of galaxies drift like golden confetti.",
+          "visualPurpose": "Visualize the 54M light-year Virgo Cluster milestone.",
+          "layout": "timeline-flow",
+          "onScreenText": "VIRGO CLUSTER · 54M LIGHT-YEARS",
+          "visualIdea": "Mascot floats joyfully surrounded by dozens of luminous golden and cyan miniature spiral galaxies swirling like cosmic confetti across dark space.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot gazes amazed at thousands of glowing galaxies around it.",
+          "cameraDirection": "16:9 rich galaxy-cluster vista with dark calm upper corners.",
+          "transitionToNext": "Pull out even wider to cosmic web filaments.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "VIRGO CLUSTER",
+            "contextLabel": "DISTANCE · 54M LIGHT-YEARS",
+            "nextLabel": "NEXT · THE GREAT WALL · 500M+ LY",
+            "badgeLabel": "54M LY CLEARED",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.86,
+            "radarProgressTo": 0.88,
+            "secondaryEyebrow": "YOUR TIME · 06:48",
+            "secondaryValueFrom": 28000000,
+            "secondaryValueTo": 180000000,
+            "secondaryUnit": "YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "Virgo Cluster",
+                "motion": "Mascot gazes amazed at thousands of glowing galaxies around it.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-17-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Floating amid countless glowing miniature golden and cyan galaxies drifting like cosmic confetti, the mascot spreads its white-gloved hands in amazement. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-17-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-17-shot-02",
+          "narrationSegment": "From this scale, galaxies stop looking like islands and start joining together into vast glowing spiderwebs spanning the observable universe.",
+          "visualPurpose": "Bridge cluster scale into Cosmic Web / Great Wall.",
+          "layout": "narrator-explain",
+          "onScreenText": "GALAXIES FORM A WEB",
+          "visualIdea": "Mascot gestures thoughtfully as hundreds of distant golden galaxy clusters align into glowing curved cosmic filaments.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points as glowing galaxy chains link into a cosmic web.",
+          "cameraDirection": "16:9 wide scale zoom-out across bright galaxy chains.",
+          "transitionToNext": "Reach The Great Wall super-structure.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "LANIAKEA SUPERCLUSTER",
+            "contextLabel": "DISTANCE · 350M LIGHT-YEARS",
+            "nextLabel": "NEXT · THE GREAT WALL",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.88,
+            "radarProgressTo": 0.9,
+            "secondaryEyebrow": "YOUR TIME · 07:00",
+            "secondaryValueFrom": 180,
+            "secondaryValueTo": 750,
+            "secondaryUnit": "M YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "glowing spiderwebs",
+                "motion": "Mascot points as glowing galaxy chains link into a cosmic web.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-17-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot gestures forward with wide curious eyes as bright galaxy dots link together into sweeping glowing chains across pitch-black space. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-17-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-17-shot-03",
+          "narrationSegment": "Even whole galaxies begin drifting past like warm glowing embers tossed on the night breeze while gravity slowly weaves them into cosmic ribbons.",
+          "visualPurpose": "Extra visual bridge scaling from Laniakea up to The Great Wall.",
+          "layout": "stat-counter",
+          "onScreenText": "SUPERCLUSTERS DRIFTING PAST",
+          "visualIdea": "Mascot floats dynamically watching bright golden clusters of glowing dots drift softly past on dark cosmic currents.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot tracks bright golden supercluster embers drifting past.",
+          "cameraDirection": "16:9 lush deep-cosmos tracking shot keeping top corners dark.",
+          "transitionToNext": "Reach colossal Great Wall super-filament.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "SUPERCLUSTER CORRIDOR",
+            "contextLabel": "DISTANCE · 600M LIGHT-YEARS",
+            "nextLabel": "NEXT · THE GREAT WALL",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.89,
+            "radarProgressTo": 0.91,
+            "secondaryEyebrow": "YOUR TIME · 07:08",
+            "secondaryValueFrom": 750,
+            "secondaryValueTo": 980,
+            "secondaryUnit": "M YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": null,
+                "syncToText": "glowing embers",
+                "motion": "Mascot tracks bright golden supercluster embers drifting past.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-17-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot floats forward smiling softly as streams of bright golden galaxy clusters drift past like warm glowing embers across ink-black space. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-17-shot-03.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-18",
+      "chapter": "The Great Wall",
+      "layout": "stat-counter",
+      "kicker": "COSMIC ARCHITECTURE",
+      "headline": "THE GREAT WALL OF GALAXIES",
+      "highlightText": "GREAT WALL",
+      "narration": "Ahead stretches the Great Wall—colossal glowing filaments of superclusters chained like cosmic lightning hundreds of millions of light-years long. Back where you started, four billion years have already elapsed; whole oceans, mountains, and even our own Sun are completely transformed.",
+      "characterPose": "pointing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mascot passes colossal cosmic web filaments of The Great Wall."
+      },
+      "shots": [
+        {
+          "shotId": "scene-18-shot-01",
+          "narrationSegment": "Ahead stretches the Great Wall—colossal glowing filaments of superclusters chained like cosmic lightning hundreds of millions of light-years long.",
+          "visualPurpose": "Deliver The Great Wall cosmic filament chapter.",
+          "layout": "stat-counter",
+          "onScreenText": "THE GREAT WALL · COSMIC WEB",
+          "visualIdea": "Mascot streaks smoothly beside massive glowing purple-gold spiderweb filaments of cosmic superclusters spanning dark space.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot points amazed at glowing cosmic web filaments.",
+          "cameraDirection": "16:9 grand cosmic-web framing keeping upper corners dark.",
+          "transitionToNext": "Earth enters billions of years.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "THE GREAT WALL",
+            "contextLabel": "DISTANCE · 1.2B LIGHT-YEARS",
+            "nextLabel": "NEXT · COSMIC HORIZON · 16B LY",
+            "badgeLabel": "BILLION-LY SCALE",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.9,
+            "radarProgressTo": 0.92,
+            "secondaryEyebrow": "YOUR TIME · 07:15",
+            "secondaryValueFrom": 750,
+            "secondaryValueTo": 3200,
+            "secondaryUnit": "M YRS",
+            "secondarySubLabel": "CLOCKS ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "Great Wall",
+                "motion": "Mascot points amazed at glowing cosmic web filaments.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-18-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot drifts smoothly past colossal luminous violet-and-gold web filaments linking superclusters across black space. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-18-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-18-shot-02",
+          "narrationSegment": "Back where you started, four billion years have already elapsed; whole oceans, mountains, and even our own Sun are completely transformed.",
+          "visualPurpose": "Convey 4+ billion years passing on Earth.",
+          "layout": "warning-alert",
+          "onScreenText": "4 BILLION YEARS ON EARTH!",
+          "visualIdea": "Mascot clutches its white head in emotional amazement looking down at vast purple-cyan cosmic web threads shimmering across billions of light-years.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot holds head in disbelief realizing billions of years passed.",
+          "cameraDirection": "16:9 vast deep-cosmos framing.",
+          "transitionToNext": "Relativistic blueshift squeezes sky ahead.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "DEEP UNIVERSE WEB",
+            "contextLabel": "DISTANCE · 5.5B LIGHT-YEARS",
+            "nextLabel": "NEXT · OUT OF REACH · 16B LY",
+            "badgeLabel": "4.5 BILLION YRS AT HOME",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.92,
+            "radarProgressTo": 0.94,
+            "secondaryEyebrow": "YOUR TIME · 07:30",
+            "secondaryValueFrom": 3.2,
+            "secondaryValueTo": 7.4,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "four billion years",
+                "motion": "Mascot holds head in disbelief realizing billions of years passed.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-18-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot holds both white-gloved hands beside its round head in quiet awe as vast violet cosmic web filaments drift slowly beneath. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-18-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-19",
+      "chapter": "Out Of Reach",
+      "layout": "warning-alert",
+      "kicker": "RELATIVISTIC OPTICS",
+      "headline": "THE SKY SQUEEZES INTO ONE POINT",
+      "highlightText": "ONE POINT",
+      "narration": "And remember what was stylized: at true relativistic speeds, the entire universe in front would really squeeze into one blinding point of blue-white light. Behind you, pitch blackness swallows everything as light from receding galaxies gets stretched completely invisible before it can ever touch you.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Explain true relativistic aberration / blueshift squeezing universe ahead."
+      },
+      "shots": [
+        {
+          "shotId": "scene-19-shot-01",
+          "narrationSegment": "And remember what was stylized: at true relativistic speeds, the entire universe in front would really squeeze into one blinding point of blue-white light.",
+          "visualPurpose": "Explain real relativistic aberration and blueshift optics.",
+          "layout": "warning-alert",
+          "onScreenText": "REAL RELATIVISTIC BLUESHIFT",
+          "visualIdea": "Mascot squints shielding eyes slightly as every distant star and galaxy bends inward into one dazzling glowing white-blue focal star dead ahead.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot shields eyes before intense silver-blue focal star ahead.",
+          "cameraDirection": "16:9 symmetrical relativistic tunnel-vision framing.",
+          "transitionToNext": "Approach 16 billion light-year horizon.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "RELATIVISTIC ABERRATION",
+            "contextLabel": "AND 6 MORE NINES",
+            "nextLabel": "NEXT · COSMIC HORIZON · 16B LY",
+            "badgeLabel": "EXTREME BLUESHIFT",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.94,
+            "radarProgressTo": 0.96,
+            "secondaryEyebrow": "YOUR TIME · 07:48",
+            "secondaryValueFrom": 7.4,
+            "secondaryValueTo": 11.8,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": "blinding point",
+                "motion": "Mascot shields eyes before intense silver-blue focal star ahead.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-19-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Every star ray bends inward toward one dazzling white-blue focal halo ahead while the mascot gently shields its eyes with one white-gloved hand. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-19-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-19-shot-02",
+          "narrationSegment": "Behind you, pitch blackness swallows everything as light from receding galaxies gets stretched completely invisible before it can ever touch you.",
+          "visualPurpose": "Contrast blinding front point with total darkness behind.",
+          "layout": "narrator-explain",
+          "onScreenText": "DARKNESS BEHIND YOU",
+          "visualIdea": "Mascot looks back into pure velvety darkness on the left while soft silver-blue light radiates brightly from the tiny pinpoint ahead on the right.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot looks back into total black void behind.",
+          "cameraDirection": "16:9 high-contrast side view between pitch dark left and blue glow right.",
+          "transitionToNext": "Hit 16B light-year unreachable event horizon.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "REDSHIFTED WAKE",
+            "contextLabel": "DISTANCE · 13.5B LIGHT-YEARS",
+            "nextLabel": "NEXT · 16B LY COSMIC HORIZON",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.96,
+            "radarProgressTo": 0.98,
+            "secondaryEyebrow": "YOUR TIME · 08:02",
+            "secondaryValueFrom": 11.8,
+            "secondaryValueTo": 14.2,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": "pitch blackness",
+                "motion": "Mascot looks back into total black void behind.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-19-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Bathed on one side by soft silver-blue starlight ahead, the mascot glances into total silent blackness stretching endlessly behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-19-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-20",
+      "chapter": "Out Of Reach",
+      "layout": "warning-alert",
+      "kicker": "16 BILLION LIGHT-YEARS",
+      "headline": "FOREVER OUT OF REACH",
+      "highlightText": "OUT OF REACH",
+      "narration": "Galaxies farther than sixteen billion light-years away can never be reached—even at light speed—because space itself stretches apart faster than you move. No matter how fast you sprint, expanding space steals away tomorrow destination faster than light can ever cross the widening gap.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Show 16B light-year limit where expanding space outruns light."
+      },
+      "shots": [
+        {
+          "shotId": "scene-20-shot-01",
+          "narrationSegment": "Galaxies farther than sixteen billion light-years away can never be reached—even at light speed—because space itself stretches apart faster than you move.",
+          "visualPurpose": "Deliver exact 16B light-year cosmic horizon physics rule.",
+          "layout": "warning-alert",
+          "onScreenText": "16 BILLION LIGHT-YEARS · LIMIT!",
+          "visualIdea": "Mascot floats calmly before a radiant silver-blue glowing cosmic horizon ring expanding outward while distant faint galaxies slip cleanly beyond it.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot gazes awestruck at galaxies slipping beyond expanding horizon.",
+          "cameraDirection": "16:9 serene dramatic wide cosmic horizon shot.",
+          "transitionToNext": "Speed fades softly down to zero.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "COSMIC EVENT HORIZON",
+            "contextLabel": "DISTANCE · 16 BILLION LIGHT-YEARS",
+            "nextLabel": "SPACE STRETCHING > c · UNREACHABLE",
+            "badgeLabel": "COSMIC LIMIT",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.98,
+            "radarProgressTo": 0.99,
+            "secondaryEyebrow": "YOUR TIME · 08:18",
+            "secondaryValueFrom": 14.2,
+            "secondaryValueTo": 15.8,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "never be reached",
+                "motion": "Mascot gazes awestruck at galaxies slipping beyond expanding horizon.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-20-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot floats serenely in deep space watching a brilliant silver-blue horizon ring expand outward as faint galaxies drift forever beyond reach. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-20-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-20-shot-02",
+          "narrationSegment": "No matter how fast you sprint, expanding space steals away tomorrow destination faster than light can ever cross the widening gap.",
+          "visualPurpose": "Reinforce expanding cosmic horizon feeling before final calm slowdown.",
+          "layout": "narrator-explain",
+          "onScreenText": "SPACE EXPANDS FASTER THAN LIGHT",
+          "visualIdea": "Mascot reaches one white-gloved hand gently forward toward a fading distant lavender galaxy receding slowly beyond a translucent cyan space grid.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot reaches gently toward receding galaxy beyond horizon.",
+          "cameraDirection": "16:9 poignant deep-space wide view.",
+          "transitionToNext": "Speed drops smoothly to complete stillness.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 99.999,
+            "valueTo": 99.999,
+            "unit": "% OF c",
+            "decimals": 3,
+            "valueOverrideText": "99.999999999999%",
+            "locationLabel": "OUT OF REACH",
+            "contextLabel": "EXPANSION RATE > SPEED OF LIGHT",
+            "nextLabel": "SLOWING TO ZERO",
+            "badgeLabel": "FOREVER UNREACHABLE",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.99,
+            "radarProgressTo": 0.995,
+            "secondaryEyebrow": "YOUR TIME · 08:32",
+            "secondaryValueFrom": 15.8,
+            "secondaryValueTo": 15.95,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": "widening gap",
+                "motion": "Mascot reaches gently toward receding galaxy beyond horizon.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-20-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Reaching one white-gloved hand gently forward, the mascot watches a distant lavender spiral galaxy fade peacefully away beyond a shimmering cyan grid. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-20-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-21",
+      "chapter": "Out Of Reach",
+      "layout": "narrator-explain",
+      "kicker": "THE FINAL TWIST",
+      "headline": "NINE MINUTES. 16 BILLION YEARS.",
+      "highlightText": "16 BILLION YEARS.",
+      "narration": "And here, at the quiet edge of everything reachable, your relentless run gently fades back into complete stillness. The very last moments fade into quiet twilight. You ran for nine minutes. At home, more than sixteen billion years went by.",
+      "characterPose": "idle",
+      "characterEmotion": "neutral",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Gentle quiet stillness + Minute Zero iconic final clock contrast."
+      },
+      "shots": [
+        {
+          "shotId": "scene-21-shot-01",
+          "narrationSegment": "And here, at the quiet edge of everything reachable, your relentless run gently fades back into complete stillness.",
+          "visualPurpose": "Quiet emotional deceleration to complete stillness.",
+          "layout": "narrator-explain",
+          "onScreenText": "0 KM/H · COMPLETE STILLNESS",
+          "visualIdea": "All speed trails dissolve cleanly as cute mascot settles to a peaceful motionless float in serene quiet silver starlight.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot comes to a gentle serene stop floating calmly in space.",
+          "cameraDirection": "16:9 serene quiet medium pull-out.",
+          "transitionToNext": "Deliver final Minute Zero punchline.",
+          "hudTelemetry": {
+            "eyebrow": "YOUR SPEED",
+            "valueFrom": 1200,
+            "valueTo": 0,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "16B LIGHT-YEARS OUT",
+            "contextLabel": "MOTION STOPPED",
+            "nextLabel": "FINAL TIME COMPARISON",
+            "badgeLabel": "STOPPED AT ZERO",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.99,
+            "radarProgressTo": 1,
+            "secondaryEyebrow": "YOUR TIME · 08:45",
+            "secondaryValueFrom": 15.8,
+            "secondaryValueTo": 16,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "CLOCKS BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "stand_up",
+                "target": null,
+                "syncToText": "complete stillness",
+                "motion": "Mascot comes to a gentle serene stop floating calmly in space.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-21-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: All speed trails fade away gently as the mascot settles into calm peaceful stillness floating softly under silver stars. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-21-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        },
+        {
+          "shotId": "scene-21-shot-02",
+          "narrationSegment": "The very last moments fade into quiet twilight. You ran for nine minutes. At home, more than sixteen billion years went by.",
+          "visualPurpose": "Deliver Minute Zero exact iconic closing line.",
+          "layout": "outro-twist",
+          "onScreenText": "9 MINUTES = 16 BILLION YEARS",
+          "visualIdea": "Mascot looks directly toward the camera with a gentle calm smile holding a tiny glowing cyan hourglass/clock pulsing softly against serene deep starry blackness.",
+          "characterPose": "explaining",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot holds tiny glowing clock gently nodding toward camera.",
+          "cameraDirection": "16:9 calm centered portrait-medium ending shot.",
+          "transitionToNext": "Hold cleanly and fade out.",
+          "hudTelemetry": {
+            "eyebrow": "FINAL READOUT",
+            "valueFrom": 0,
+            "valueTo": 0,
+            "unit": "km/h",
+            "decimals": 0,
+            "locationLabel": "YOUR RUN · 9 MINUTES",
+            "contextLabel": "HOME · 16,000,000,000+ YEARS",
+            "nextLabel": "WHAT HAPPENS IF?",
+            "badgeLabel": "END OF JOURNEY",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 1,
+            "radarProgressTo": 1,
+            "secondaryEyebrow": "YOUR TIME · 09:00",
+            "secondaryValueFrom": 16,
+            "secondaryValueTo": 16,
+            "secondaryUnit": "B YRS",
+            "secondarySubLabel": "BACK ON EARTH"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "wave",
+                "target": null,
+                "syncToText": "sixteen billion years",
+                "motion": "Mascot holds tiny glowing clock gently nodding toward camera.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-21-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: Holding a tiny glowing cyan pocket hourglass gently in one white-gloved hand, the mascot gazes calmly toward the camera with a warm bittersweet smile as soft stars twinkle serenely. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-21-shot-02.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-22",
+      "chapter": "Outro",
+      "layout": "outro-twist",
+      "kicker": "NEXT QUESTION",
+      "headline": "WHAT IF TIME SPED UP NEXT?",
+      "highlightText": "TIME SPED UP",
+      "narration": "And if surviving billions of years in nine minutes stunned you—just wait until time itself speeds up and refuses to stop.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Brief 1-shot branded cliffhanger hook teasing Episode 2 (What If Time Sped Up)."
+      },
+      "shots": [
+        {
+          "shotId": "scene-22-shot-01",
+          "narrationSegment": "And if surviving billions of years in nine minutes stunned you—just wait until time itself speeds up and refuses to stop.",
+          "visualPurpose": "End-screen bridge teasing the next 2.1M-view Minute Zero episode.",
+          "layout": "outro-twist",
+          "onScreenText": "NEXT: WHAT IF TIME SPED UP?",
+          "visualIdea": "Mascot tilts head playfully pointing one white-gloved finger toward a glowing cyan spinning cosmic clock vortex forming beside it in starry twilight.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points playfully at glowing spinning cyan cosmic clock.",
+          "cameraDirection": "16:9 crisp branded closing end-card space framing.",
+          "transitionToNext": "Fade out cleanly.",
+          "hudTelemetry": {
+            "eyebrow": "NEXT SCENARIO",
+            "valueFrom": 1,
+            "valueTo": 1000,
+            "unit": "x TIME",
+            "decimals": 0,
+            "locationLabel": "WHAT HAPPENS IF",
+            "contextLabel": "SUBSCRIBE FOR EP008",
+            "nextLabel": "NEXT · WHAT IF TIME SPED UP & COULDN'T STOP",
+            "badgeLabel": "UP NEXT",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0,
+            "radarProgressTo": 1,
+            "secondaryEyebrow": null,
+            "secondaryValueFrom": null,
+            "secondaryValueTo": null,
+            "secondaryUnit": null,
+            "secondarySubLabel": null
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": "time itself speeds up",
+                "motion": "Mascot points playfully at glowing spinning cyan cosmic clock.",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "shotImage": "shots/ep007/scene-22-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, keeping the exact cute round white-headed stick-figure cartoon mascot with bold black ink outlines, large expressive eyes, sleek black stick torso and legs, white gloved hands, and single bright cyan wristband facing three-quarters toward camera (never turning head away or morphing anatomy), 16:9 widescreen: The mascot smiles curiously pointing toward a glowing cyan spinning cosmic clock ring pulsing gently beside it against starry darkness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": "flow/ep007/scene-22-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    }
+  ]
+}

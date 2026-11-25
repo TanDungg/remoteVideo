@@ -1,0 +1,111 @@
+{
+  "episodeId": "ep001",
+  "title": "Skyscraper: From a Stack of Bricks to a 100-Story Tower",
+  "inventionName": "the skyscraper",
+  "aspectRatio": "9:16",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "The Fence War",
+      "narration": "You just wanted to peek over your neighbor's fence, so you stacked some bricks. Your neighbor Kyle stacked one brick higher. Your tiny stack immediately tipped over.",
+      "sceneMode": "neighbor-bricks",
+      "inventionTerm": null,
+      "calloutPills": [
+        {"text": "YOU", "tone": "dark", "xPct": 22, "yPct": 34, "targetXPct": 30, "targetYPct": 47},
+        {"text": "KYLE (NEIGHBOR)", "tone": "dark", "xPct": 72, "yPct": 31, "targetXPct": 71, "targetYPct": 46},
+        {"text": "! STAND-ALONE: COLLAPSES", "tone": "alert", "xPct": 50, "yPct": 14, "targetXPct": null, "targetYPct": null}
+      ],
+      "measurementLine": null,
+      "sfx": "vine-boom",
+      "kyleGag": "Kyle stacks one single brick taller."
+    },
+    {
+      "id": "beat-02",
+      "label": "Groundwater",
+      "narration": "So you dug deeper to anchor the walls, and hit soggy groundwater. You ran pumps to drain the pit and poured concrete footings. That's called dewatering. Kyle dug too, and accidentally built a fish pond.",
+      "sceneMode": "groundwater-cutaway",
+      "inventionTerm": "Dewatering",
+      "calloutPills": [
+        {"text": "DEWATERING PUMP", "tone": "highlight", "xPct": 28, "yPct": 28, "targetXPct": 35, "targetYPct": 50},
+        {"text": "GROUNDWATER LAYER", "tone": "dark", "xPct": 30, "yPct": 68, "targetXPct": 40, "targetYPct": 58},
+        {"text": "KYLE'S ACCIDENTAL POND", "tone": "alert", "xPct": 74, "yPct": 42, "targetXPct": 73, "targetYPct": 56}
+      ],
+      "measurementLine": null,
+      "sfx": "whoosh",
+      "kyleGag": "Kyle sits waist-deep in his flooded pit."
+    },
+    {
+      "id": "beat-03",
+      "label": "Bedrock Piles",
+      "narration": "Even dry soil sinks under massive weight. So you hammered steel piles straight through soft mud into solid bedrock below. That's a deep pile foundation. Kyle used short wooden stakes and tilted sideways.",
+      "sceneMode": "deep-piles",
+      "inventionTerm": "Deep Pile Foundation",
+      "calloutPills": [
+        {"text": "STEEL PILES TO BEDROCK", "tone": "highlight", "xPct": 32, "yPct": 26, "targetXPct": 38, "targetYPct": 62},
+        {"text": "KYLE'S SHORT STAKES", "tone": "alert", "xPct": 74, "yPct": 38, "targetXPct": 72, "targetYPct": 53}
+      ],
+      "measurementLine": {"label": "120 FT TO BEDROCK", "x1Pct": 16, "y1Pct": 45, "x2Pct": 16, "y2Pct": 68},
+      "sfx": "ding",
+      "kyleGag": "Kyle's shack leans 20 degrees."
+    },
+    {
+      "id": "beat-04",
+      "label": "Steel & Curtain Wall",
+      "narration": "Past ten stories, heavy brick crushes itself. Instead, you welded a slim steel skeleton and hung lightweight glass panels outside. That's a curtain wall. Kyle hung floral curtains outdoors and took flight.",
+      "sceneMode": "steel-curtain",
+      "inventionTerm": "Curtain Wall",
+      "calloutPills": [
+        {"text": "STEEL SKELETON", "tone": "dark", "xPct": 24, "yPct": 25, "targetXPct": 36, "targetYPct": 44},
+        {"text": "GLASS CURTAIN WALL", "tone": "highlight", "xPct": 30, "yPct": 58, "targetXPct": 42, "targetYPct": 50},
+        {"text": "KYLE'S CLOTH CURTAINS", "tone": "alert", "xPct": 75, "yPct": 34, "targetXPct": 74, "targetYPct": 49}
+      ],
+      "measurementLine": null,
+      "sfx": "whoosh",
+      "kyleGag": "Kyle sails off gripping flower curtains."
+    },
+    {
+      "id": "beat-05",
+      "label": "Core & Sky Lobby",
+      "narration": "Tall frames still twist in wind, and one hundred elevator shafts eat every room. You locked a reinforced concrete core down the center and split elevators into transfer sky lobbies. Kyle hoists groceries with a pulley.",
+      "sceneMode": "core-skylobby",
+      "inventionTerm": "Core + Sky Lobby",
+      "calloutPills": [
+        {"text": "CONCRETE CORE", "tone": "highlight", "xPct": 26, "yPct": 24, "targetXPct": 38, "targetYPct": 42},
+        {"text": "TRANSFER SKY LOBBY · FL 50", "tone": "dark", "xPct": 33, "yPct": 52, "targetXPct": 42, "targetYPct": 51},
+        {"text": "KYLE'S GROCERY PULLEY", "tone": "dark", "xPct": 76, "yPct": 36, "targetXPct": 73, "targetYPct": 53}
+      ],
+      "measurementLine": {"label": "FLOOR 50 TRANSFER", "x1Pct": 16, "y1Pct": 49, "x2Pct": 48, "y2Pct": 49},
+      "sfx": "ding",
+      "kyleGag": "Kyle cranks a tiny bucket by hand."
+    },
+    {
+      "id": "beat-06",
+      "label": "Water & Damper",
+      "narration": "City pipes fail past twenty floors, and hurricane gusts sway the roof. You pumped water to a rooftop tank and hung a seven-hundred-ton pendulum inside. That's a tuned mass damper. Kyle hung a hammock and got seasick.",
+      "sceneMode": "damper-watertank",
+      "inventionTerm": "Tuned Mass Damper",
+      "calloutPills": [
+        {"text": "ROOFTOP WATER TANK", "tone": "dark", "xPct": 28, "yPct": 22, "targetXPct": 38, "targetYPct": 34},
+        {"text": "700-TON MASS DAMPER", "tone": "highlight", "xPct": 32, "yPct": 44, "targetXPct": 40, "targetYPct": 48},
+        {"text": "KYLE'S SWAYING HAMMOCK", "tone": "alert", "xPct": 75, "yPct": 38, "targetXPct": 72, "targetYPct": 48}
+      ],
+      "measurementLine": null,
+      "sfx": "page-turn",
+      "kyleGag": "Kyle swings violently in a rooftop hammock."
+    },
+    {
+      "id": "beat-07",
+      "label": "101st Floor Twist",
+      "narration": "Congrats! You just invented the skyscraper. You started just trying to peek over your fence. Now you have one hundred floors overlooking the whole city—except Kyle's place. His tower is one hundred one stories. Yeah.",
+      "sceneMode": "reveal-101",
+      "inventionTerm": "100 FLOORS vs 101",
+      "calloutPills": [
+        {"text": "YOUR TOWER · 100 FLOORS", "tone": "highlight", "xPct": 28, "yPct": 28, "targetXPct": 36, "targetYPct": 38},
+        {"text": "KYLE · 101 FLOORS", "tone": "alert", "xPct": 73, "yPct": 20, "targetXPct": 68, "targetYPct": 31}
+      ],
+      "measurementLine": {"label": "1,250 FT · 100 FLOORS", "x1Pct": 15, "y1Pct": 34, "x2Pct": 15, "y2Pct": 68},
+      "sfx": "vine-boom",
+      "kyleGag": "Kyle waves smugly from Floor 101."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "flow",
+  "videoTitle": "Would You Sleep Twice on a 12-Hour Earth?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "TWO SUNRISES A DAY?",
+      "highlightText": "TWO SUNRISES",
+      "narration": "You wake up, pull open the curtains, and spot two sunrises in twenty-four hours.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Sleepy character opens bedroom curtains immediately and discovers rapid back-to-back sunrises across the horizon."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "You wake up, pull open the curtains, and spot two sunrises in twenty-four hours.",
+          "visualPurpose": "Start immediately with physical action at the bedroom window and reveal two rapid sunrises.",
+          "layout": "hook-title",
+          "onScreenText": "TWO SUNRISES?!",
+          "visualIdea": "Sleepy cartoon mascot pulls bedroom curtains wide open as the glowing golden sun rockets across the sky into twilight and rises again a second time while the mascot gasps in shock.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character pulls bedroom curtains open and recoils in comical shock watching two rapid sunrises arc across the sky.",
+          "cameraDirection": "Vertical medium shot framing the cozy bedroom window and startled mascot, keeping upper 24% clean sky/wall.",
+          "transitionToNext": "The bedroom window pulls outward into space around a rapidly spinning Earth.",
+          "shotImage": "shots/ep003/scene-01-shot-01.jpg",
+          "flowPrompt": "2D stylized vector cartoon animation continuing directly from the exact start bedroom frame: Keeping the mascot's front/three-quarter shocked face and wide eyes clearly visible toward camera (never turning back of head away), the white cartoon mascot tugs the blue bedroom curtain wide open as two bright golden suns streak smoothly across the violet starry window sky outside; mascot gasps with mouth wide open and leaps slightly back in amazement. Smooth gentle camera push-in, fluid 24fps animation, zero jump cuts, no text, no numbers.",
+          "worldEvents": [
+            {
+              "id": "curtain-and-sunrises-1",
+              "type": "sunrise_cycle",
+              "target": "window",
+              "syncToText": "spot two sunrises",
+              "fromValue": 0,
+              "toValue": 2,
+              "unit": "sunrises",
+              "label": "TWO SUNRISES"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "pull",
+                "target": "curtain",
+                "syncToText": "pull open the curtains",
+                "motion": "pull bedroom window curtains wide open immediately",
+                "intensity": 1.15
+              },
+              {
+                "type": "jump_back",
+                "target": "sun",
+                "syncToText": "two sunrises",
+                "motion": "startled backward leap at second sunrise outside",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "flowVideo": "flow/ep003/scene-01-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Rule Change",
+      "layout": "stat-counter",
+      "kicker": "NEW SOLAR DAY",
+      "headline": "TWELVE HOURS PER DAY",
+      "highlightText": "TWELVE HOURS",
+      "narration": "Earth's solar day shrinks to twelve hours. Day and night switch faster.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 24,
+        "statTo": 12,
+        "statUnit": "hours",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth spins visibly twice as fast beneath a split day-and-night sky ribbon while the mascot watches the horizon whip rapidly."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Earth's solar day shrinks to twelve hours. Day and night switch faster.",
+          "visualPurpose": "Show Earth's doubled spin speed and rapid daylight-darkness alternation.",
+          "layout": "stat-counter",
+          "onScreenText": "24H TO 12H",
+          "visualIdea": "Cartoon mascot stands on a floating grassy cliff pointing toward a glowing spinning miniature Earth whose sunny golden hemisphere and starry indigo hemisphere whip past twice as fast.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character points at the accelerating Earth globe and swings its head left-right tracking the flashing sun and moon.",
+          "cameraDirection": "Vertical medium wide shot with upper 24% calm dark starfield sky and hero planet centered cleanly.",
+          "transitionToNext": "The spinning light-dark terminator dissolves into a split biology vs sunlight lab.",
+          "shotImage": "shots/ep003/scene-02-shot-01.jpg",
+          "flowPrompt": "2D stylized vector cartoon animation continuing directly from the exact start frame, keeping the mascot's front/three-quarter expressive face and eyes clearly visible toward camera (never turning back of head away): The cute white cartoon mascot points in amazement as the glowing mini Earth in mid-screen accelerates its spin smoothly; bright golden sunlight and deep starry night alternate rapidly across the spinning globe and sky while the mascot sways dizzily tracking the fast rotation. Subtle orbital camera drift, smooth 24fps motion, zero jump cuts, no text, no numbers.",
+          "worldEvents": [
+            {
+              "id": "day-night-cycle",
+              "type": "day_night_transition",
+              "target": "horizon",
+              "syncToText": "switch faster",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": "cycle",
+              "label": "12H CYCLE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.48,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "earth",
+                "syncToText": "shrinks to twelve hours",
+                "motion": "aim arm directly toward accelerating globe",
+                "intensity": 1.1
+              },
+              {
+                "type": "track_object",
+                "target": "sun",
+                "syncToText": "Day and night",
+                "motion": "track fast moving sun and night sky across horizon",
+                "intensity": 1
+              }
+            ]
+          },
+          "flowVideo": "flow/ep003/scene-02-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Biology",
+      "layout": "split-compare",
+      "kicker": "YOUR BODY CLOCK",
+      "headline": "BIOLOGY DOES NOT MATCH",
+      "highlightText": "DOES NOT MATCH",
+      "narration": "But your body clock still follows roughly twenty-four hours. It cannot instantly adjust.",
+      "characterPose": "exhausted",
+      "characterEmotion": "tired",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Sun: 12h",
+        "rightLabel": "Body: ~24h",
+        "customVisualIdea": "Contrast a racing amber sun-cycle flywheel with a heavy slow cyan biological hourglass/gear while the mascot yawns drowsily."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "But your body clock still follows roughly twenty-four hours. It cannot instantly adjust.",
+          "visualPurpose": "Visualize circadian inertia racing behind the doubled solar light cycle.",
+          "layout": "split-compare",
+          "onScreenText": "BODY: ~24H",
+          "visualIdea": "Tired mascot in a teal-and-amber studio yawns while clutching a warm mug as a fast golden sun-wheel streaks overhead and a slow heavy cyan hourglass-gear beside it turns steadily at half speed.",
+          "characterPose": "exhausted",
+          "characterEmotion": "tired",
+          "characterAction": "Character glances tiredly at the racing golden sun-orb above, shakes head drowsily, and lets out a wide comical yawn.",
+          "cameraDirection": "Vertical medium shot with upper 24% clean dark teal wall for headline readability.",
+          "transitionToNext": "The drowsy lab melts into a dreamlike cloud platform with two contrasting beds.",
+          "shotImage": "shots/ep003/scene-03-shot-01.jpg",
+          "flowPrompt": "2D stylized vector cartoon animation continuing directly from the exact start frame, keeping the mascot's front/three-quarter expressive face and eyes clearly visible toward camera (never turning back of head away): The sleepy white cartoon mascot yawns widely while holding a steaming coffee mug; above the mascot a glowing golden sun wheel spins briskly while beside the mascot on the right a heavy luminescent cyan hourglass and gears rotate very slowly and steadily. Gentle camera zoom-in on the exhausted mascot, zero jump cuts, no text, no numbers.",
+          "worldEvents": [
+            {
+              "id": "clock-overtake",
+              "type": "clock_transform",
+              "target": "clock_24h",
+              "syncToText": "cannot instantly",
+              "fromValue": 12,
+              "toValue": 24,
+              "unit": "h",
+              "label": "SOLAR LAPS BODY"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "clock_24h",
+                "syncToText": "body clock",
+                "motion": "tired gaze comparing fast solar wheel to slow inner rhythm",
+                "intensity": 1
+              },
+              {
+                "type": "yawn",
+                "target": null,
+                "syncToText": "instantly adjust",
+                "motion": "wide yawn and exhausted shoulder droop",
+                "intensity": 1.15
+              }
+            ]
+          },
+          "flowVideo": "flow/ep003/scene-03-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "Twist",
+      "layout": "warning-alert",
+      "kicker": "THE SURPRISE",
+      "headline": "WOULD YOU SLEEP TWICE?",
+      "highlightText": "SLEEP TWICE?",
+      "narration": "Would you sleep twice? Not necessarily. Two sunrises do not mean two bedtimes.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "One sleep",
+        "rightLabel": "Split sleep",
+        "customVisualIdea": "Mascot compares two floating contrasting beds—one sunlit, one moonlit—then playfully shrugs as one softly fades."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "Would you sleep twice? Not necessarily. Two sunrises do not mean two bedtimes.",
+          "visualPurpose": "Introduce and playfully resolve the misconception of automatically sleeping twice.",
+          "layout": "warning-alert",
+          "onScreenText": "NOT NECESSARILY!",
+          "visualIdea": "A single lone cartoon mascot (ONLY ONE mascot character in the scene) stands in the middle of a dreamy cliff between two floating stylized beds—one sunlit warm bed on the left and one cool moonlit bed on the right—raising both hands in a puzzled shrug while glancing between the two beds.",
+          "characterPose": "mindblown",
+          "characterEmotion": "curious",
+          "characterAction": "Character darts eyes left and right between the morning bed and midnight bed, shakes head no, and shrugs openly.",
+          "cameraDirection": "Vertical medium shot keeping top 24% clean night/twilight sky and two beds balanced in mid-frame.",
+          "transitionToNext": "Beds dissolve into a glowing mountain overlook choice.",
+          "shotImage": "shots/ep003/scene-04-shot-01.jpg",
+          "flowPrompt": "2D stylized vector cartoon animation continuing directly from the exact start frame, keeping the mascot's front/three-quarter expressive face and eyes clearly visible toward camera (never turning back of head away): The single confused cute white mascot stands centered on the floating cliff looking sharply from the sunlit warm bed on the left to the cool moonlit bed on the right, then shakes its head and lifts both hands in a cheerful shrug while the daytime bed gently turns translucent. Smooth gentle camera sway, zero jump cuts, no text, no numbers.",
+          "worldEvents": [
+            {
+              "id": "beds-appear",
+              "type": "object_appear",
+              "target": "bed_left",
+              "syncToText": "sleep twice",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "BED #1 & BED #2"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": "bed_left",
+                "syncToText": "Would you",
+                "motion": "glance sharply left to sunrise bed",
+                "intensity": 1.15
+              },
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "Not necessarily",
+                "motion": "crisp head shake dismissing two-bedtimes assumption",
+                "intensity": 1.15
+              },
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "two bedtimes",
+                "motion": "raise shoulders and hands into open shrug",
+                "intensity": 1.1
+              }
+            ]
+          },
+          "flowVideo": "flow/ep003/scene-04-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Outro",
+      "layout": "outro-twist",
+      "kicker": "WHAT HAPPENS IF",
+      "headline": "FOLLOW THE SUN OR BODY?",
+      "highlightText": "SUN OR BODY?",
+      "narration": "Sunrise or body clock? Watch our full episode.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Sunrise",
+        "rightLabel": "Body clock",
+        "customVisualIdea": "Cheerful mascot balances a glowing golden sun orb in one hand and a cyan bio-rhythm core in the other, inviting viewers to the full episode."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "Sunrise or body clock? Watch our full episode.",
+          "visualPurpose": "Invite viewers to open the related Long episode while summarizing the core trade-off.",
+          "layout": "outro-twist",
+          "onScreenText": "SUN OR BODY?",
+          "visualIdea": "Happy cartoon mascot stands on a scenic twilight cliff balancing a glowing miniature golden sun orb in its left palm and a luminous cyan bio-compass crystal in its right palm, smiling toward camera.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character playfully weighs the glowing sun orb and cyan bio-core, then smiles and beckons toward the viewer.",
+          "cameraDirection": "Vertical medium hero shot with deep starry twilight upper 24% clean for Shorts header and clean bottom margin for CTA.",
+          "transitionToNext": "Hold smiling hero frame cleanly for end-card CTA.",
+          "shotImage": "shots/ep003/scene-05-shot-01.jpg",
+          "flowPrompt": "2D stylized vector cartoon animation continuing directly from the exact start frame, keeping the mascot's front/three-quarter expressive face and eyes clearly visible toward camera (never turning back of head away): Cheerful white cartoon mascot stands on the twilight canyon cliff balancing a glowing golden sun sphere on the left and a radiant cyan bio-crystal orb on the right, weighing both hands playfully before smiling warmly and waving toward the viewer as stars twinkle overhead. Smooth slow pull-back, zero jump cuts, no text, no numbers.",
+          "worldEvents": [
+            {
+              "id": "cta-reveal",
+              "type": "object_appear",
+              "target": "full_episode_cta",
+              "syncToText": "Watch our full episode",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "WATCH FULL EPISODE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sunrise_option",
+                "syncToText": "Sunrise",
+                "motion": "lift left hand glowing golden sun orb",
+                "intensity": 1.1
+              },
+              {
+                "type": "point_to",
+                "target": "body_clock_option",
+                "syncToText": "body clock",
+                "motion": "lift right hand glowing cyan bio crystal",
+                "intensity": 1.1
+              },
+              {
+                "type": "look_at",
+                "target": "viewer",
+                "syncToText": "full episode",
+                "motion": "face viewer squarely with inviting smile",
+                "intensity": 1
+              }
+            ]
+          },
+          "flowVideo": "flow/ep003/scene-05-shot-01.mp4",
+          "flowVideoDurationSec": 7.93
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "2.0",
+  "videoTitle": "What If Gravity Stopped for 5 Seconds?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.4,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "ZERO GRAVITY FOR 5 SECONDS",
+      "highlightText": "5 SECONDS",
+      "narration": "What if gravity stopped for five seconds? You would drift right upward.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure pops off the ground in surprise as downward pull disappears."
+      },
+      "shots": [
+        {
+          "shotId": "shot-01a",
+          "narrationSegment": "What if gravity stopped for five seconds?",
+          "visualPurpose": "Introduce the core 5-second zero-gravity premise immediately",
+          "layout": "hook-title",
+          "onScreenText": "0G FOR 5 SECONDS",
+          "visualIdea": "Planet horizon beneath stick figure who bends knees then lifts gently above surface",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "crouches lightly then jumps off the ground into slow float",
+          "cameraDirection": "tilt-up follow-character",
+          "transitionToNext": "cut"
+        },
+        {
+          "shotId": "shot-01b",
+          "narrationSegment": "You would drift right upward.",
+          "visualPurpose": "Show unexpected upward inertia visually",
+          "layout": "narrator-explain",
+          "onScreenText": "UPWARD DRIFT",
+          "visualIdea": "Motion arc curve lifts character smoothly above surface horizon",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "sways limbs floating upward while spinning slightly for balance",
+          "cameraDirection": "zoom-out",
+          "transitionToNext": "fade"
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Tangential Inertia",
+      "layout": "stat-counter",
+      "kicker": "EARTH KEEPS SPINNING",
+      "headline": "FAST SIDEWAYS DRIFT",
+      "highlightText": "SIDEWAYS DRIFT",
+      "narration": "Earth spins at sixteen hundred seventy kilometers per hour, carrying loose things along tangents.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 0,
+        "statTo": 1670,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Counter climbs to 1670 km/h while tangent arrows peel outward from spinning Earth."
+      },
+      "shots": [
+        {
+          "shotId": "shot-02a",
+          "narrationSegment": "Earth spins at sixteen hundred seventy kilometers per hour,",
+          "visualPurpose": "Quantify equatorial Earth spin speed clearly with synced numeric counter",
+          "layout": "stat-counter",
+          "onScreenText": "0 -> 1670 km/h",
+          "visualIdea": "Large numeric counter sweeping from 0 to 1670 km/h",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "points toward animated speed dial leaning intently",
+          "cameraDirection": "push-in",
+          "transitionToNext": "morph"
+        },
+        {
+          "shotId": "shot-02b",
+          "narrationSegment": "carrying loose things along tangents.",
+          "visualPurpose": "Connect rotational velocity to straight-line tangent release",
+          "layout": "narrator-explain",
+          "onScreenText": "TANGENT MOTION",
+          "visualIdea": "Rotating Earth releasing straight-line velocity projectile tangent",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "balances against sideways drift bracing feet",
+          "cameraDirection": "pan-right",
+          "transitionToNext": "cut"
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Tangential Inertia",
+      "layout": "split-compare",
+      "kicker": "NO DOWNWARD PULL",
+      "headline": "AIR AND OBJECTS RISE",
+      "highlightText": "RISE",
+      "narration": "Oceans and air expand outward while anything unbolted rises above the ground.",
+      "characterPose": "explaining",
+      "characterEmotion": "shocked",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Air + Water",
+        "rightLabel": "Unbolted Objects",
+        "customVisualIdea": "Atmosphere waves expand while unbolted items rise beside anchored objects."
+      },
+      "shots": [
+        {
+          "shotId": "shot-03a",
+          "narrationSegment": "Oceans and air expand outward",
+          "visualPurpose": "Illustrate fluid atmosphere and ocean pressure expanding outward without gravity",
+          "layout": "narrator-explain",
+          "onScreenText": "AIR + WATER EXPAND",
+          "visualIdea": "Expanding ocean and atmosphere streamlines lifting off planet",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "gestures toward swirling atmospheric streamlines",
+          "cameraDirection": "zoom-out",
+          "transitionToNext": "cut"
+        },
+        {
+          "shotId": "shot-03b",
+          "narrationSegment": "while anything unbolted rises above the ground.",
+          "visualPurpose": "Contrast floating loose items with anchored structures",
+          "layout": "split-compare",
+          "onScreenText": "BOLTED vs UNBOLTED",
+          "visualIdea": "Split comparison card contrasting grounded vs rising unbolted state",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "hops upward hovering slightly as items rise",
+          "cameraDirection": "static",
+          "transitionToNext": "slide-up"
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "Gravity Returns",
+      "layout": "warning-alert",
+      "kicker": "SECOND FIVE",
+      "headline": "EVERYTHING SLAMS BACK DOWN",
+      "highlightText": "SLAMS BACK",
+      "narration": "At five seconds, gravity slams back on and pulls everything down hard.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Timeline switches to 5s snap and character drops safely back with impact dust."
+      },
+      "shots": [
+        {
+          "shotId": "shot-04a",
+          "narrationSegment": "At five seconds, gravity slams back on",
+          "visualPurpose": "Mark the sudden 5-second restoration of gravity",
+          "layout": "timeline-flow",
+          "onScreenText": "0S FLOAT -> 5S RETURN -> SNAP",
+          "visualIdea": "Progressive causal sequence snapping at 5 seconds",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "checks wrist watch widening eyes as timer hits 5 seconds",
+          "cameraDirection": "zoom-in",
+          "transitionToNext": "cut"
+        },
+        {
+          "shotId": "shot-04b",
+          "narrationSegment": "and pulls everything down hard.",
+          "visualPurpose": "Show downward drop and ground impact recovery",
+          "layout": "warning-alert",
+          "onScreenText": "SUDDEN DROP",
+          "visualIdea": "Warning impact pulse as downward gravity returns forcefully",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "falls downward and braces knees cleanly on landing",
+          "cameraDirection": "shake",
+          "transitionToNext": "fade"
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Outro",
+      "layout": "outro-twist",
+      "kicker": "THE BIG TAKEAWAY",
+      "headline": "GRAVITY HOLDS US TOGETHER",
+      "highlightText": "HOLDS US",
+      "narration": "Five weightless seconds change everything. Gravity quietly holds our world together.",
+      "characterPose": "pointing",
+      "characterEmotion": "happy",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stable glowing Earth orbit followed by brief channel brand CTA card."
+      },
+      "shots": [
+        {
+          "shotId": "shot-05a",
+          "narrationSegment": "Five weightless seconds change everything.",
+          "visualPurpose": "Show global scale impact before closing reflection",
+          "layout": "narrator-explain",
+          "onScreenText": "5 SECONDS = GLOBAL SHIFT",
+          "visualIdea": "Planet Earth rotating steadily after disturbance",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "leans calmly inspecting spinning planet model",
+          "cameraDirection": "zoom-out",
+          "transitionToNext": "fade"
+        },
+        {
+          "shotId": "shot-05b",
+          "narrationSegment": "Gravity quietly holds our world together.",
+          "visualPurpose": "Deliver crisp scientific takeaway with compact channel endcard",
+          "layout": "outro-twist",
+          "onScreenText": "INVISIBLE ANCHOR",
+          "visualIdea": "Compact What Happens If subscribe card at final second",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "smiles pointing cheerfully upward while leaning comfortably",
+          "cameraDirection": "static",
+          "transitionToNext": "cut"
+        }
+      ]
+    }
+  ]
+}

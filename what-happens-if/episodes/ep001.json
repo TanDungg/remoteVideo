@@ -1,0 +1,107 @@
+{
+  "videoTitle": "What If You Jumped on the Moon?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "JUMP ON THE MOON?",
+      "highlightText": "MOON?",
+      "narration": "What if you tried your biggest jump on the Moon?",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure on Moon, looking at Earth in sky, crouches before leap."
+      }
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Setup",
+      "layout": "stat-counter",
+      "kicker": "THE SECRET",
+      "headline": "ONE SIXTH THE GRAVITY",
+      "highlightText": "GRAVITY",
+      "narration": "Moon gravity is only about one sixth of Earth's gravity.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 1,
+        "statTo": 0.17,
+        "statUnit": "Earth g",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Big fraction meter moves from Earth 1.0 to Moon 0.17; no false height unit."
+      }
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Consequence",
+      "layout": "split-compare",
+      "kicker": "SAME TAKEOFF",
+      "headline": "AROUND SIX TIMES HIGHER",
+      "highlightText": "HIGHER",
+      "narration": "With the same takeoff speed, you could jump roughly six times higher.",
+      "characterPose": "running",
+      "characterEmotion": "happy",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Earth",
+        "rightLabel": "Moon",
+        "customVisualIdea": "Side-by-side stick figure parabolic jumps with similar initial kick; Moon arc sixfold taller."
+      }
+    },
+    {
+      "id": "scene-04",
+      "chapter": "Twist",
+      "layout": "warning-alert",
+      "kicker": "DON'T FORGET",
+      "headline": "YOU STILL FALL BACK",
+      "highlightText": "BACK",
+      "narration": "But you would still come down. And without a spacesuit, the vacuum is deadly.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Lunar stick figure descends, clear red outline around spacesuit; no injury depiction."
+      }
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Outro",
+      "layout": "outro-twist",
+      "kicker": "WHAT HAPPENS IF",
+      "headline": "WHERE WOULD YOU JUMP?",
+      "highlightText": "JUMP?",
+      "narration": "Would you try it? Subscribe for more science with a twist.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Character lands next to WHAT HAPPENS IF wordmark and small orbit icon."
+      }
+    }
+  ]
+}

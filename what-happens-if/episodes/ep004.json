@@ -1,0 +1,2652 @@
+{
+  "schemaVersion": "2.1",
+  "videoTitle": "What If the Moon Disappeared Tonight?",
+  "aspectRatio": "16:9",
+  "targetMinutes": 4.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "THE MOON VANISHES",
+      "highlightText": "VANISHES",
+      "narration": "Tonight, you look up for the Moon and find an empty sky. What if our closest cosmic neighbor simply disappeared?",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Moon icon blinks out in dark sky, stick figure points at vacant outline, one pulse radiates away."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "Tonight, you look up for the Moon and find an empty sky.",
+          "visualPurpose": "Deliver immediate Frame-1 disappearance hook in the night sky.",
+          "layout": "hook-title",
+          "onScreenText": "MOON VANISHED?!",
+          "visualIdea": "Full Moon vanishes into a dotted outline over an empty starry sky while character watches.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character looks up at the Moon vanishing from the night sky and jumps back in disbelief.",
+          "cameraDirection": "Push into the night sky beside the startled character.",
+          "transitionToNext": "Widen onto the vacant lunar orbit ring.",
+          "worldEvents": [
+            {
+              "id": "ep004-s01-vanish",
+              "type": "object_disappear",
+              "target": "moon",
+              "syncToText": "look up for the Moon",
+              "fromValue": 1,
+              "toValue": 0,
+              "unit": null,
+              "label": "EMPTY SKY"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "moon",
+                "syncToText": "Tonight, you look up",
+                "motion": "look sharply upward to Moon in night sky",
+                "intensity": 1.1
+              },
+              {
+                "type": "jump_back",
+                "target": "moon",
+                "syncToText": "find an empty sky",
+                "motion": "startled recoil step back at empty sky",
+                "intensity": 1.15
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "What if our closest cosmic neighbor simply disappeared?",
+          "visualPurpose": "Pose the central cosmic question directly beside the empty orbit.",
+          "layout": "hook-title",
+          "onScreenText": "NO MOON TONIGHT?",
+          "visualIdea": "Vacant Moon outline pulses against deep starry sky beside Earth orbit horizon.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Character points toward vacant sky location and shrugs.",
+          "cameraDirection": "Hold medium framing as question locks in.",
+          "transitionToNext": "Cut sharply to dramatic myth warnings.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "moon",
+                "syncToText": "closest cosmic neighbor",
+                "motion": "point toward empty lunar orbit",
+                "intensity": 1.05
+              },
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "simply disappeared",
+                "motion": "questioning shrug at empty orbit",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Hook",
+      "layout": "warning-alert",
+      "kicker": "THE FIRST MINUTE",
+      "headline": "WOULD EARTH BE DESTROYED?",
+      "highlightText": "DESTROYED?",
+      "narration": "Would oceans climb into giant walls? Would Earth suddenly fly off into space? The real answer is stranger and slower.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Two dramatic warning icons appear, then turn into question marks; keep Earth visibly intact."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Would oceans climb into giant walls? Would Earth suddenly fly off into space?",
+          "visualPurpose": "Surface dramatic viewer assumptions before correcting them.",
+          "layout": "warning-alert",
+          "onScreenText": "OCEAN CHAOS?!",
+          "visualIdea": "Warning alert shows giant walls icon turning into question marks while Earth stays intact.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character recoils nervously at the ocean wall and space escape warnings.",
+          "cameraDirection": "Quick zoom-in toward warning banner.",
+          "transitionToNext": "Dismiss exaggerated disaster alerts cleanly.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "ocean",
+                "syncToText": "giant walls",
+                "motion": "defensive recoil at ocean wall warning",
+                "intensity": 1.1
+              },
+              {
+                "type": "look_at",
+                "target": "earth",
+                "syncToText": "fly off into space",
+                "motion": "nervous glance toward Earth icon",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-02-shot-02",
+          "narrationSegment": "The real answer is stranger and slower.",
+          "visualPurpose": "Pivot from clickbait disaster to grounded orbital timeline.",
+          "layout": "narrator-explain",
+          "onScreenText": "STRANGER & SLOWER",
+          "visualIdea": "Calming science clock replaces crossed-out disaster warnings.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head at fake disaster and nods toward steady timeline.",
+          "cameraDirection": "Settle medium shot onto calm narrator.",
+          "transitionToNext": "Connect into three-part journey roadmap.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "real answer",
+                "motion": "calm head shake correcting disaster myth",
+                "intensity": 1.05
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "stranger and slower",
+                "motion": "knowing nod setting curious tone",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Hook",
+      "layout": "narrator-explain",
+      "kicker": "FOLLOW THE EFFECTS",
+      "headline": "START WITH ONE CHANGE",
+      "highlightText": "CHANGE",
+      "narration": "To find out, we will follow the missing Moon through our nights, our oceans, and our planet’s distant future.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Three icons labeled Night, Tides, and Future connect in sequence next to narrator."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "To find out, we will follow the missing Moon",
+          "visualPurpose": "Invite audience onto an active investigation path.",
+          "layout": "timeline-flow",
+          "onScreenText": "FOLLOW THE MOON",
+          "visualIdea": "Three investigation steps Night, Tides, and Future highlight beside narrator.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points toward the cosmic investigation trail.",
+          "cameraDirection": "Balanced side-by-side layout.",
+          "transitionToNext": "Steps illuminate in sequence.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sky",
+                "syncToText": "missing Moon",
+                "motion": "point directly to missing Moon roadmap",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-03-shot-02",
+          "narrationSegment": "through our nights, our oceans, and our planet’s distant future.",
+          "visualPurpose": "Preview all three scientific payoffs clearly.",
+          "layout": "timeline-flow",
+          "onScreenText": "NIGHTS -> OCEANS -> FUTURE",
+          "visualIdea": "Night sky, coastal tide bulge, and Earth gyroscope steps light up sequentially.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character tracks across the three discovery milestones and nods.",
+          "cameraDirection": "Wide clarifying hold across roadmap.",
+          "transitionToNext": "Transition cleanly to ground rule.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "calendar",
+                "syncToText": "nights, our oceans",
+                "motion": "sweep gaze across Night and Ocean panels",
+                "intensity": 1
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "distant future",
+                "motion": "confirming nod into first chapter",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Vanishing",
+      "layout": "narrator-explain",
+      "kicker": "THE GROUND RULE",
+      "headline": "IT DISAPPEARS WITHOUT IMPACT",
+      "highlightText": "IMPACT",
+      "narration": "Here is our rule: the Moon vanishes without exploding, leaving no debris. Earth and the Sun otherwise begin exactly as before.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Show clean disappearance of Moon; dotted orbit remains temporarily, no explosion."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "Here is our rule: the Moon vanishes without exploding, leaving no debris.",
+          "visualPurpose": "Define clean thought-experiment boundary without distraction.",
+          "layout": "narrator-explain",
+          "onScreenText": "NO EXPLOSION · NO DEBRIS",
+          "visualIdea": "Clean disappearance of Moon leaving dotted orbit outline in space with zero debris.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points to empty orbit and shakes head gently at debris myth.",
+          "cameraDirection": "Clean orbital frame.",
+          "transitionToNext": "Confirm Earth and Sun remain intact.",
+          "worldEvents": [
+            {
+              "id": "ep004-s04-clean",
+              "type": "object_disappear",
+              "target": "moon",
+              "syncToText": "vanishes without exploding",
+              "fromValue": 1,
+              "toValue": 0,
+              "unit": null,
+              "label": "CLEAN VANISH"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "moon",
+                "syncToText": "Moon vanishes",
+                "motion": "point clearly to empty lunar orbit",
+                "intensity": 1
+              },
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "leaving no debris",
+                "motion": "clear head shake reinforcing clean vanish rule",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-04-shot-02",
+          "narrationSegment": "Earth and the Sun otherwise begin exactly as before.",
+          "visualPurpose": "Confirm baseline orbital conditions remain untouched.",
+          "layout": "split-compare",
+          "onScreenText": "Earth Intact | Sun Steady",
+          "visualIdea": "Compare steady Earth rotation and unchanging Sun gravity.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character looks calmly between intact Earth and Sun and nods.",
+          "cameraDirection": "Stable explanatory frame.",
+          "transitionToNext": "Transition to cosmic distance gauge.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "nod",
+                "target": "earth",
+                "syncToText": "exactly as before",
+                "motion": "steady nod confirming unchanged baseline",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "The Vanishing",
+      "layout": "stat-counter",
+      "kicker": "COSMIC DISTANCE",
+      "headline": "ABOUT 384,000 KILOMETERS",
+      "highlightText": "KILOMETERS",
+      "narration": "The Moon normally orbits roughly three hundred eighty-four thousand kilometers away. Yet its light and gravity already shape life here.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 0,
+        "statTo": 384000,
+        "statUnit": "km",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Scale diagram Earth and Moon, approximate distance line and count-up."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "The Moon normally orbits roughly three hundred eighty-four thousand kilometers away.",
+          "visualPurpose": "Quantify the real orbital gap with animated stat counter.",
+          "layout": "stat-counter",
+          "onScreenText": "0 -> 384,000 km",
+          "visualIdea": "Large numeric counter climbs from zero to 384,000 km beside orbiting Earth diagram.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points right at the climbing distance counter.",
+          "cameraDirection": "Emphasize large numeric distance readout.",
+          "transitionToNext": "Connect distance back to Earth life.",
+          "worldEvents": [
+            {
+              "id": "ep004-s05-km",
+              "type": "number_counter",
+              "target": "counter",
+              "syncToText": "eighty-four thousand",
+              "fromValue": 0,
+              "toValue": 384000,
+              "unit": "km",
+              "label": "AVG DISTANCE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "counter",
+                "syncToText": "eighty-four thousand",
+                "motion": "point right at climbing 384,000 km counter",
+                "intensity": 1.1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-05-shot-02",
+          "narrationSegment": "Yet its light and gravity already shape life here.",
+          "visualPurpose": "Bridge cosmic distance to tangible terrestrial consequences.",
+          "layout": "narrator-explain",
+          "onScreenText": "LIGHT + GRAVITY MATTER",
+          "visualIdea": "Ocean waves and moonlight connect across space to Earth.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character tracks back toward Earth impact.",
+          "cameraDirection": "Medium framing back toward Earth.",
+          "transitionToNext": "Cut cleanly to Earth solar orbit.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "earth",
+                "syncToText": "shape life here",
+                "motion": "look attentively back toward Earth",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "chapter": "The Vanishing",
+      "layout": "narrator-explain",
+      "kicker": "THE EMPTY ORBIT",
+      "headline": "EARTH KEEPS ORBITING THE SUN",
+      "highlightText": "SUN",
+      "narration": "Earth does not lose its orbit around the Sun. The Sun’s gravity still dominates our journey through the solar system.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth continues its orbital track around Sun; empty lunar orbit fades; no violent movement."
+      },
+      "shots": [
+        {
+          "shotId": "scene-06-shot-01",
+          "narrationSegment": "Earth does not lose its orbit around the Sun.",
+          "visualPurpose": "Deliver reassuring early orbit payoff.",
+          "layout": "warning-alert",
+          "onScreenText": "SOLAR ORBIT HOLDS",
+          "visualIdea": "Cross out orbital escape myth while Earth remains calmly on track.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character shakes head firmly at the orbit-escape misconception.",
+          "cameraDirection": "Close clarification framing.",
+          "transitionToNext": "Reveal yellow Sun gravitational anchor.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "does not lose",
+                "motion": "reassuring head shake clearing escape myth",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-06-shot-02",
+          "narrationSegment": "The Sun’s gravity still dominates our journey through the solar system.",
+          "visualPurpose": "Visualize overwhelming solar orbital stability.",
+          "layout": "narrator-explain",
+          "onScreenText": "SUN GRAVITY DOMINATES",
+          "visualIdea": "Earth steadily orbits the Sun along clean elliptical track while empty Moon ring fades.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character tracks steady Earth orbiting yellow Sun.",
+          "cameraDirection": "Wide solar-system view beside narrator.",
+          "transitionToNext": "Swipe smoothly into first night-sky visual payoff.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "earth",
+                "syncToText": "still dominates",
+                "motion": "trace steady Earth orbit around Sun",
+                "intensity": 1
+              },
+              {
+                "type": "nod",
+                "target": "sun",
+                "syncToText": "solar system",
+                "motion": "confirming nod at Sun gravity",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "chapter": "The Vanishing",
+      "layout": "timeline-flow",
+      "kicker": "FIRST CHANGE",
+      "headline": "LOOK AT THE NIGHT SKY",
+      "highlightText": "SKY",
+      "narration": "The first thing you would notice is visual. A night with a full Moon would suddenly look much darker.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Moonlit town transitions to darker version with same stars and buildings."
+      },
+      "shots": [
+        {
+          "shotId": "scene-07-shot-01",
+          "narrationSegment": "The first thing you would notice is visual.",
+          "visualPurpose": "Focus viewer attention on immediate night-sky perception.",
+          "layout": "narrator-explain",
+          "onScreenText": "FIRST VISIBLE SHIFT",
+          "visualIdea": "Night horizon moonlit glow shifts into moonless starry silhouette.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character leans back and gazes high into night sky.",
+          "cameraDirection": "Tilt upward alongside sky view.",
+          "transitionToNext": "Drop brightness dramatically for full-Moon comparison.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "sky",
+                "syncToText": "notice is visual",
+                "motion": "gaze upward expecting night sky change",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-07-shot-02",
+          "narrationSegment": "A night with a full Moon would suddenly look much darker.",
+          "visualPurpose": "Show clear immediate drop in ambient moonlight.",
+          "layout": "timeline-flow",
+          "onScreenText": "FULL MOON -> DARK NIGHT",
+          "visualIdea": "Moonlit town lights step into moonless starry airglow nightscape.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Character recoils subtly as full-Moon illumination drops away.",
+          "cameraDirection": "Smooth lighting transition across town horizon.",
+          "transitionToNext": "Split into Full-Moon versus Moonless side-by-side.",
+          "worldEvents": [
+            {
+              "id": "ep004-s07-dim",
+              "type": "day_night_transition",
+              "target": "sky",
+              "syncToText": "much darker",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "MOONLESS SKY"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "sky",
+                "syncToText": "much darker",
+                "motion": "subtle surprised lean back as sky darkens",
+                "intensity": 0.95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "chapter": "Darker Nights",
+      "layout": "split-compare",
+      "kicker": "MOONLIGHT",
+      "headline": "FULL MOON VERSUS NO MOON",
+      "highlightText": "MOON",
+      "narration": "Moonlight is reflected sunlight. It is bright enough to cast shadows, so losing it changes the appearance of many nights.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Full-Moon Night",
+        "rightLabel": "Moonless Night",
+        "customVisualIdea": "Compare moonlit shadow of tree with a dark night; clearly label full-Moon conditions."
+      },
+      "shots": [
+        {
+          "shotId": "scene-08-shot-01",
+          "narrationSegment": "Moonlight is reflected sunlight.",
+          "visualPurpose": "Teach true physical origin of moonlight quickly.",
+          "layout": "narrator-explain",
+          "onScreenText": "REFLECTED SUNLIGHT",
+          "visualIdea": "Sunlight beam bounces off Moon toward night horizon shadows.",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points upward explaining reflected sunlight.",
+          "cameraDirection": "Clean optical reflection layout.",
+          "transitionToNext": "Compare shadow brightness before and after.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "moon",
+                "syncToText": "reflected sunlight",
+                "motion": "point upward to reflecting Moon",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-08-shot-02",
+          "narrationSegment": "It is bright enough to cast shadows, so losing it changes the appearance of many nights.",
+          "visualPurpose": "Contrast bright full-Moon shadows against dark moonless sky.",
+          "layout": "split-compare",
+          "onScreenText": "Full-Moon Night | Moonless Night",
+          "visualIdea": "Side-by-side comparison of moonlit tree shadows versus dark starlit moonless night.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character gestures across Full-Moon card to Moonless card.",
+          "cameraDirection": "Even split comparison beside narrator.",
+          "transitionToNext": "Reveal stars, planets, and airglow.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "clock_12h",
+                "syncToText": "cast shadows",
+                "motion": "point left to Full-Moon Night card",
+                "intensity": 1
+              },
+              {
+                "type": "point_to",
+                "target": "clock_24h",
+                "syncToText": "appearance of many nights",
+                "motion": "point right to Moonless Night card",
+                "intensity": 1.05
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "chapter": "Darker Nights",
+      "layout": "narrator-explain",
+      "kicker": "NOT TOTAL DARKNESS",
+      "headline": "THE STARS STILL SHINE",
+      "highlightText": "SHINE",
+      "narration": "But night would not become perfectly black. Stars, planets, airglow, and artificial lights would still illuminate parts of our world.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Show stars, planets, city lights and subtle atmospheric glow against near-black background."
+      },
+      "shots": [
+        {
+          "shotId": "scene-09-shot-01",
+          "narrationSegment": "But night would not become perfectly black.",
+          "visualPurpose": "Correct common overstatement about total pitch-black night.",
+          "layout": "warning-alert",
+          "onScreenText": "NOT PITCH BLACK",
+          "visualIdea": "Cross out pitch-black misconception against subtle night glow.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head clearly correcting pitch-black assumption.",
+          "cameraDirection": "Focused warning debunk card.",
+          "transitionToNext": "Reveal remaining light sources in night sky.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "perfectly black",
+                "motion": "head shake correcting pitch-black night myth",
+                "intensity": 1.1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-09-shot-02",
+          "narrationSegment": "Stars, planets, airglow, and artificial lights would still illuminate parts of our world.",
+          "visualPurpose": "Show distinct atmospheric airglow and city lights visualization.",
+          "layout": "narrator-explain",
+          "onScreenText": "STARS + AIRGLOW + CITIES",
+          "visualIdea": "Moonless night shows twinkling stars, green-cyan airglow band, and glowing city lights.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points across stars and atmospheric airglow glow.",
+          "cameraDirection": "Wide dark sky vista.",
+          "transitionToNext": "Spotlight nocturnal wildlife in woods.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sky",
+                "syncToText": "Stars, planets, airglow",
+                "motion": "point toward stars and glowing cyan airglow",
+                "intensity": 1.05
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "chapter": "Darker Nights",
+      "layout": "narrator-explain",
+      "kicker": "WILDLIFE",
+      "headline": "NIGHT HUNTERS MUST ADAPT",
+      "highlightText": "ADAPT",
+      "narration": "Animals that navigate or hunt by moonlight could behave differently. Some predators and prey already respond to lunar brightness.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Owl and mouse silhouettes beside shifting moonlight slider; avoid exact biological outcome."
+      },
+      "shots": [
+        {
+          "shotId": "scene-10-shot-01",
+          "narrationSegment": "Animals that navigate or hunt by moonlight could behave differently.",
+          "visualPurpose": "Show dedicated nocturnal owl hunting visualization under dimming skies.",
+          "layout": "narrator-explain",
+          "onScreenText": "NOCTURNAL WILDLIFE",
+          "visualIdea": "Stylized owl and mouse silhouettes appear beside moonlight brightness gauge.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks toward nocturnal owl reacting to dimmer sky.",
+          "cameraDirection": "Focus closely on owl silhouette in forest night.",
+          "transitionToNext": "Pan across to ground prey and intensity meter.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "owl",
+                "syncToText": "navigate or hunt",
+                "motion": "look closely toward perched owl silhouette",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-10-shot-02",
+          "narrationSegment": "Some predators and prey already respond to lunar brightness.",
+          "visualPurpose": "Explain predator-prey behavioral response accurately without exaggeration.",
+          "layout": "narrator-explain",
+          "onScreenText": "MOONLIGHT METER DROPS",
+          "visualIdea": "Mouse silhouette and moonlight intensity slider drop steadily.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character points right toward mouse and sliding brightness gauge.",
+          "cameraDirection": "Close inspection of moonlight slider.",
+          "transitionToNext": "Transition to fading Moon phases on calendar.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "mouse",
+                "syncToText": "predators and prey",
+                "motion": "point toward ground mouse silhouette",
+                "intensity": 1
+              },
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "lunar brightness",
+                "motion": "nuanced shrug showing varying wildlife behavior",
+                "intensity": 0.95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "chapter": "Darker Nights",
+      "layout": "timeline-flow",
+      "kicker": "HUMAN CULTURE",
+      "headline": "NO MORE MOON PHASES",
+      "highlightText": "PHASES",
+      "narration": "The familiar cycle of crescents and full Moons would be gone. Calendars, traditions, and night-sky observations would feel different.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Animated lunar phases fade one by one into empty frames; a calendar icon remains."
+      },
+      "shots": [
+        {
+          "shotId": "scene-11-shot-01",
+          "narrationSegment": "The familiar cycle of crescents and full Moons would be gone.",
+          "visualPurpose": "Show visual disappearance of monthly lunar phases.",
+          "layout": "timeline-flow",
+          "onScreenText": "CRESCENT -> FULL -> GONE",
+          "visualIdea": "Lunar phases progression fades into empty dotted circles.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character tracks across dimming lunar phases.",
+          "cameraDirection": "Sequential phase chart.",
+          "transitionToNext": "Move focus to human calendars and traditions.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "calendar",
+                "syncToText": "crescents and full Moons",
+                "motion": "scan dimming Moon phase stages",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-11-shot-02",
+          "narrationSegment": "Calendars, traditions, and night-sky observations would feel different.",
+          "visualPurpose": "Reflect human cultural connection to lunar cycles.",
+          "layout": "narrator-explain",
+          "onScreenText": "NO LUNAR PHASES",
+          "visualIdea": "Calendar and astronomical telescope sit under moonless starry night.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character shrugs thoughtfully looking at empty calendar sky.",
+          "cameraDirection": "Balanced cultural close-up.",
+          "transitionToNext": "Drop steeply into ocean gravity pivot.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "feel different",
+                "motion": "thoughtful shrug over missing lunar calendar marker",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "chapter": "Darker Nights",
+      "layout": "warning-alert",
+      "kicker": "BUT THERE IS MORE",
+      "headline": "THE BIGGER CHANGE IS BELOW",
+      "highlightText": "BELOW",
+      "narration": "The darkest sky is only the obvious part. Under the oceans, the Moon pulls on our planet every single day.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Camera dives from dark sky to ocean cross-section, wavy force arrows below surface."
+      },
+      "shots": [
+        {
+          "shotId": "scene-12-shot-01",
+          "narrationSegment": "The darkest sky is only the obvious part.",
+          "visualPurpose": "Deliver mid-episode retention hook signaling a deeper layer.",
+          "layout": "warning-alert",
+          "onScreenText": "WAIT FOR THE OCEANS",
+          "visualIdea": "Sky warning fades downward toward ocean surface ripples.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character recoils subtly preparing viewers for bigger revelation.",
+          "cameraDirection": "Tight punch push-in.",
+          "transitionToNext": "Dive beneath ocean surface.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "sky",
+                "syncToText": "obvious part",
+                "motion": "dramatic pivot recoil before diving below surface",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-12-shot-02",
+          "narrationSegment": "Under the oceans, the Moon pulls on our planet every single day.",
+          "visualPurpose": "Transition dramatically from atmosphere into planetary ocean gravity.",
+          "layout": "narrator-explain",
+          "onScreenText": "DAILY TIDAL PULL",
+          "visualIdea": "Deep ocean cross section highlights relentless lunar gravitational pull.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points sharply down toward underwater tidal forces.",
+          "cameraDirection": "Dive downward to Earth ocean layer.",
+          "transitionToNext": "Reveal schematic two-bulge tidal Earth.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "ocean",
+                "syncToText": "Under the oceans",
+                "motion": "point decisively down toward oceanic forces",
+                "intensity": 1.15
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "chapter": "The Oceans",
+      "layout": "narrator-explain",
+      "kicker": "TIDES 101",
+      "headline": "THE MOON DRIVES TIDES",
+      "highlightText": "TIDES",
+      "narration": "The Moon pulls unevenly on different parts of Earth. That difference helps create the changing ocean levels we call tides.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth ocean shell with simplified two bulges and tidal arrows; explicitly schematic."
+      },
+      "shots": [
+        {
+          "shotId": "scene-13-shot-01",
+          "narrationSegment": "The Moon pulls unevenly on different parts of Earth.",
+          "visualPurpose": "Show spatial differential gravity pull clearly on schematic Earth.",
+          "layout": "narrator-explain",
+          "onScreenText": "UNEVEN GRAVITY PULL",
+          "visualIdea": "Moon exerts stronger near-side vector arrow on Earth ocean shell (schematic).",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points toward Moon pull arrow on Earth.",
+          "cameraDirection": "Clear vector diagram framing.",
+          "transitionToNext": "Zoom gently as tidal bulges elongate.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "moon",
+                "syncToText": "pulls unevenly",
+                "motion": "point to Moon uneven gravity pull arrow",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-13-shot-02",
+          "narrationSegment": "That difference helps create the changing ocean levels we call tides.",
+          "visualPurpose": "Connect gravitational gradient directly to everyday tides.",
+          "layout": "narrator-explain",
+          "onScreenText": "SCHEMATIC · TIDAL BULGES",
+          "visualIdea": "Earth ocean shell stretches into dual opposing tidal bulges along Moon axis.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character tracks ocean bulge stretching around Earth.",
+          "cameraDirection": "Side schematic holding bulge animation.",
+          "transitionToNext": "Bring yellow Sun tidal arrow into play.",
+          "worldEvents": [
+            {
+              "id": "ep004-s13-tide",
+              "type": "tidal_bulge_change",
+              "target": "tide_graph",
+              "syncToText": "changing ocean levels",
+              "fromValue": 1.12,
+              "toValue": 1.44,
+              "unit": null,
+              "label": "SCHEMATIC"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "tide_graph",
+                "syncToText": "call tides",
+                "motion": "follow two tidal bulges stretching around Earth",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-14",
+      "chapter": "The Oceans",
+      "layout": "split-compare",
+      "kicker": "MOON AND SUN",
+      "headline": "TWO GRAVITY SOURCES",
+      "highlightText": "SOURCES",
+      "narration": "But the Moon is not alone. The Sun also creates tides, although its tide-generating effect is smaller than the Moon’s.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Lunar tides",
+        "rightLabel": "Solar tides",
+        "customVisualIdea": "Two bodies exert tide arrows toward Earth; Moon influence thicker than Sun; not to scale."
+      },
+      "shots": [
+        {
+          "shotId": "scene-14-shot-01",
+          "narrationSegment": "But the Moon is not alone.",
+          "visualPurpose": "Pause briefly to introduce second cosmic tide maker.",
+          "layout": "narrator-explain",
+          "onScreenText": "ENTER THE SUN",
+          "visualIdea": "Glowing yellow Sun reveals solar tidal arrow alongside Moon.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks up enthusiastically as Sun vector appears.",
+          "cameraDirection": "Widen view to include solar gravity.",
+          "transitionToNext": "Compare lunar versus solar tide magnitude.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "sun",
+                "syncToText": "not alone",
+                "motion": "look brightly upward at yellow Sun tide source",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-14-shot-02",
+          "narrationSegment": "The Sun also creates tides, although its tide-generating effect is smaller than the Moon’s.",
+          "visualPurpose": "Contrast relative Moon and Sun tidal pull strengths accurately.",
+          "layout": "split-compare",
+          "onScreenText": "Lunar tides | Solar tides",
+          "visualIdea": "Compare thicker lunar pull card with yellow solar tide pull card.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points left to Lunar tides then right to smaller Solar tides.",
+          "cameraDirection": "Side-by-side gravitational comparison.",
+          "transitionToNext": "Cut into Myth Check ocean warning.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "clock_12h",
+                "syncToText": "creates tides",
+                "motion": "point to Lunar tides panel",
+                "intensity": 1
+              },
+              {
+                "type": "point_to",
+                "target": "clock_24h",
+                "syncToText": "smaller than the Moon’s",
+                "motion": "point right to Solar tides panel",
+                "intensity": 1.05
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-15",
+      "chapter": "The Oceans",
+      "layout": "warning-alert",
+      "kicker": "MYTH CHECK",
+      "headline": "THE OCEANS DO NOT VANISH",
+      "highlightText": "VANISH",
+      "narration": "Remove the Moon and tides would not disappear. Solar tides would remain, while local coastlines would respond in complicated ways.",
+      "characterPose": "bracing",
+      "characterEmotion": "neutral",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Cross out empty dry-ocean illustration, replace with solar-tide wave and small ocean."
+      },
+      "shots": [
+        {
+          "shotId": "scene-15-shot-01",
+          "narrationSegment": "Remove the Moon and tides would not disappear.",
+          "visualPurpose": "Directly refute the myth of completely dead/dry oceans.",
+          "layout": "warning-alert",
+          "onScreenText": "TIDES DO NOT VANISH",
+          "visualIdea": "Crossed-out empty dry-ocean and megawave misconception banner.",
+          "characterPose": "bracing",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head firmly dismissing the zero-tide myth.",
+          "cameraDirection": "Zoom-focus correction alert.",
+          "transitionToNext": "Reveal continuing solar waves.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "would not disappear",
+                "motion": "firm head shake dismissing frozen ocean myth",
+                "intensity": 1.15
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-15-shot-02",
+          "narrationSegment": "Solar tides would remain, while local coastlines would respond in complicated ways.",
+          "visualPurpose": "Show ongoing solar tides adjusting across diverse coasts.",
+          "layout": "narrator-explain",
+          "onScreenText": "SOLAR TIDES REMAIN",
+          "visualIdea": "Earth ocean shell settles smoothly into smaller solar tidal bulge.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character points smoothly toward continuing solar ocean wave.",
+          "cameraDirection": "Settle onto steady solar tidal diagram.",
+          "transitionToNext": "Cut to coastline shape comparison.",
+          "worldEvents": [
+            {
+              "id": "ep004-s15-solar",
+              "type": "tidal_bulge_change",
+              "target": "tide_graph",
+              "syncToText": "Solar tides would remain",
+              "fromValue": 1.38,
+              "toValue": 0.94,
+              "unit": null,
+              "label": "SOLAR REMAINS"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "tide_graph",
+                "syncToText": "Solar tides would remain",
+                "motion": "point cleanly to continuing solar ocean bulge",
+                "intensity": 1.05
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-16",
+      "chapter": "The Oceans",
+      "layout": "narrator-explain",
+      "kicker": "NOT THE SAME EVERYWHERE",
+      "headline": "COASTLINES HAVE THEIR OWN RULES",
+      "highlightText": "RULES",
+      "narration": "The shape of bays, the depth of water, and nearby land affect tidal height. There is no universal number for every beach.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Side-by-side coast shapes and different wave heights; no invented meters."
+      },
+      "shots": [
+        {
+          "shotId": "scene-16-shot-01",
+          "narrationSegment": "The shape of bays, the depth of water, and nearby land affect tidal height.",
+          "visualPurpose": "Show local geography driving tidal amplitude differences.",
+          "layout": "narrator-explain",
+          "onScreenText": "COAST GEOMETRY MATTERS",
+          "visualIdea": "Coastline bay shapes and shallow shelves modulate local tidal heights.",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points to coastline bay shapes affecting tide heights.",
+          "cameraDirection": "Coastal cross-section comparison.",
+          "transitionToNext": "Emphasize local unpredictability honestly.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "coast",
+                "syncToText": "shape of bays",
+                "motion": "point to bay and shelf depth profiles",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-16-shot-02",
+          "narrationSegment": "There is no universal number for every beach.",
+          "visualPurpose": "Reinforce quantitative honesty without inventing single meter values.",
+          "layout": "split-compare",
+          "onScreenText": "Narrow Bay | Open Coast",
+          "visualIdea": "Compare distinct coastline geometries with varying local solar ripples.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shrugs honestly reinforcing there is no single universal height.",
+          "cameraDirection": "Side-by-side beach profile framing.",
+          "transitionToNext": "Transition into momentum timeline.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "no universal number",
+                "motion": "candid shrug reinforcing no universal value",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-17",
+      "chapter": "The Oceans",
+      "layout": "timeline-flow",
+      "kicker": "AFTER THE CHANGE",
+      "headline": "TIDAL PATTERNS WOULD READJUST",
+      "highlightText": "READJUST",
+      "narration": "Existing tides would keep moving as the ocean adjusts. It would not be a magical switch from waves to perfectly still water.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Wave chart changes from compound pattern into smaller solar-driven rhythm gradually."
+      },
+      "shots": [
+        {
+          "shotId": "scene-17-shot-01",
+          "narrationSegment": "Existing tides would keep moving as the ocean adjusts.",
+          "visualPurpose": "Show real physical inertia rather than instantaneous pause.",
+          "layout": "timeline-flow",
+          "onScreenText": "MOMENTUM -> SOLAR TIDE",
+          "visualIdea": "Animated bulge chart adjusts cleanly from lunar pattern into solar rhythm.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character tracks ocean momentum readjusting.",
+          "cameraDirection": "Horizontal wave transition progression.",
+          "transitionToNext": "Refute instant flat-water cut.",
+          "worldEvents": [
+            {
+              "id": "ep004-s17-adj",
+              "type": "tidal_bulge_change",
+              "target": "tide_graph",
+              "syncToText": "ocean adjusts",
+              "fromValue": 1.4,
+              "toValue": 0.92,
+              "unit": null,
+              "label": "SOLAR RHYTHM"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "tide_graph",
+                "syncToText": "keep moving",
+                "motion": "track ocean momentum gradually settling",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-17-shot-02",
+          "narrationSegment": "It would not be a magical switch from waves to perfectly still water.",
+          "visualPurpose": "Correct cartoon switch-off trope calmly.",
+          "layout": "narrator-explain",
+          "onScreenText": "NO INSTANT STILLNESS",
+          "visualIdea": "Gentle waves keep rolling under solar pull rather than stopping cold.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head softly and nods in reassurance.",
+          "cameraDirection": "Smooth hold over rolling solar tides.",
+          "transitionToNext": "Shift focus toward intertidal wetlands.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "magical switch",
+                "motion": "gentle head shake rejecting instant off-switch",
+                "intensity": 1
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "perfectly still",
+                "motion": "calm nod reinforcing real physics",
+                "intensity": 0.95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-18",
+      "chapter": "The Oceans",
+      "layout": "narrator-explain",
+      "kicker": "BEYOND THE BEACH",
+      "headline": "COASTAL LIFE FEELS IT",
+      "highlightText": "IT",
+      "narration": "Tidal wetlands and shoreline ecosystems depend on recurring flooding and exposure. A changed tidal rhythm could reshape those habitats.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Mangrove, tide pool, crabs and marsh grasses animate at changing waterlines; avoid doomsday claim."
+      },
+      "shots": [
+        {
+          "shotId": "scene-18-shot-01",
+          "narrationSegment": "Tidal wetlands and shoreline ecosystems depend on recurring flooding and exposure.",
+          "visualPurpose": "Highlight ecological dependence on regular intertidal zones.",
+          "layout": "narrator-explain",
+          "onScreenText": "INTERTIDAL ECOSYSTEMS",
+          "visualIdea": "Coastal wildlife habitat and waterline exposure levels appear in shoreline view.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks down closely at coastal wetland waterline.",
+          "cameraDirection": "Closer inspection beside shoreline panel.",
+          "transitionToNext": "Show habitat boundary shift.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "coast",
+                "syncToText": "wetlands and shoreline",
+                "motion": "look closely down at intertidal wetland panel",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-18-shot-02",
+          "narrationSegment": "A changed tidal rhythm could reshape those habitats.",
+          "visualPurpose": "Explain habitat boundary reorganization fairly.",
+          "layout": "narrator-explain",
+          "onScreenText": "HABITATS RESHAPE",
+          "visualIdea": "Waterline indicator drops leaving exposed intertidal boundary zones.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points carefully to changing habitat exposure line.",
+          "cameraDirection": "Hold on shoreline waterline slider.",
+          "transitionToNext": "Cut to ships and port operations.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "owl",
+                "syncToText": "reshape those habitats",
+                "motion": "point to shifting coastal intensity indicator",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-19",
+      "chapter": "The Oceans",
+      "layout": "narrator-explain",
+      "kicker": "EVERYDAY PRACTICAL EFFECTS",
+      "headline": "PORTS AND FISHERS ADAPT",
+      "highlightText": "ADAPT",
+      "narration": "Ships, coastal planners, and fishers would need revised tide predictions. A changed tide pattern matters even without global destruction.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Port tide gauge, ship and fisherman compare old versus new schedule cards."
+      },
+      "shots": [
+        {
+          "shotId": "scene-19-shot-01",
+          "narrationSegment": "Ships, coastal planners, and fishers would need revised tide predictions.",
+          "visualPurpose": "Show practical human impact on maritime navigation and schedules.",
+          "layout": "narrator-explain",
+          "onScreenText": "REVISED PORT TABLES",
+          "visualIdea": "Harbor tide clock and prediction log recalibrate to solar tidal timing.",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points right to updating port schedule gauge.",
+          "cameraDirection": "Clean explanatory panel beside standing character.",
+          "transitionToNext": "Synthesize practical consequence calmly.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "port",
+                "syncToText": "revised tide predictions",
+                "motion": "point to updating port prediction chart",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-19-shot-02",
+          "narrationSegment": "A changed tide pattern matters even without global destruction.",
+          "visualPurpose": "Reinforce balanced scientific tone free of catastrophe hype.",
+          "layout": "narrator-explain",
+          "onScreenText": "MATTERS WITHOUT CHAOS",
+          "visualIdea": "Steady coastal ports adapt smoothly to revised solar tide clock.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character nods firmly summing up real ocean takeaway.",
+          "cameraDirection": "Balanced wide hold.",
+          "transitionToNext": "Zoom way out across deep geological time.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "without global destruction",
+                "motion": "calm nod emphasizing practical impact",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-20",
+      "chapter": "The Living Planet",
+      "layout": "narrator-explain",
+      "kicker": "LONG TERM",
+      "headline": "THE MOON STEADIES OUR TILT",
+      "highlightText": "TILT",
+      "narration": "Now skip far into the future. The Moon helps stabilize Earth’s axial tilt, which influences how our seasons behave.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth axial tilt gyroscope held stable by subtle moon orbit outline; narrator points."
+      },
+      "shots": [
+        {
+          "shotId": "scene-20-shot-01",
+          "narrationSegment": "Now skip far into the future.",
+          "visualPurpose": "Signal dramatic time-scale leap clearly to viewer.",
+          "layout": "timeline-flow",
+          "onScreenText": "NOW -> MILLIONS OF YEARS",
+          "visualIdea": "Timeline leaps across millennia indicators toward deep geological future.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks eagerly forward across expanding timescale.",
+          "cameraDirection": "Zoom smoothly into deep-time transition.",
+          "transitionToNext": "Reveal Earth spinning 23.5-degree gyroscope.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "calendar",
+                "syncToText": "far into the future",
+                "motion": "glance excitedly ahead into deep-time jump",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-20-shot-02",
+          "narrationSegment": "The Moon helps stabilize Earth’s axial tilt, which influences how our seasons behave.",
+          "visualPurpose": "Teach lunar axial-tilt stabilization visually using spinning gyroscope.",
+          "layout": "narrator-explain",
+          "onScreenText": "AXIAL TILT STABILIZER",
+          "visualIdea": "Tilted spinning Earth axial tilt gyroscope steadied inside faint orbit ring.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points cleanly at tilted Earth axis gyroscope.",
+          "cameraDirection": "Medium shot featuring spinning Earth axis.",
+          "transitionToNext": "Animate slow wobble uncertainty warning.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "gyroscope",
+                "syncToText": "Earth’s axial tilt",
+                "motion": "point cleanly to Earth 23.5-degree tilt axis",
+                "intensity": 1.05
+              },
+              {
+                "type": "track_object",
+                "target": "gyroscope",
+                "syncToText": "seasons behave",
+                "motion": "track spinning axial axis",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-21",
+      "chapter": "The Living Planet",
+      "layout": "warning-alert",
+      "kicker": "SLOW UNCERTAINTY",
+      "headline": "SEASONS COULD CHANGE MORE",
+      "highlightText": "MORE",
+      "narration": "Without that stabilizing influence, Earth’s tilt could vary more over very long timescales. The exact future is uncertain.",
+      "characterPose": "bracing",
+      "characterEmotion": "curious",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Axis slowly wobbles over many calendar pages, not instantly; add small text “long timescales”."
+      },
+      "shots": [
+        {
+          "shotId": "scene-21-shot-01",
+          "narrationSegment": "Without that stabilizing influence, Earth’s tilt could vary more over very long timescales.",
+          "visualPurpose": "Visualize slow tilt wobble strictly across long timescales.",
+          "layout": "warning-alert",
+          "onScreenText": "SLOW WOBBLE · LONG TIMESCALES",
+          "visualIdea": "Earth axial tilt gently wobbles across a slow arc labeled long timescales.",
+          "characterPose": "bracing",
+          "characterEmotion": "curious",
+          "characterAction": "Character watches slow wobbling axis carefully.",
+          "cameraDirection": "Hold alert frame as wobble curve animates slowly.",
+          "transitionToNext": "Acknowledge scientific uncertainty candidly.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "gyroscope",
+                "syncToText": "vary more",
+                "motion": "watch axial tilt wobble arc closely",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-21-shot-02",
+          "narrationSegment": "The exact future is uncertain.",
+          "visualPurpose": "Communicate scientific honesty without false precision.",
+          "layout": "narrator-explain",
+          "onScreenText": "DEEP-TIME UNCERTAINTY",
+          "visualIdea": "Axial wobble envelope shows open uncertainty across geological time.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character shrugs openly at deep-future complexity.",
+          "cameraDirection": "Tight honest expression beside axis diagram.",
+          "transitionToNext": "Clear ice-age misconception immediately.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "exact future",
+                "motion": "scientific humility shrug at deep future uncertainty",
+                "intensity": 1.05
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-22",
+      "chapter": "The Living Planet",
+      "layout": "narrator-explain",
+      "kicker": "BE CAREFUL WITH PREDICTIONS",
+      "headline": "NOT AN OVERNIGHT ICE AGE",
+      "highlightText": "AGE",
+      "narration": "That does not mean an ice age tomorrow. Climate depends on many interacting factors, so specific temperature predictions would be guesses.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Ice age poster with red question mark fades to multi-factor climate icons."
+      },
+      "shots": [
+        {
+          "shotId": "scene-22-shot-01",
+          "narrationSegment": "That does not mean an ice age tomorrow.",
+          "visualPurpose": "Reject sensational instant-freeze clickbait directly.",
+          "layout": "warning-alert",
+          "onScreenText": "NOT AN INSTANT ICE AGE",
+          "visualIdea": "Slow tilt wobble timeline clearly stamped millions of years and not tomorrow.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head decisively rejecting overnight ice-age myth.",
+          "cameraDirection": "Close myth-bust framing.",
+          "transitionToNext": "Show multi-factor climate nuance.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "ice age tomorrow",
+                "motion": "firm head shake rejecting overnight ice age myth",
+                "intensity": 1.15
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-22-shot-02",
+          "narrationSegment": "Climate depends on many interacting factors, so specific temperature predictions would be guesses.",
+          "visualPurpose": "Respect scientific nuance around complex climate systems.",
+          "layout": "narrator-explain",
+          "onScreenText": "CLIMATE HAS MANY FACTORS",
+          "visualIdea": "Spinning Earth climate axis paired with multi-timescale caution indicator.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points carefully toward long-timescale panel and nods.",
+          "cameraDirection": "Steady explanatory framing.",
+          "transitionToNext": "Slide cleanly to sky eclipses.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "gyroscope",
+                "syncToText": "interacting factors",
+                "motion": "point to multi-factor planetary wobble panel",
+                "intensity": 1
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "would be guesses",
+                "motion": "knowing nod validating careful science",
+                "intensity": 0.95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-23",
+      "chapter": "The Living Planet",
+      "layout": "narrator-explain",
+      "kicker": "ECLIPSES",
+      "headline": "A SKY WITHOUT LUNAR ECLIPSES",
+      "highlightText": "ECLIPSES",
+      "narration": "There would be no Moon to pass through Earth’s shadow, and no Moon to block the Sun during a solar eclipse.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Before panel shows lunar and solar eclipse silhouettes, after panel shows unobstructed Sun."
+      },
+      "shots": [
+        {
+          "shotId": "scene-23-shot-01",
+          "narrationSegment": "There would be no Moon to pass through Earth’s shadow,",
+          "visualPurpose": "Show vanishing lunar eclipse alignment cone.",
+          "layout": "narrator-explain",
+          "onScreenText": "NO LUNAR ECLIPSES",
+          "visualIdea": "Eclipse geometry diagram compares shadowed Moon before versus missing eclipse cone.",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points to Earth shadow cone lacking the Moon.",
+          "cameraDirection": "Optical shadow alignment diagram.",
+          "transitionToNext": "Shift to unobstructed solar view.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "eclipse",
+                "syncToText": "Earth’s shadow",
+                "motion": "point toward vanished lunar eclipse shadow cone",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-23-shot-02",
+          "narrationSegment": "and no Moon to block the Sun during a solar eclipse.",
+          "visualPurpose": "Show unobstructed solar disc when Moon is absent.",
+          "layout": "split-compare",
+          "onScreenText": "Before: Eclipses | After: Open Sun",
+          "visualIdea": "Side-by-side optical eclipse panel showing solar eclipse replaced by unobstructed Sun.",
+          "characterPose": "curious",
+          "characterEmotion": "neutral",
+          "characterAction": "Character looks across to unobstructed yellow Sun.",
+          "cameraDirection": "Comparison framing of solar disk.",
+          "transitionToNext": "Connect optical loss back to human traditions.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "sun",
+                "syncToText": "block the Sun",
+                "motion": "look upward at unobstructed Sun card",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-24",
+      "chapter": "The Living Planet",
+      "layout": "timeline-flow",
+      "kicker": "CULTURAL CHANGE",
+      "headline": "WE WOULD REWRITE TRADITIONS",
+      "highlightText": "TRADITIONS",
+      "narration": "Moon-based calendars and festivals would lose their sky marker. Scientists would still track time, but our traditions might evolve.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Calendar and festival symbols linked to empty moon outline; no specific culture singled out."
+      },
+      "shots": [
+        {
+          "shotId": "scene-24-shot-01",
+          "narrationSegment": "Moon-based calendars and festivals would lose their sky marker.",
+          "visualPurpose": "Show cultural calendars losing lunar sky cues.",
+          "layout": "timeline-flow",
+          "onScreenText": "MOON CALENDARS SHIFT",
+          "visualIdea": "Calendar symbols detach gently from empty lunar sky marker.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks thoughtfully across changing calendar stages.",
+          "cameraDirection": "Calm progressive sequence frame.",
+          "transitionToNext": "Balance cultural change with modern timekeeping.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "calendar",
+                "syncToText": "calendars and festivals",
+                "motion": "glance across calendar evolution milestones",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-24-shot-02",
+          "narrationSegment": "Scientists would still track time, but our traditions might evolve.",
+          "visualPurpose": "Reassure audience of precise timekeeping alongside evolving human customs.",
+          "layout": "narrator-explain",
+          "onScreenText": "TRADITIONS EVOLVE",
+          "visualIdea": "Precision astronomical clock runs steadily alongside human heritage icons.",
+          "characterPose": "explaining",
+          "characterEmotion": "happy",
+          "characterAction": "Character nods warmly reflecting human adaptability.",
+          "cameraDirection": "Warm balanced frame.",
+          "transitionToNext": "Transition to tidal braking physics.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "traditions might evolve",
+                "motion": "warm nod reflecting human adaptability",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-25",
+      "chapter": "The Living Planet",
+      "layout": "narrator-explain",
+      "kicker": "ONE MORE EFFECT",
+      "headline": "EARTH WOULD SLOW DIFFERENTLY",
+      "highlightText": "DIFFERENTLY",
+      "narration": "Lunar tides gradually slow Earth’s rotation through tidal friction. Without the Moon, that long-term braking would be weaker.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Two small rotation dials compare slow evolution over millions of years; Sun braking remains."
+      },
+      "shots": [
+        {
+          "shotId": "scene-25-shot-01",
+          "narrationSegment": "Lunar tides gradually slow Earth’s rotation through tidal friction.",
+          "visualPurpose": "Explain tidal friction physics succinctly.",
+          "layout": "narrator-explain",
+          "onScreenText": "TIDAL FRICTION BRAKE",
+          "visualIdea": "Moon tidal bulge slightly lags Earth spin creating gentle braking torque.",
+          "characterPose": "pointing",
+          "characterEmotion": "neutral",
+          "characterAction": "Character points to rotational braking bulge mechanic.",
+          "cameraDirection": "Spin axis comparison panel.",
+          "transitionToNext": "Show weakened solar-only braking rate.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "tide_graph",
+                "syncToText": "tidal friction",
+                "motion": "point toward tidal friction drag schematic",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-25-shot-02",
+          "narrationSegment": "Without the Moon, that long-term braking would be weaker.",
+          "visualPurpose": "Show slower evolution over millions of years without exaggeration.",
+          "layout": "narrator-explain",
+          "onScreenText": "WEAKER LONG-TERM BRAKING",
+          "visualIdea": "Slow-wobble axial & rotational indicator clearly shows reduced braking over millions of years.",
+          "characterPose": "explaining",
+          "characterEmotion": "neutral",
+          "characterAction": "Character tracks steady planetary spin and nods.",
+          "cameraDirection": "Clean explanatory composition.",
+          "transitionToNext": "Whip smoothly into final cosmic twist.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "gyroscope",
+                "syncToText": "would be weaker",
+                "motion": "watch steady Earth rotation gauge",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-26",
+      "chapter": "Twist And Outro",
+      "layout": "hook-title",
+      "kicker": "THE REAL TWIST",
+      "headline": "THE SUN STAYS WITH US",
+      "highlightText": "US",
+      "narration": "Here is the twist. The Moon can disappear and many changes remain subtle at first, because the Sun is still there.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Large Sun above Earth replaces vanished Moon in composition; Earth stays intact."
+      },
+      "shots": [
+        {
+          "shotId": "scene-26-shot-01",
+          "narrationSegment": "Here is the twist.",
+          "visualPurpose": "Signal culminating perspective shift energetically.",
+          "layout": "hook-title",
+          "onScreenText": "THE REAL TWIST",
+          "visualIdea": "Golden solar halo blooms behind intact Earth outline.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character hops lightly kicking off the final twist reveal.",
+          "cameraDirection": "Dynamic snap framing.",
+          "transitionToNext": "Reveal why the Sun keeps Earth remarkably stable.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump",
+                "target": null,
+                "syncToText": "the twist",
+                "motion": "light expressive hop launching final twist",
+                "intensity": 0.85
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-26-shot-02",
+          "narrationSegment": "The Moon can disappear and many changes remain subtle at first, because the Sun is still there.",
+          "visualPurpose": "Deliver satisfying cosmic synthesis centering yellow Sun.",
+          "layout": "hook-title",
+          "onScreenText": "THE SUN STAYS WITH US",
+          "visualIdea": "Radiant yellow Sun shines steadily above intact Earth with empty lunar space.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Character points decisively up toward steady radiant Sun.",
+          "cameraDirection": "Uplifting wide solar synthesis frame.",
+          "transitionToNext": "Compare tonight versus millions of years.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sun",
+                "syncToText": "Sun is still there",
+                "motion": "point decisively upward at radiant yellow Sun",
+                "intensity": 1.1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-27",
+      "chapter": "Twist And Outro",
+      "layout": "split-compare",
+      "kicker": "THE FIRST NIGHT VS FUTURE",
+      "headline": "SMALL START BIG CONSEQUENCES",
+      "highlightText": "CONSEQUENCES",
+      "narration": "A darker sky is immediate. Altered tides matter next. Possible changes in seasonal stability emerge only across enormous spans of time.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "First night",
+        "rightLabel": "Distant future",
+        "customVisualIdea": "Three-stage visual timeline Night, Oceans, Distant Future; clock icons scale differently."
+      },
+      "shots": [
+        {
+          "shotId": "scene-27-shot-01",
+          "narrationSegment": "A darker sky is immediate. Altered tides matter next.",
+          "visualPurpose": "Recap short-to-medium timeline clearly.",
+          "layout": "split-compare",
+          "onScreenText": "First night | Solar tides",
+          "visualIdea": "Compare immediate dark starry night sky with readjusting solar tidal pattern.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points left to First night sky change.",
+          "cameraDirection": "Balanced side-by-side comparison.",
+          "transitionToNext": "Highlight distant future contrast.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sleep_one",
+                "syncToText": "darker sky is immediate",
+                "motion": "point left to First night card",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-27-shot-02",
+          "narrationSegment": "Possible changes in seasonal stability emerge only across enormous spans of time.",
+          "visualPurpose": "Anchor long-term axial instability calmly across geological epochs.",
+          "layout": "split-compare",
+          "onScreenText": "First night | Distant future",
+          "visualIdea": "Highlight Distant future axial-wobble panel contrasting deep-time timescale.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character points right toward Distant future card and nods.",
+          "cameraDirection": "Hold balanced comparison across timescale gap.",
+          "transitionToNext": "Pull together closing emotional reflection.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sleep_split",
+                "syncToText": "enormous spans of time",
+                "motion": "point right to Distant future card",
+                "intensity": 1.05
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "seasonal stability",
+                "motion": "steady concluding nod",
+                "intensity": 0.95
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-28",
+      "chapter": "Twist And Outro",
+      "layout": "narrator-explain",
+      "kicker": "THINK ABOUT IT",
+      "headline": "OUR MOON DOES MORE",
+      "highlightText": "MORE",
+      "narration": "That pale circle is not just decoration. It helps shape coastal ecosystems, the rhythm of tides, and our planet’s long history.",
+      "characterPose": "explaining",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Moon silhouette returns as ghosted overlay over coast, animals, tilted Earth; connected lines."
+      },
+      "shots": [
+        {
+          "shotId": "scene-28-shot-01",
+          "narrationSegment": "That pale circle is not just decoration.",
+          "visualPurpose": "Re-center attention on the Moon quiet importance.",
+          "layout": "narrator-explain",
+          "onScreenText": "NOT JUST DECORATION",
+          "visualIdea": "Lunar orbital halo subtly links back to Earth.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character looks thoughtfully toward lunar orbit symbol.",
+          "cameraDirection": "Warm reflective medium framing.",
+          "transitionToNext": "Show integrated ecosystems, tides, and history.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "moon",
+                "syncToText": "pale circle",
+                "motion": "look fondly toward lunar outline",
+                "intensity": 1
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-28-shot-02",
+          "narrationSegment": "It helps shape coastal ecosystems, the rhythm of tides, and our planet’s long history.",
+          "visualPurpose": "Connect every chapter cleanly before viewer question.",
+          "layout": "narrator-explain",
+          "onScreenText": "COASTS · TIDES · HISTORY",
+          "visualIdea": "Connected halo weaves together tides, coastal habitats, and tilted Earth.",
+          "characterPose": "explaining",
+          "characterEmotion": "happy",
+          "characterAction": "Character gestures across Earth tidal rhythm and meets viewer gaze.",
+          "cameraDirection": "Warm closing story composition.",
+          "transitionToNext": "Flow seamlessly into viewer choice finale.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "tide_graph",
+                "syncToText": "rhythm of tides",
+                "motion": "open gesture toward interconnected Earth tides",
+                "intensity": 1
+              },
+              {
+                "type": "look_at",
+                "target": "viewer",
+                "syncToText": "long history",
+                "motion": "warm closing eye contact with viewer",
+                "intensity": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scene-29",
+      "chapter": "Twist And Outro",
+      "layout": "outro-twist",
+      "kicker": "YOUR TURN",
+      "headline": "WOULD YOU MISS THE MOON?",
+      "highlightText": "MOON?",
+      "narration": "What would you miss first: bright moonlit nights or the familiar ocean tides? Tell us below and subscribe to What Happens If.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Moonlight",
+        "rightLabel": "Tides",
+        "customVisualIdea": "Stick figure points to two icons, full Moon and waves; end card WHAT HAPPENS IF; include CTA."
+      },
+      "shots": [
+        {
+          "shotId": "scene-29-shot-01",
+          "narrationSegment": "What would you miss first: bright moonlit nights or the familiar ocean tides?",
+          "visualPurpose": "Pose direct viewer engagement question across Moonlight vs Tides.",
+          "layout": "outro-twist",
+          "onScreenText": "MOONLIGHT OR TIDES?",
+          "visualIdea": "Moonlight and Tides comparison icons illuminate beside narrator.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character points back and forth between Moonlight and Tides options.",
+          "cameraDirection": "Balanced outro stage framing options cleanly.",
+          "transitionToNext": "Blend seamlessly into What Happens If endcard.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sunrise_option",
+                "syncToText": "bright moonlit nights",
+                "motion": "point to Moonlight choice",
+                "intensity": 1.05
+              },
+              {
+                "type": "point_to",
+                "target": "body_clock_option",
+                "syncToText": "familiar ocean tides",
+                "motion": "point to Tides choice",
+                "intensity": 1.05
+              }
+            ]
+          }
+        },
+        {
+          "shotId": "scene-29-shot-02",
+          "narrationSegment": "Tell us below and subscribe to What Happens If.",
+          "visualPurpose": "Close promptly with integrated subscribe call to action.",
+          "layout": "outro-twist",
+          "onScreenText": "SUBSCRIBE · WHAT HAPPENS IF",
+          "visualIdea": "What Happens If subscribe end card pops smoothly onto screen.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character waves happily at the viewer inviting subscription.",
+          "cameraDirection": "Clean outro stage honoring YouTube end-card margins.",
+          "transitionToNext": "Hold brand outro cleanly to final frame.",
+          "worldEvents": [
+            {
+              "id": "ep004-s29-cta",
+              "type": "object_appear",
+              "target": "full_episode_cta",
+              "syncToText": "subscribe to What Happens If",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "SUBSCRIBE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "wave",
+                "target": "viewer",
+                "syncToText": "subscribe",
+                "motion": "friendly parting wave inviting viewers to subscribe",
+                "intensity": 1.1
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

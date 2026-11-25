@@ -1,0 +1,517 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "flow",
+  "videoTitle": "Would the Oceans Go Crazy Without the Moon?",
+  "aspectRatio": "9:16",
+  "targetMinutes": 0.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "THE MOON VANISHED?!",
+      "highlightText": "VANISHED?!",
+      "narration": "The Moon just vanished over the ocean. Would waves erupt into chaos?",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Moon vanishes immediately above coastal ocean waves while character reacts from Frame 1."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "The Moon just vanished over the ocean.",
+          "visualPurpose": "Deliver the immediate visual vanishing event on Frame 1.",
+          "layout": "hook-title",
+          "onScreenText": "MOON GONE?!",
+          "visualIdea": "The full Moon vanishes immediately above moving ocean waves while the character watches from the beach.",
+          "characterPose": "mindblown",
+          "characterEmotion": "shocked",
+          "characterAction": "Character tracks the Moon disappearing over the ocean and jumps back in shock.",
+          "cameraDirection": "Start active on the character watching the Moon vanish over ocean waves.",
+          "transitionToNext": "Focus shifts onto the trembling coastal water.",
+          "worldEvents": [
+            {
+              "id": "moon-vanish-ep005",
+              "type": "object_disappear",
+              "target": "moon",
+              "syncToText": "The Moon just vanished",
+              "fromValue": 1,
+              "toValue": 0,
+              "unit": null,
+              "label": "MOON VANISHED"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "track_object",
+                "target": "moon",
+                "syncToText": "The Moon",
+                "motion": "look up tracking Moon at ocean horizon",
+                "intensity": 1
+              },
+              {
+                "type": "jump_back",
+                "target": "moon",
+                "syncToText": "just vanished",
+                "motion": "startled backward leap as Moon vanishes",
+                "intensity": 1.15
+              },
+              {
+                "type": "look_at",
+                "target": "ocean",
+                "syncToText": "over the ocean",
+                "motion": "snap gaze down toward ocean surface",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-01-shot-01.jpg",
+          "flowVideo": "flow/ep005/scene-01-shot-01.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. The glowing cyan dashed Moon ring in the night sky pulses and dissolves into shimmering silver-blue stardust ripples while turquoise ocean waves roll gently below; the round white-headed cartoon mascot on the sandy beach gasps and recoils backward in startled shock with expressive raised hands. Keep top sky clean, smooth fluid cartoon motion, consistent character anatomy, no text or letters."
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "Would waves erupt into chaos?",
+          "visualPurpose": "Pose the core oceanic question immediately.",
+          "layout": "warning-alert",
+          "onScreenText": "WAVES GO WILD?",
+          "visualIdea": "Ocean wave height spikes with a question prompt above the curious character.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks toward the waves and shrugs.",
+          "cameraDirection": "Tight reaction shot as question appears.",
+          "transitionToNext": "Zoom out to orbital Earth and Moon gravity.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "waves",
+                "syncToText": "Would waves",
+                "motion": "peer nervously toward ocean waves",
+                "intensity": 1
+              },
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": "erupt into chaos",
+                "motion": "questioning shoulder shrug",
+                "intensity": 1.1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-01-shot-02.jpg",
+          "flowVideo": "flow/ep005/scene-01-shot-02.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. Giant dramatic turquoise and cobalt ocean waves surge and curl energetically with flying white seafoam spray behind the beach while the round white-headed cartoon mascot in the foreground shrugs both hands open with a curious raised-eyebrow expression looking back at the towering waves. Smooth cartoon motion, keep top dark sky empty, no text or symbols."
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Gravity",
+      "layout": "narrator-explain",
+      "kicker": "LUNAR GRAVITY",
+      "headline": "LUNAR PULL DRIVES TIDES",
+      "highlightText": "TIDES",
+      "narration": "Lunar gravity pulls Earth's ocean water into moving tidal bulges.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Moon pull arrows stretch Earth ocean shell into orbital tidal bulges (schematic)."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Lunar gravity pulls Earth's ocean water into moving tidal bulges.",
+          "visualPurpose": "Show how the Moon shapes ocean bulges around Earth.",
+          "layout": "narrator-explain",
+          "onScreenText": "SCHEMATIC · TIDAL BULGE",
+          "visualIdea": "Moon pull arrows stretch Earth's simplified ocean shell into two tidal bulges.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points to the Moon and traces Earth's moving tidal bulge.",
+          "cameraDirection": "Center diagram directly above the pointing character.",
+          "transitionToNext": "Fade Moon bulge down to compare with Sun gravity.",
+          "worldEvents": [
+            {
+              "id": "bulge-baseline",
+              "type": "tidal_bulge_change",
+              "target": "tide_graph",
+              "syncToText": "moving tidal bulges",
+              "fromValue": 1.15,
+              "toValue": 1.4,
+              "unit": null,
+              "label": "LUNAR TIDE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "moon",
+                "syncToText": "Lunar gravity",
+                "motion": "point upward to Moon gravity pull",
+                "intensity": 1.1
+              },
+              {
+                "type": "track_object",
+                "target": "tide_graph",
+                "syncToText": "moving tidal bulges",
+                "motion": "follow ocean bulge stretching around Earth",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-02-shot-01.jpg",
+          "flowVideo": "flow/ep005/scene-02-shot-01.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded science cartoon animation, 9:16 vertical. In starry space, cartoon Earth rotates gently as its glowing translucent cyan ocean tidal bulge stretches smoothly toward the cratered Moon along pulsing cyan dashed arrows, while the round white-headed mascot on the foreground observatory deck points enthusiastically upward at the Moon and tidal bulge. Crisp clean 2D animation, no text or labels."
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Solar Tides",
+      "layout": "split-compare",
+      "kicker": "SURPRISING TRUTH",
+      "headline": "THE SUN MAKES TIDES TOO",
+      "highlightText": "SUN",
+      "narration": "Without the Moon, tides shrink, yet the Sun keeps pulling smaller tides.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Moon gone",
+        "rightLabel": "Sun remains",
+        "customVisualIdea": "Moon bulge shrinks cleanly as Sun gravity sustains smaller tidal bulges."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "Without the Moon, tides shrink,",
+          "visualPurpose": "Demonstrate tidal reduction without total elimination.",
+          "layout": "narrator-explain",
+          "onScreenText": "TIDES SHRINK · NOT ZERO",
+          "visualIdea": "Moon arrow fades and tidal bulge shrinks cleanly toward solar-only amplitude.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character shakes head at the dead-ocean idea and points at the shrinking bulge.",
+          "cameraDirection": "Center focus on the tidal bulge shrinking cleanly.",
+          "transitionToNext": "Split diagram contrasts missing Moon and remaining Sun.",
+          "worldEvents": [
+            {
+              "id": "bulge-shrink-solar",
+              "type": "tidal_bulge_change",
+              "target": "tide_graph",
+              "syncToText": "tides shrink",
+              "fromValue": 1.4,
+              "toValue": 0.9,
+              "unit": null,
+              "label": "SOLAR TIDES REMAIN"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "Without the Moon",
+                "motion": "dismiss dead-ocean misconception with crisp head shake",
+                "intensity": 1.15
+              },
+              {
+                "type": "point_to",
+                "target": "tide_graph",
+                "syncToText": "tides shrink",
+                "motion": "point toward shrinking solar-only bulge",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-03-shot-01.jpg",
+          "flowVideo": "flow/ep005/scene-03-shot-01.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded science cartoon animation, 9:16 vertical. The empty white dashed Moon ring glimmers softly on the right while cartoon Earth outer turquoise ocean bulge smoothly contracts inward along gentle cyan arrows into a smaller calm inner water ring; the round white-headed mascot in the lower-right foreground points calmly at Earth smaller tide ring with a reassuring smile. Clean 2D motion, no text."
+        },
+        {
+          "shotId": "scene-03-shot-02",
+          "narrationSegment": "yet the Sun keeps pulling smaller tides.",
+          "visualPurpose": "Contrast vanished lunar force with ongoing solar tides.",
+          "layout": "split-compare",
+          "onScreenText": "Moon gone | Sun remains",
+          "visualIdea": "Split comparison card contrasting vanished lunar ring and glowing yellow Sun.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Character points to Sun remains panel and nods firmly.",
+          "cameraDirection": "Centered split comparison above mascot.",
+          "transitionToNext": "Cut to coastal adjustment check.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sleep_split",
+                "syncToText": "the Sun keeps",
+                "motion": "point toward Sun remains panel",
+                "intensity": 1.05
+              },
+              {
+                "type": "nod",
+                "target": "sleep_split",
+                "syncToText": "smaller tides",
+                "motion": "confirm solar tidal continuity with nod",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-03-shot-02.jpg",
+          "flowVideo": "flow/ep005/scene-03-shot-02.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. The bright golden-orange cartoon Sun on the upper right radiates warm pulsing rays and sends glowing yellow dashed arrows pulling gentle golden-lit turquoise ocean waves below, beside the empty white dashed Moon circle on the left; the round white-headed mascot on the beach smiles and points enthusiastically up at the Sun. Smooth cartoon motion, no text."
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Real Shift",
+      "layout": "warning-alert",
+      "kicker": "THE REAL CHANGE",
+      "headline": "COASTS READJUST SAFELY",
+      "highlightText": "READJUST",
+      "narration": "No single worldwide megawave hits. Coastlines gradually settle into gentler local tides.",
+      "characterPose": "bracing",
+      "characterEmotion": "curious",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Dramatic megawave icon crossed out; coastal wave pattern settles into local solar rhythm."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "No single worldwide megawave hits.",
+          "visualPurpose": "Refute the viral tsunami myth immediately.",
+          "layout": "warning-alert",
+          "onScreenText": "NO MEGAWAVE",
+          "visualIdea": "Dramatic megawave icon is crossed out inside alert frame above startled character.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Character recoils at the megawave alert, then shakes head no.",
+          "cameraDirection": "Punchy close focus on crossed-out megawave banner.",
+          "transitionToNext": "Alert clears into calm coastline steps.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": "sky",
+                "syncToText": "No single",
+                "motion": "brief recoil at megawave graphic",
+                "intensity": 1
+              },
+              {
+                "type": "shake_head",
+                "target": null,
+                "syncToText": "worldwide megawave",
+                "motion": "firm head shake dismissing megawave myth",
+                "intensity": 1.2
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-04-shot-01.jpg",
+          "flowVideo": "flow/ep005/scene-04-shot-01.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. Above a calm peaceful ocean bay, the glowing neon-coral prohibition circle-slash pulses firmly over the crossed-out tsunami wave icon while the round white-headed mascot on the golden beach shakes its head no and waves one open hand reassuringly toward the viewer. Crisp 2D cartoon animation, keep top sky clean, no text or words."
+        },
+        {
+          "shotId": "scene-04-shot-02",
+          "narrationSegment": "Coastlines gradually settle into gentler local tides.",
+          "visualPurpose": "Show realistic coastal readjustment toward smaller solar rhythms.",
+          "layout": "timeline-flow",
+          "onScreenText": "MOON GONE -> SOLAR TIDE -> CALMER COASTS",
+          "visualIdea": "Three-stage shoreline timeline steps forward toward solar-driven coastal tides.",
+          "characterPose": "explaining",
+          "characterEmotion": "curious",
+          "characterAction": "Character looks toward coast sequence and nods calmly.",
+          "cameraDirection": "Clean vertical progression above mascot.",
+          "transitionToNext": "Final split question appears beside character.",
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": "coast",
+                "syncToText": "Coastlines",
+                "motion": "look calmly at coastline progression",
+                "intensity": 1
+              },
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": "gentler local tides",
+                "motion": "reassuring nod as tides settle",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-04-shot-02.jpg",
+          "flowVideo": "flow/ep005/scene-04-shot-02.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. Gentle calm turquoise waves lap rhythmically onto a peaceful dawn-lit sandy bay as a warm golden beam rotates softly from the distant cliff lighthouse; the round white-headed mascot stands relaxed on the right foreground beach watching the calm water with a peaceful smile. Smooth atmospheric 2D animation, no text."
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Outro",
+      "layout": "outro-twist",
+      "kicker": "WHAT HAPPENS IF",
+      "headline": "WHAT ELSE CHANGES?",
+      "highlightText": "CHANGES?",
+      "narration": "What happens to our nights next? Watch the full Moon episode.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Moonlight",
+        "rightLabel": "Tides",
+        "customVisualIdea": "Moonlight and Tides cards appear on opposite sides of mascot with integrated full-episode CTA."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "What happens to our nights next? Watch the full Moon episode.",
+          "visualPurpose": "Bridge viewers to the long-form Moon Disappeared episode quickly.",
+          "layout": "outro-twist",
+          "onScreenText": "FULL MOON EPISODE",
+          "visualIdea": "Moonlight and tidal icons appear on opposite sides of the mascot. Show full episode badge seamlessly.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Character points to Moonlight card, gestures toward full episode badge, and waves toward viewer.",
+          "cameraDirection": "Centered balanced finale keeping bottom Shorts safe zone clear.",
+          "transitionToNext": "End smoothly on integrated CTA.",
+          "worldEvents": [
+            {
+              "id": "ep005-cta",
+              "type": "object_appear",
+              "target": "full_episode_cta",
+              "syncToText": "nights next",
+              "fromValue": 0,
+              "toValue": 1,
+              "unit": null,
+              "label": "WATCH FULL EPISODE"
+            }
+          ],
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": "sunrise_option",
+                "syncToText": "our nights",
+                "motion": "point left toward Moonlight card",
+                "intensity": 1.1
+              },
+              {
+                "type": "point_to",
+                "target": "full_episode_cta",
+                "syncToText": "Watch the full",
+                "motion": "point up toward full Moon episode CTA",
+                "intensity": 1
+              },
+              {
+                "type": "look_at",
+                "target": "viewer",
+                "syncToText": "Moon episode",
+                "motion": "face viewer squarely with friendly invite",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep005/scene-05-shot-01.jpg",
+          "flowVideo": "flow/ep005/scene-05-shot-01.mp4",
+          "flowVideoDurationSec": 7.93,
+          "flowPrompt": "2D cel-shaded cartoon animation, 9:16 vertical. Bioluminescent cyan waves shimmer gently along the starlit cove while the cute owl perched in the left pine tree blinks its glowing golden eyes beneath the empty dashed Moon ring; in the center foreground, the round white-headed mascot smiles brightly at the camera and waves its cyan-wristbanded hand warmly. Smooth 2D animation, no text."
+        }
+      ]
+    }
+  ]
+}

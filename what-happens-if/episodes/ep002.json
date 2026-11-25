@@ -1,0 +1,607 @@
+{
+  "videoTitle": "What If Earth Had a 12-Hour Day?",
+  "aspectRatio": "16:9",
+  "targetMinutes": 4.5,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Hook",
+      "layout": "hook-title",
+      "kicker": "WHAT IF...",
+      "headline": "TWO SUNRISES EVERY DAY",
+      "highlightText": "TWO SUNRISES",
+      "narration": "Imagine waking up near the equator and seeing sunrise twice within a normal twenty-four-hour period. Your watch is fine, but the sky is not.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure at left; animate the Sun along two short arcs above a horizon; clock hands complete two daylight cycles."
+      }
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Hook",
+      "layout": "narrator-explain",
+      "kicker": "SOMETHING IS WRONG",
+      "headline": "YOUR CLOCK IS FINE",
+      "highlightText": "CLOCK IS FINE",
+      "narration": "Your phone still counts every second correctly. So why does the sky seem to be fast-forwarding through morning and night?",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure checks a phone; an analog clock ticks normally while a window cycles through sunrise and sunset."
+      }
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Hook",
+      "layout": "warning-alert",
+      "kicker": "THE BIG QUESTION",
+      "headline": "CAN WE HANDLE THIS?",
+      "highlightText": "HANDLE THIS?",
+      "narration": "Earth now has a twelve-hour day. But can your body, the weather, and every living thing handle the new rhythm?",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth icon spins faster; three warning icons for brain, clouds, and plant appear one after another."
+      }
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Rule Change",
+      "layout": "narrator-explain",
+      "kicker": "OUR HYPOTHESIS",
+      "headline": "ONE RULE CHANGES EVERYTHING",
+      "highlightText": "ONE RULE",
+      "narration": "Here is our one rule change. Earth gradually reaches almost twice its present spin rate, while the atmosphere and oceans adjust safely.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Earth cross section with land, air, and water layers accelerating together; smooth rotation arrow."
+      }
+    },
+    {
+      "id": "scene-05",
+      "chapter": "The Rule Change",
+      "layout": "split-compare",
+      "kicker": "A CLEAN EXPERIMENT",
+      "headline": "NOT AN INSTANT DISASTER",
+      "highlightText": "NOT AN INSTANT",
+      "narration": "We skip the impossible instant acceleration disaster. That lets us explore what a stable world with shorter days might really look like.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Instant spin-up",
+        "rightLabel": "Stable new spin",
+        "customVisualIdea": "Left panel red sudden acceleration and shock lines; right panel green gradual stable rotation; stick figure on outer edge."
+      }
+    },
+    {
+      "id": "scene-06",
+      "chapter": "The Rule Change",
+      "layout": "stat-counter",
+      "kicker": "DAY LENGTH",
+      "headline": "FROM 24 TO 12 HOURS",
+      "highlightText": "24 TO 12",
+      "narration": "Today, sunrise to sunrise takes about twenty-four hours. In our alternate Earth, that cycle is cut down to twelve.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 24,
+        "statTo": 12,
+        "statUnit": "hours",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Large counter transitions from 24 to 12; orbiting sun icon and rotating Earth show solar-day definition."
+      }
+    },
+    {
+      "id": "scene-07",
+      "chapter": "The Rule Change",
+      "layout": "split-compare",
+      "kicker": "NEAR THE EQUATOR",
+      "headline": "SIX HOURS OF DAYLIGHT",
+      "highlightText": "SIX HOURS",
+      "narration": "Near the equator around an equinox, you might get roughly six hours of daylight followed by six hours of darkness.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "6h light",
+        "rightLabel": "6h dark",
+        "customVisualIdea": "A daylight bar and night bar each occupy half a 12-hour circular dial; label equinox and equator."
+      }
+    },
+    {
+      "id": "scene-08",
+      "chapter": "The Rule Change",
+      "layout": "timeline-flow",
+      "kicker": "THE CALENDAR",
+      "headline": "MORE SUNRISES PER YEAR",
+      "highlightText": "MORE SUNRISES",
+      "narration": "But the calendar is tricky. Earth still needs one full year to orbit the Sun, so shorter days mean more sunrises.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Fixed Earth-Sun orbital path stays unchanged while sunrise tick marks multiply around the ring."
+      }
+    },
+    {
+      "id": "scene-09",
+      "chapter": "Your Body",
+      "layout": "narrator-explain",
+      "kicker": "CONSEQUENCE ONE",
+      "headline": "YOUR BRAIN HAS A CLOCK",
+      "highlightText": "BRAIN HAS A CLOCK",
+      "narration": "The biggest surprise might be inside your head. Your internal body clock normally follows a rhythm close to twenty-four hours.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure points to a brain-shaped 24-hour dial beside its head; gentle pulsing marks."
+      }
+    },
+    {
+      "id": "scene-10",
+      "chapter": "Your Body",
+      "layout": "split-compare",
+      "kicker": "BIOLOGY VS SKY",
+      "headline": "TWO CLOCKS COLLIDE",
+      "highlightText": "CLOCKS COLLIDE",
+      "narration": "Sunlight helps reset that clock. But a new sunrise every twelve hours would not instantly rewrite your biology.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Solar day: 12h",
+        "rightLabel": "Body clock: ~24h",
+        "customVisualIdea": "Two concentric dials: yellow solar rhythm at 12h and cyan biological rhythm near 24h; needles diverge."
+      }
+    },
+    {
+      "id": "scene-11",
+      "chapter": "Your Body",
+      "layout": "narrator-explain",
+      "kicker": "A NORMAL MORNING?",
+      "headline": "SCHOOL AT EVERY SUNRISE?",
+      "highlightText": "EVERY SUNRISE?",
+      "narration": "Imagine going to school every sunrise. Your brain might still be begging for sleep while the sky says good morning.",
+      "characterPose": "exhausted",
+      "characterEmotion": "tired",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Sleepy stick figure with backpack outside school; bright sun rises while a sleep meter stays low."
+      }
+    },
+    {
+      "id": "scene-12",
+      "chapter": "Your Body",
+      "layout": "split-compare",
+      "kicker": "SLEEP OPTIONS",
+      "headline": "ONE SLEEP OR TWO?",
+      "highlightText": "ONE SLEEP",
+      "narration": "Would people sleep twice? Maybe some would try. Others might keep one long sleep period across two daylight cycles.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Split sleep",
+        "rightLabel": "Long sleep",
+        "customVisualIdea": "Compare a two-nap twelve-hour-based schedule against one sleep block across two solar days; avoid definitive outcome."
+      }
+    },
+    {
+      "id": "scene-13",
+      "chapter": "Your Body",
+      "layout": "timeline-flow",
+      "kicker": "HOW WE ADAPT",
+      "headline": "LIGHT BECOMES A TOOL",
+      "highlightText": "LIGHT BECOMES",
+      "narration": "A stable schedule, dark bedrooms, and carefully timed light could become essential. The new sunrise would no longer decide bedtime.",
+      "characterPose": "explaining",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Sequence of blackout curtains, dimmable lamp, sleep icon, and routine schedule linked by arrows."
+      }
+    },
+    {
+      "id": "scene-14",
+      "chapter": "Your Body",
+      "layout": "warning-alert",
+      "kicker": "MYTH BUSTER",
+      "headline": "NO DOUBLE ENERGY",
+      "highlightText": "NO DOUBLE",
+      "narration": "And no, two mornings do not give you twice the energy. Your body still has the same twenty-four hours to recover.",
+      "characterPose": "exhausted",
+      "characterEmotion": "tired",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Two sunrise icons pop up, while a single human energy bar refuses to double; red crossed-out multiplier."
+      }
+    },
+    {
+      "id": "scene-15",
+      "chapter": "Faster Planet",
+      "layout": "stat-counter",
+      "kicker": "CONSEQUENCE TWO",
+      "headline": "EARTH IS ALREADY FAST",
+      "highlightText": "ALREADY FAST",
+      "narration": "Now watch the ground beneath our feet. At the equator, Earth's surface currently moves about sixteen hundred seventy kilometers per hour.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": 0,
+        "statTo": 1670,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stick figure points at spinning globe; speed gauge climbs to 1670, with equator ring glowing."
+      }
+    },
+    {
+      "id": "scene-16",
+      "chapter": "Faster Planet",
+      "layout": "stat-counter",
+      "kicker": "NOW SPIN FASTER",
+      "headline": "NEARLY TWICE THE SPEED",
+      "highlightText": "TWICE THE SPEED",
+      "narration": "With nearly double the rotation, that speed would approach thirty-three hundred forty kilometers per hour relative to Earth's axis.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 1670,
+        "statTo": 3340,
+        "statUnit": "km/h",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Gauge increases from 1670 to 3340; Earth rotation trail intensifies, with relative-to-axis note."
+      }
+    },
+    {
+      "id": "scene-17",
+      "chapter": "Faster Planet",
+      "layout": "narrator-explain",
+      "kicker": "WAIT A SECOND",
+      "headline": "SPEED IS NOT WIND",
+      "highlightText": "NOT WIND",
+      "narration": "That sounds like a terrifying wind. But the ground, buildings, and nearby air would be co-rotating, so speed alone is not wind.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Camera pulls back to reveal ground, houses, and nearby air particles co-rotating with Earth."
+      }
+    },
+    {
+      "id": "scene-18",
+      "chapter": "Faster Planet",
+      "layout": "narrator-explain",
+      "kicker": "A SMALL SURPRISE",
+      "headline": "YOU WEIGH SLIGHTLY LESS",
+      "highlightText": "SLIGHTLY LESS",
+      "narration": "A faster spin also increases the outward rotational effect. At the equator, you would weigh slightly less in a simplified model.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Bathroom scale beneath stick figure decreases slightly; label simplified fixed-shape model."
+      }
+    },
+    {
+      "id": "scene-19",
+      "chapter": "Faster Planet",
+      "layout": "timeline-flow",
+      "kicker": "THE NEXT EFFECT",
+      "headline": "THE AIR STARTS MOVING",
+      "highlightText": "AIR STARTS",
+      "narration": "Not enough to float away. The more interesting changes happen when the air and oceans start moving across this faster-spinning world.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Tiny figure hops but stays grounded; arrow pans into moving clouds and ocean current lines."
+      }
+    },
+    {
+      "id": "scene-20",
+      "chapter": "Weather And Life",
+      "layout": "narrator-explain",
+      "kicker": "CONSEQUENCE THREE",
+      "headline": "MEET THE CORIOLIS EFFECT",
+      "highlightText": "CORIOLIS EFFECT",
+      "narration": "Meet the Coriolis effect. It makes moving air and water appear to curve as they travel across a rotating planet.",
+      "characterPose": "explaining",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Top-down rotating globe; straight inertial path contrasted with curved ground-relative arrow; label reference frame."
+      }
+    },
+    {
+      "id": "scene-21",
+      "chapter": "Weather And Life",
+      "layout": "split-compare",
+      "kicker": "FASTER ROTATION",
+      "headline": "STRONGER ROTATIONAL INFLUENCE",
+      "highlightText": "ROTATIONAL INFLUENCE",
+      "narration": "With faster rotation, that influence becomes stronger. Global wind belts and large ocean currents could settle into different patterns.",
+      "characterPose": "pointing",
+      "characterEmotion": "neutral",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Today",
+        "rightLabel": "Faster Earth",
+        "customVisualIdea": "Two stylized Earths compare deflection arrows at current and faster rotation; do not imply exact wind-speed values."
+      }
+    },
+    {
+      "id": "scene-22",
+      "chapter": "Weather And Life",
+      "layout": "warning-alert",
+      "kicker": "NOT SO FAST",
+      "headline": "NOT EVERY STORM DOUBLES",
+      "highlightText": "STORM DOUBLES",
+      "narration": "Does that mean every hurricane doubles in strength? No. Storms depend on heat, moisture, pressure, and many interacting conditions.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Storm icon with crossed-out 2x label; four factor icons: temperature, humidity, pressure, circulation."
+      }
+    },
+    {
+      "id": "scene-23",
+      "chapter": "Weather And Life",
+      "layout": "narrator-explain",
+      "kicker": "WE NEED MODELS",
+      "headline": "WEATHER BECOMES DIFFERENT",
+      "highlightText": "BECOMES DIFFERENT",
+      "narration": "Some places might become wetter, others drier. But exact predictions would require sophisticated climate models, not dramatic guesses.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Weather map gradients morph without fixed predictions; a computer model icon overlays a question mark."
+      }
+    },
+    {
+      "id": "scene-24",
+      "chapter": "Weather And Life",
+      "layout": "timeline-flow",
+      "kicker": "LIFE ON EARTH",
+      "headline": "PLANTS TRACK THE LIGHT",
+      "highlightText": "TRACK THE LIGHT",
+      "narration": "Plants would experience shorter stretches of sunlight and darkness. That could change flowering signals, growth rhythms, and how crops are managed.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Timelapse flower and crop field under alternating 6h sun and dark segments; no guaranteed growth outcome."
+      }
+    },
+    {
+      "id": "scene-25",
+      "chapter": "Weather And Life",
+      "layout": "split-compare",
+      "kicker": "ANIMAL CLOCKS",
+      "headline": "DAWN COMES TOO OFTEN",
+      "highlightText": "TOO OFTEN",
+      "narration": "Animals that rely on dawn, dusk, or darkness would face a similar challenge. Their internal schedules might not match the sky.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Dawn species",
+        "rightLabel": "Night species",
+        "customVisualIdea": "Split panel dawn bird and nocturnal owl; both show misaligned activity dials."
+      }
+    },
+    {
+      "id": "scene-26",
+      "chapter": "Weather And Life",
+      "layout": "narrator-explain",
+      "kicker": "AN UNCERTAIN FUTURE",
+      "headline": "NO SIMPLE WINNERS",
+      "highlightText": "NO SIMPLE",
+      "narration": "We cannot predict one simple winner or loser. Different ecosystems would respond differently, and adaptation would take time.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "none",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Diverse ecosystem silhouettes branch into different possible pathways with question marks."
+      }
+    },
+    {
+      "id": "scene-27",
+      "chapter": "Twist And Outro",
+      "layout": "stat-counter",
+      "kicker": "FINAL TWIST",
+      "headline": "OVER 700 DAYS A YEAR",
+      "highlightText": "700 DAYS",
+      "narration": "Now for the strangest number. One orbit around the Sun would still take a year, but include roughly seven hundred thirty solar days.",
+      "characterPose": "mindblown",
+      "characterEmotion": "shocked",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": 365,
+        "statTo": 730,
+        "statUnit": "solar days/year",
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Calendar pages accelerate and counter shifts from 365 to 730 while Earth completes one unchanged orbit."
+      }
+    },
+    {
+      "id": "scene-28",
+      "chapter": "Twist And Outro",
+      "layout": "narrator-explain",
+      "kicker": "THE CATCH",
+      "headline": "NO EXTRA TIME AT ALL",
+      "highlightText": "NO EXTRA TIME",
+      "narration": "That sounds like twice the time. It is not. Your birthday would arrive after the same number of seconds as before.",
+      "characterPose": "pointing",
+      "characterEmotion": "curious",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Stopwatch remains fixed; two calendar designs overlay an unchanged orbital loop."
+      }
+    },
+    {
+      "id": "scene-29",
+      "chapter": "Twist And Outro",
+      "layout": "split-compare",
+      "kicker": "THE REAL TWIST",
+      "headline": "HUMAN DAYS VERSUS SOLAR DAYS",
+      "highlightText": "HUMAN DAYS",
+      "narration": "The real twist is that our clocks might keep counting twenty-four-hour human days, even while the Sun rises twice per cycle.",
+      "characterPose": "explaining",
+      "characterEmotion": "neutral",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "24h social clock",
+        "rightLabel": "12h solar cycle",
+        "customVisualIdea": "Two synchronized timelines show one 24-hour social schedule and two complete 12-hour solar cycles."
+      }
+    },
+    {
+      "id": "scene-30",
+      "chapter": "Twist And Outro",
+      "layout": "outro-twist",
+      "kicker": "YOUR TURN",
+      "headline": "FOLLOW THE SUN OR YOU?",
+      "highlightText": "FOLLOW THE SUN",
+      "narration": "So what would you choose: follow the Sun or follow your body? Tell us below, and subscribe to What Happens If.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": "Follow the Sun",
+        "rightLabel": "Follow your body",
+        "customVisualIdea": "Stick figure points to two options, a Sun icon and a body clock; WHAT HAPPENS IF wordmark appears as the final end-card."
+      }
+    }
+  ]
+}

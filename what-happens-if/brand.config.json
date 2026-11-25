@@ -1,0 +1,58 @@
+{
+  "brand": "What Happens If",
+  "tagline": "One Question Changes Everything",
+  "language": "en-US",
+  "fps": 30,
+  "colors": {
+    "navy": "#0F172A",
+    "cyan": "#22D3EE",
+    "yellow": "#FACC15",
+    "coral": "#FB7185",
+    "white": "#F8FAFC"
+  },
+  "fonts": {
+    "headlines": "Anton",
+    "body": "Inter",
+    "numbers": "Space Grotesk"
+  },
+  "mascot": {
+    "type": "2D Stick Figure Narrator",
+    "head": "Round ivory-white head",
+    "eyes": "Two dark oval eyes",
+    "body": "Minimal thick vector strokes",
+    "identifier": "Small cyan wrist accent",
+    "style": "Expressive, funny, simple science mascot"
+  },
+  "long": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "minScenes": 22,
+    "maxScenes": 35,
+    "targetMinutes": 4,
+    "characterPosition": "left",
+    "contentPosition": "right"
+  },
+  "short": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "minScenes": 4,
+    "maxScenes": 6,
+    "maxDurationSeconds": 30,
+    "characterPosition": "lower-middle",
+    "contentPosition": "upper-middle"
+  },
+  "voice": {
+    "language": "en-US",
+    "tone": "Curious, friendly, clever, lightly humorous",
+    "targetWPM": 145,
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxLines": 2,
+    "highlightColor": "#FACC15",
+    "alignment": "word-or-phrase"
+  }
+}

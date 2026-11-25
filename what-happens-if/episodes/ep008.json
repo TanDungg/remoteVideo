@@ -1,0 +1,3182 @@
+{
+  "schemaVersion": "2.1",
+  "renderMode": "flow",
+  "videoTitle": "What If Time Sped Up and Couldn't Stop?",
+  "aspectRatio": "16:9",
+  "targetMinutes": 8,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "chapter": "Your Street",
+      "layout": "hook-title",
+      "kicker": "COLD OPEN · 7 BILLION YEARS AHEAD",
+      "headline": "WHAT IF TIME SPED UP FOREVER?",
+      "highlightText": "SPED UP",
+      "narration": "Seven billion years from now, the dying Sun fills half the sky over scorched stone, and you reach that moment on your watch in five minutes. Back on Monday afternoon at five forty-two on your own quiet street, time suddenly refuses to stay steady and begins accelerating every single second. Only two percent faster each heartbeat sounds harmless at first, yet every second compounds on the last until long evening shadows start gliding across parked cars.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Red giant Sun flashes briefly before snapping back to a calm autumn street."
+      },
+      "shots": [
+        {
+          "shotId": "scene-01-shot-01",
+          "narrationSegment": "Seven billion years from now, the dying Sun fills half the sky over scorched stone, and you reach that moment on your watch in five minutes.",
+          "visualPurpose": "Flash-forward cold open showing future Red Giant Earth before rewinding.",
+          "layout": "hook-title",
+          "onScreenText": "5 MINUTES TO THE END OF EARTH",
+          "visualIdea": "Mascot shields its wide eyes looking up in shock as a colossal crimson Red Giant Sun blazes across half the horizon over cracked scorched rock.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot shields eyes while staring at giant red Sun.",
+          "cameraDirection": "16:9 dramatic low-angle wide shot framing mascot against towering red Sun.",
+          "transitionToNext": "Snap-cut backward to calm Monday afternoon sidewalk.",
+          "hudTelemetry": {
+            "eyebrow": "COSMIC RATE",
+            "valueFrom": 138,
+            "valueTo": 144,
+            "unit": "M YRS/SEC",
+            "decimals": 0,
+            "locationLabel": "YEAR 7.29 BILLION",
+            "contextLabel": "THE SUN FILLS THE HORIZON",
+            "nextLabel": "REWINDING TO YOUR STREET · 5:42 PM",
+            "badgeLabel": "OUT THERE · RED GIANT ERA",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.72,
+            "radarProgressTo": 0.76,
+            "secondaryEyebrow": "YOUR WATCH · 05:07",
+            "secondaryValueFrom": 305,
+            "secondaryValueTo": 307,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "HOW LONG IT TOOK TO GET HERE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot shields eyes staring up at glowing red Sun.",
+                "intensity": 1.2
+              }
+            ]
+          },
+          "worldEvents": [
+            {
+              "id": "ev-cold-open",
+              "type": "number_counter",
+              "target": "sun",
+              "syncToText": "Seven billion years",
+              "fromValue": 6.73,
+              "toValue": 7.29,
+              "unit": "B YRS",
+              "label": "FLASH FORWARD"
+            }
+          ],
+          "shotImage": "shots/ep008/scene-01-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot shields its eyes with one white-gloved hand while trembling slightly as slow crimson solar flares ripple silently across the huge glowing sky. Subtle heat shimmer over cracked rock. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-01-shot-02",
+          "narrationSegment": "Back on Monday afternoon at five forty-two on your own quiet street, time suddenly refuses to stay steady and begins accelerating every single second.",
+          "visualPurpose": "Establish calm Monday suburban sidewalk baseline and watch start.",
+          "layout": "narrator-explain",
+          "onScreenText": "MONDAY · OCT 12 · 5:42 PM",
+          "visualIdea": "Mascot stands calmly on a peaceful autumn suburban sidewalk under warm golden trees and streetlamps, glancing down at its cyan wristband.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot tilts head glancing down at its cyan wristband.",
+          "cameraDirection": "16:9 medium eye-level establishing shot along tree-lined suburban sidewalk.",
+          "transitionToNext": "Birds hang mid-air while shadows begin sliding across pavement.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 1,
+            "valueTo": 1.8,
+            "unit": "SECONDS / s",
+            "decimals": 1,
+            "locationLabel": "YOUR STREET · OCT 12",
+            "contextLabel": "NORMAL AFTERNOON BEGINS SLIPPING",
+            "nextLabel": "NEXT · SUNSET IN SECONDS",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.01,
+            "radarProgressTo": 0.02,
+            "secondaryEyebrow": "YOUR WATCH · 00:01",
+            "secondaryValueFrom": 1,
+            "secondaryValueTo": 8,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "OCTOBER 12 · 5:42:08 PM"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot looks thoughtfully at cyan wristband.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-01-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands peacefully on the sidewalk looking down at its bright cyan wristband as warm afternoon leaves drift softly down behind it. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-01-shot-03",
+          "narrationSegment": "Only two percent faster each heartbeat sounds harmless at first, yet every second compounds on the last until long evening shadows start gliding across parked cars.",
+          "visualPurpose": "Show subtle compound acceleration with shadows creeping smoothly.",
+          "layout": "stat-counter",
+          "onScreenText": "+2% FASTER EVERY SECOND",
+          "visualIdea": "Mascot leans forward on the suburban sidewalk pointing across the asphalt as warm afternoon shadows noticeably stretch toward parked cars under trees.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points toward lengthening street shadows.",
+          "cameraDirection": "16:9 three-quarter street shot tracking sliding shadow lines.",
+          "transitionToNext": "Gold afternoon deepens rapidly into glowing magenta sunset.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2,
+            "valueTo": 120,
+            "unit": "SECONDS / s",
+            "decimals": 0,
+            "locationLabel": "YOUR STREET · 6:00 PM",
+            "contextLabel": "SHADOWS START STRETCHING VISIBLY",
+            "nextLabel": "NEXT · SUNSET AT 8:00 PM",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.02,
+            "radarProgressTo": 0.04,
+            "secondaryEyebrow": "YOUR WATCH · 00:12",
+            "secondaryValueFrom": 8,
+            "secondaryValueTo": 18,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "MONDAY EVENING ACCELERATING"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot points at lengthening street shadows.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-01-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot leans slightly forward pointing with one white-gloved finger toward dark street shadows smoothly gliding longer across the sidewalk and parked sedan. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "chapter": "Sunset",
+      "layout": "timeline-flow",
+      "kicker": "FIRST MINUTES FASTER",
+      "headline": "SUNSET IN FIVE HEARTBEATS",
+      "highlightText": "FIVE HEARTBEATS",
+      "narration": "Within twenty seconds on your watch, an entire hour outside now passes every second, dragging the golden sun visibly downward behind neighboring rooftops. House windows flick amber and snap dark in quick rhythmic waves as one complete day and night soon compresses into less than two seconds.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Sun glides down behind roofs and stars emerge in seconds."
+      },
+      "shots": [
+        {
+          "shotId": "scene-02-shot-01",
+          "narrationSegment": "Within twenty seconds on your watch, an entire hour outside now passes every second, dragging the golden sun visibly downward behind neighboring rooftops.",
+          "visualPurpose": "Sunset visibly drops while porch lamps click on.",
+          "layout": "timeline-flow",
+          "onScreenText": "1 SECOND = 2 HOURS",
+          "visualIdea": "Mascot stands beside a glowing neighborhood streetlamp watching a big warm orange sun visibly dip below suburban gabled roofs in violet-amber dusk.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot tilts head watching sunset drop rapidly.",
+          "cameraDirection": "16:9 wide neighborhood horizon view keeping mascot centered in foreground.",
+          "transitionToNext": "Sky darkens to crisp night starry canopy.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 0.4,
+            "valueTo": 2,
+            "unit": "HOURS / s",
+            "decimals": 1,
+            "locationLabel": "MONDAY · 8:00 PM",
+            "contextLabel": "SUN DROPS VISIBLY BEHIND ROOFS",
+            "nextLabel": "NEXT · DAY & NIGHT BLUR",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.04,
+            "radarProgressTo": 0.06,
+            "secondaryEyebrow": "YOUR WATCH · 00:25",
+            "secondaryValueFrom": 19,
+            "secondaryValueTo": 28,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE SECOND EQUALS TWO HOURS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot gazes upward toward dropping orange sun.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-02-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands steady looking upward as the warm orange sun glides smoothly down behind the house roofs and golden streetlamps gently brighten. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-02-shot-02",
+          "narrationSegment": "House windows flick amber and snap dark in quick rhythmic waves as one complete day and night soon compresses into less than two seconds.",
+          "visualPurpose": "Neighborhood lights flicker in evening-to-midnight waves.",
+          "layout": "narrator-explain",
+          "onScreenText": "MIDNIGHT FLASHES BY",
+          "visualIdea": "Mascot stands amazed on the dark sidewalk while suburban house windows glow warm yellow and blink dark in gentle succession beneath deep indigo starry skies.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot raises both white-gloved hands gently in wonder.",
+          "cameraDirection": "16:9 medium wide street angle with clear starry sky overhead.",
+          "transitionToNext": "Daylight and night alternate smoothly like golden waves.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2,
+            "valueTo": 18,
+            "unit": "HOURS / s",
+            "decimals": 1,
+            "locationLabel": "TUESDAY · OCT 13",
+            "contextLabel": "ONE FULL DAY PER SECOND",
+            "nextLabel": "NEXT · DAY & NIGHT BLUR",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.06,
+            "radarProgressTo": 0.08,
+            "secondaryEyebrow": "YOUR WATCH · 00:35",
+            "secondaryValueFrom": 29,
+            "secondaryValueTo": 38,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "SLEEP & WORK BLINK AWAY"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot glances curiously across flickering houses.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-02-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot looks gently left and right along the quiet suburban block while warm yellow house lights softly glow on and off beneath slow wheeling stars. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "chapter": "Day and Night Blur",
+      "layout": "stat-counter",
+      "kicker": "DAYS TO WEEKS",
+      "headline": "DAY AND NIGHT BLUR TOGETHER",
+      "highlightText": "BLUR TOGETHER",
+      "narration": "By forty seconds, almost four days race past every second, turning sunrise and midnight into a smooth golden-blue shimmer while autumn trees shed cleanly. Two weeks later on the outside calendar, crisp white snowflakes suddenly sweep across bare branches and frost the grass white while you barely draw breath.",
+      "characterPose": "idle",
+      "characterEmotion": "shocked",
+      "sfx": "whip",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Smooth amber-to-indigo pulses strip oak leaves clean onto lawns."
+      },
+      "shots": [
+        {
+          "shotId": "scene-03-shot-01",
+          "narrationSegment": "By forty seconds, almost four days race past every second, turning sunrise and midnight into a smooth golden-blue shimmer while autumn trees shed cleanly.",
+          "visualPurpose": "Day-night pulses strip golden leaves from neighborhood trees.",
+          "layout": "stat-counter",
+          "onScreenText": "3.7 DAYS PER SECOND",
+          "visualIdea": "Mascot stands steady in a glowing twilight-amber autumn street as orange oak leaves whirl down smoothly across misty golden-blue light streaks.",
+          "characterPose": "idle",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot watches autumn leaves drift down in amber twilight.",
+          "cameraDirection": "16:9 centered medium shot framed by tall oak trees along sidewalk.",
+          "transitionToNext": "First winter frost dusts roofs and lawns.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 1.5,
+            "valueTo": 3.7,
+            "unit": "DAYS / s",
+            "decimals": 1,
+            "locationLabel": "OCTOBER 25",
+            "contextLabel": "TREES SHED AUTUMN LEAVES IN SECONDS",
+            "nextLabel": "NEXT · THE FIRST SNOW IN 55 DAYS",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.08,
+            "radarProgressTo": 0.1,
+            "secondaryEyebrow": "YOUR WATCH · 00:44",
+            "secondaryValueFrom": 39,
+            "secondaryValueTo": 47,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "SUN & MOON ARC INTO BANDS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot blinks in surprise watching leaves shower down.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-03-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands steady facing three-quarters toward camera as warm golden light softly pulses against twilight blue while autumn leaves rain gracefully past. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-03-shot-02",
+          "narrationSegment": "Two weeks later on the outside calendar, crisp white snowflakes suddenly sweep across bare branches and frost the grass white while you barely draw breath.",
+          "visualPurpose": "Snow sweeps in over bare trees as November arrives.",
+          "layout": "narrator-explain",
+          "onScreenText": "NOVEMBER · FIRST SNOW",
+          "visualIdea": "Mascot hugs its slim black stick torso playfully shivering slightly under crisp falling snow coating neighborhood roofs and bare trees white.",
+          "characterPose": "bracing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot hugs arms gently watching winter snow cover the street.",
+          "cameraDirection": "16:9 medium wide winter street framing snow-dusted rooftops.",
+          "transitionToNext": "Seasons cycle effortlessly from winter snow to pink blossoms.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 4,
+            "valueTo": 18,
+            "unit": "DAYS / s",
+            "decimals": 0,
+            "locationLabel": "DECEMBER · WINTER",
+            "contextLabel": "FIRST SNOW COATS THE STREET",
+            "nextLabel": "NEXT · FULL SEASONS EVERY BREATH",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.1,
+            "radarProgressTo": 0.12,
+            "secondaryEyebrow": "YOUR WATCH · 00:52",
+            "secondaryValueFrom": 48,
+            "secondaryValueTo": 55,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "WINTER ARRIVES IN TEN SECONDS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot crosses arms gently shivering in fresh snowfall.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-03-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot hugs its slender black arms against its chest with amused wide eyes while crisp white snowflakes swirl softly onto the street. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "chapter": "The Seasons",
+      "layout": "timeline-flow",
+      "kicker": "MONTHS TO YEARS",
+      "headline": "SEASONS IN A SINGLE BREATH",
+      "highlightText": "SINGLE BREATH",
+      "narration": "At fifty-eight days every second, snowbanks melt straight into pink cherry blossoms and deep summer shade inside one single quiet inhale. Soon an entire calendar year passes in one heartbeat, making young street saplings stretch upward into shady canopy oaks right before your eyes.",
+      "characterPose": "curious",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Winter snow melts to pink blossoms and summer green on repeat."
+      },
+      "shots": [
+        {
+          "shotId": "scene-04-shot-01",
+          "narrationSegment": "At fifty-eight days every second, snowbanks melt straight into pink cherry blossoms and deep summer shade inside one single quiet inhale.",
+          "visualPurpose": "Rapid season cycle from snow to spring blossoms around mascot.",
+          "layout": "timeline-flow",
+          "onScreenText": "WINTER -> SPRING -> SUMMER",
+          "visualIdea": "Split seasonal atmosphere on calm street: snow patches melt toward pink cherry petals drifting around the cheerful wide-eyed mascot under bright soft sky.",
+          "characterPose": "curious",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot holds out one white-gloved hand catching cherry petals.",
+          "cameraDirection": "16:9 eye-level street composition under flowering canopy.",
+          "transitionToNext": "Trees shoot upward as calendar enters 2030s.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 18,
+            "valueTo": 58,
+            "unit": "DAYS / s",
+            "decimals": 0,
+            "locationLabel": "SEPTEMBER 2027",
+            "contextLabel": "SEASONS BREATHE EVERY SIX SECONDS",
+            "nextLabel": "NEXT · THE YEAR 2030",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.12,
+            "radarProgressTo": 0.14,
+            "secondaryEyebrow": "YOUR WATCH · 01:02",
+            "secondaryValueFrom": 56,
+            "secondaryValueTo": 65,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "TWO MONTHS PASS PER SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot reaches gently toward drifting spring petals.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-04-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot extends one white-gloved hand with delighted eyes as snow gently thaws on the grass and bright pink spring petals drift across the sunlit street. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-04-shot-02",
+          "narrationSegment": "Soon an entire calendar year passes in one heartbeat, making young street saplings stretch upward into shady canopy oaks right before your eyes.",
+          "visualPurpose": "Young street trees stretch taller over quiet suburban roofs.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 2030 REACHED",
+          "visualIdea": "Mascot cranes its white round head upward looking amazed as slender sidewalk trees thicken and rise taller beside quiet suburban homes.",
+          "characterPose": "idle",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot tilts head upward admiring growing oak trees.",
+          "cameraDirection": "16:9 low-horizon framing looking up along growing tree trunks.",
+          "transitionToNext": "Cracks form across aging asphalt as decade wears on.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 0.5,
+            "valueTo": 2.2,
+            "unit": "YEARS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 2032",
+            "contextLabel": "YOUNG TREES GROW TOWARD ROOFTOPS",
+            "nextLabel": "NEXT · TEN YEARS LATER",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.14,
+            "radarProgressTo": 0.16,
+            "secondaryEyebrow": "YOUR WATCH · 01:12",
+            "secondaryValueFrom": 66,
+            "secondaryValueTo": 75,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE SECOND EQUALS TWO YEARS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot cranes head up watching oak canopy rise.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-04-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot looks up cheerfully at a sturdy suburban tree whose leafy branches subtly swell taller and wider overhead in smooth golden sunlight. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "chapter": "Ten Years",
+      "layout": "warning-alert",
+      "kicker": "THE QUIET DECADES",
+      "headline": "PAINT PEELS, WEEDS CLAIM THE CURB",
+      "highlightText": "WEEDS CLAIM",
+      "narration": "Every second now eats four whole years; paint flakes softly off front porches while yellow dandelions split open the empty neighborhood asphalt. Across quiet empty yards, green ivy drapes over sagging roof gutters while rusted mailboxes tilt sideways beneath widening oak roots.",
+      "characterPose": "curious",
+      "characterEmotion": "neutral",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Asphalt cracks sprout wildflowers as roofs weather silently."
+      },
+      "shots": [
+        {
+          "shotId": "scene-05-shot-01",
+          "narrationSegment": "Every second now eats four whole years; paint flakes softly off front porches while yellow dandelions split open the empty neighborhood asphalt.",
+          "visualPurpose": "Weeds sprout through cracked asphalt as homes age silently.",
+          "layout": "warning-alert",
+          "onScreenText": "YEAR 2045 · DECADES GLIDE BY",
+          "visualIdea": "Mascot kneels slightly pointing down toward bright yellow dandelions sprouting through cracked street asphalt in front of weathered peeling suburban porches.",
+          "characterPose": "pointing",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot points toward green weeds splitting old road cracks.",
+          "cameraDirection": "16:9 low street-level view highlighting cracked asphalt and mossy curb.",
+          "transitionToNext": "Vines creep steadily up silent walls and dark windows.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2.5,
+            "valueTo": 6.5,
+            "unit": "YEARS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 2048",
+            "contextLabel": "NO ONE RESURFACES THE STREET NOW",
+            "nextLabel": "NEXT · THE YEAR 2100",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.16,
+            "radarProgressTo": 0.18,
+            "secondaryEyebrow": "YOUR WATCH · 01:20",
+            "secondaryValueFrom": 76,
+            "secondaryValueTo": 84,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "TWENTY-TWO YEARS ELAPSED"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot points down at dandelions in asphalt cracks.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-05-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot bends gently pointing one white-gloved hand toward bright weeds sprouting through cracked gray asphalt while porch paint settles softly behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-05-shot-02",
+          "narrationSegment": "Across quiet empty yards, green ivy drapes over sagging roof gutters while rusted mailboxes tilt sideways beneath widening oak roots.",
+          "visualPurpose": "Ivy climbs sagging suburban homes while mascot observes quietly.",
+          "layout": "narrator-explain",
+          "onScreenText": "YEAR 2080 · IVY & RUST",
+          "visualIdea": "Mascot stands beside a crooked rusty mailbox watching lush dark-green ivy climb gracefully across weathered clapboard house walls and sagging eaves.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot rests one hand on chin beside old mailbox.",
+          "cameraDirection": "16:9 medium scenic shot showing green ivy covering suburban houses.",
+          "transitionToNext": "Power lines snap down as 2100s arrive.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 7,
+            "valueTo": 14,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 2085",
+            "contextLabel": "ROOFS SAG & IVY CLIMBS WINDOWS",
+            "nextLabel": "NEXT · THE YEAR 2100",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.18,
+            "radarProgressTo": 0.2,
+            "secondaryEyebrow": "YOUR WATCH · 01:28",
+            "secondaryValueFrom": 85,
+            "secondaryValueTo": 92,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE LIFETIME ALMOST GONE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot rests chin on glove observing ivy-draped homes.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-05-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot holds one white-gloved hand near its chin gazing calmly as deep green ivy creeps gently higher along weathered wooden house siding. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "chapter": "The Year 2100",
+      "layout": "stat-counter",
+      "kicker": "ONE HUMAN LIFETIME",
+      "headline": "THE YEAR 2157 ARRIVES",
+      "highlightText": "2157 ARRIVES",
+      "narration": "By twenty-one fifty-seven, an entire human lifetime has elapsed; wooden poles lean over snapped cables while tall golden meadow grass swallows your quiet block. Without anyone painting a frame or patching a shingle, wet winters quietly return every timber house back into soft green mossy soil.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Wooden houses settle into green overgrown meadows."
+      },
+      "shots": [
+        {
+          "shotId": "scene-06-shot-01",
+          "narrationSegment": "By twenty-one fifty-seven, an entire human lifetime has elapsed; wooden poles lean over snapped cables while tall golden meadow grass swallows your quiet block.",
+          "visualPurpose": "Show 2157 overgrown neighborhood with snapped utility poles.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 2157 · 22 YEARS PER SECOND",
+          "visualIdea": "Mascot stands waist-deep in swaying wild golden grass and wildflowers beside a leaning wooden utility pole while overgrown houses peek through thick green trees.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot parts tall grass with gloved hands looking around.",
+          "cameraDirection": "16:9 wide scenic view through swaying tall wild meadow grass.",
+          "transitionToNext": "Walls crumble softly into mossy mounds.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 15,
+            "valueTo": 28,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 2157",
+            "contextLabel": "UTILITY POLES SNAP & GRASS TAKES OVER",
+            "nextLabel": "NEXT · YEAR 3000 IN 842 YEARS",
+            "badgeLabel": "OUT THERE · A HUMAN LIFETIME",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.2,
+            "radarProgressTo": 0.22,
+            "secondaryEyebrow": "YOUR WATCH · 01:36",
+            "secondaryValueFrom": 93,
+            "secondaryValueTo": 100,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "TWENTY-TWO YEARS EVERY SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot looks across overgrown suburban meadow in awe.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-06-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands cheerfully visible from chest up in swaying tall golden grass, brushing stems slightly aside as the leaning utility pole stands silently behind. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-06-shot-02",
+          "narrationSegment": "Without anyone painting a frame or patching a shingle, wet winters quietly return every timber house back into soft green mossy soil.",
+          "visualPurpose": "Houses gently crumble into green mossy knolls.",
+          "layout": "timeline-flow",
+          "onScreenText": "TIMBER RETURNS TO EARTH",
+          "visualIdea": "Mascot observes calmly as ruined timber walls and dark roof timbers settle into emerald moss mounds covered in blooming white wild clover under soft mist.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot stands quietly watching ruins turn into grassy hills.",
+          "cameraDirection": "16:9 serene three-quarter landscape view across mossy mounds.",
+          "transitionToNext": "Only stone chimneys and wildflowers mark Year 3000.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 30,
+            "valueTo": 85,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 2400",
+            "contextLabel": "WOODEN HOMES MELT INTO MOSSY HILLS",
+            "nextLabel": "NEXT · THE YEAR 3000",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.22,
+            "radarProgressTo": 0.24,
+            "secondaryEyebrow": "YOUR WATCH · 01:44",
+            "secondaryValueFrom": 101,
+            "secondaryValueTo": 108,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CENTURIES IN HEARTBEATS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "nod",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot nods softly watching old ruins turn lush green.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-06-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot nods gently facing three-quarters toward camera while lush green moss and wild clover spread softly across low weathered stone mounds. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "chapter": "The Year 3000",
+      "layout": "narrator-explain",
+      "kicker": "MILLENNIUM PASSED",
+      "headline": "WELCOME TO THE YEAR 3000",
+      "highlightText": "YEAR 3000",
+      "narration": "By the year three thousand, only one crooked brick chimney pokes through vibrant wild brush where your living room stood centuries earlier. Soon even brick fractures under deep tree roots, leaving zero trace of pavement or porches anywhere along the horizon.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Lone brick chimney stands among thriving deer and tall pines."
+      },
+      "shots": [
+        {
+          "shotId": "scene-07-shot-01",
+          "narrationSegment": "By the year three thousand, only one crooked brick chimney pokes through vibrant wild brush where your living room stood centuries earlier.",
+          "visualPurpose": "Lone vine-wrapped brick chimney amid thriving wildlife in year 3000.",
+          "layout": "narrator-explain",
+          "onScreenText": "YEAR 3000 · ONLY STONE REMAINS",
+          "visualIdea": "Mascot stands beside a lone vine-draped brick chimney ruin while wild golden sunbeams pierce tall young evergreens and deer graze calmly nearby.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot pats the old vine-covered brick chimney gently.",
+          "cameraDirection": "16:9 warm golden forest glade medium wide composition.",
+          "transitionToNext": "Giant pine canopy closes completely overhead.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 120,
+            "valueTo": 450,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "THE YEAR 3,000",
+            "contextLabel": "ONLY CONCRETE & BRICK STILL STAND",
+            "nextLabel": "NEXT · PRIMORDIAL FOREST RECLAIMS ALL",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.24,
+            "radarProgressTo": 0.26,
+            "secondaryEyebrow": "YOUR WATCH · 01:52",
+            "secondaryValueFrom": 109,
+            "secondaryValueTo": 116,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE MILLENNIUM BEHIND YOU"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot touches mossy brick ruin in silent wonder.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-07-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot touches an old vine-draped brick chimney lightly with one white-gloved hand while dappled golden forest light sways softly through young pines. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-07-shot-02",
+          "narrationSegment": "Soon even brick fractures under deep tree roots, leaving zero trace of pavement or porches anywhere along the horizon.",
+          "visualPurpose": "Tree roots break last masonry as forest canopy closes.",
+          "layout": "stat-counter",
+          "onScreenText": "CONCRETE DISSOLVES INTO SOIL",
+          "visualIdea": "Mascot steps cheerfully onto a mossy forest floor where thick pine roots split weathered stones apart under towering emerald treetops.",
+          "characterPose": "idle",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot stands proudly in sunlit thriving woodland.",
+          "cameraDirection": "16:9 rich mossy woodland perspective framing mascot on foreground boulder.",
+          "transitionToNext": "Ancient untouched forest spreads across entire valley.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 500,
+            "valueTo": 1800,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 8,500",
+            "contextLabel": "PAVEMENT & FOUNDATIONS BURIED",
+            "nextLabel": "NEXT · ANCIENT FOREST",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.26,
+            "radarProgressTo": 0.28,
+            "secondaryEyebrow": "YOUR WATCH · 02:00",
+            "secondaryValueFrom": 117,
+            "secondaryValueTo": 124,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "NO SIGN OF ANY STREET REMAINS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "stand_up",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot stands balanced on mossy stone watching roots grow.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-07-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands happily balanced on a mossy woodland stone, glancing around as soft emerald sunrays glow through dense towering pine trunks. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "chapter": "Forest",
+      "layout": "timeline-flow",
+      "kicker": "TEN THOUSAND YEARS PER SECOND",
+      "headline": "THE FOREST BREATHES IN CENTURIES",
+      "highlightText": "BREATHES IN CENTURIES",
+      "narration": "Ten thousand years now pass each heartbeat; giant redwoods sprout, tower overhead, topple gently into fertile logs, and sprout fresh generations before you blink. Suddenly northern winds turn razor-cold; frost silvers every evergreen needle while distant white glaciers begin marching smoothly toward your valley.",
+      "characterPose": "explaining",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Cathedral old-growth forest cycles generations calmly."
+      },
+      "shots": [
+        {
+          "shotId": "scene-08-shot-01",
+          "narrationSegment": "Ten thousand years now pass each heartbeat; giant redwoods sprout, tower overhead, topple gently into fertile logs, and sprout fresh generations before you blink.",
+          "visualPurpose": "Show old-growth forest rising and falling smoothly around mascot.",
+          "layout": "timeline-flow",
+          "onScreenText": "10,000 YEARS PER SECOND",
+          "visualIdea": "Mascot stands beside a massive sunlit mossy trunk inside an ancient cathedral redwood forest dusted in drifting emerald fireflies and warm light shafts.",
+          "characterPose": "explaining",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot gestures gently toward towering cathedral redwoods.",
+          "cameraDirection": "16:9 majestic low-angle cathedral woodland vista.",
+          "transitionToNext": "Cold northern winds sweep across the green canopy.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2500,
+            "valueTo": 24000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 95,000",
+            "contextLabel": "WHOLE FOREST GENERATIONS BLINK PAST",
+            "nextLabel": "NEXT · THE ICE AGE APPROACHES",
+            "badgeLabel": "OUT THERE · ALL HUMAN HISTORY PASSED",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.28,
+            "radarProgressTo": 0.31,
+            "secondaryEyebrow": "YOUR WATCH · 02:08",
+            "secondaryValueFrom": 125,
+            "secondaryValueTo": 132,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "LIGHTS OUT ON HUMAN CIVILIZATION"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot spreads gloved hands gently admiring ancient forest.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-08-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot gestures smoothly with both white-gloved hands inside a lush cathedral forest as warm golden light beams shift serenely through towering trunks. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-08-shot-02",
+          "narrationSegment": "Suddenly northern winds turn razor-cold; frost silvers every evergreen needle while distant white glaciers begin marching smoothly toward your valley.",
+          "visualPurpose": "Frost grips ancient woodland signaling approaching Ice Age.",
+          "layout": "warning-alert",
+          "onScreenText": "FROST SILENCES THE FOREST",
+          "visualIdea": "Mascot looks back in surprise as icy blue mist and white frost sweep silently across towering dark pines under crisp pale arctic clouds.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot looks toward approaching icy mist in surprise.",
+          "cameraDirection": "16:9 atmospheric wide woodland shot as frost rolls inward.",
+          "transitionToNext": "Towering blue glacial wall engulfs the horizon.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 28000,
+            "valueTo": 75000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 320,000",
+            "contextLabel": "GLACIAL ICE SHEETS MARCH SOUTH",
+            "nextLabel": "NEXT · THE ICE WALL",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.31,
+            "radarProgressTo": 0.34,
+            "secondaryEyebrow": "YOUR WATCH · 02:16",
+            "secondaryValueFrom": 133,
+            "secondaryValueTo": 140,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "TEMPERATURE DROPS ACROSS CONTINENTS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump_back",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot steps back subtly as arctic frost sweeps trees.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-08-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot takes a gentle startled step back facing three-quarters right while crisp blue arctic mist and light frost crystals drift across evergreen boughs. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-09",
+      "chapter": "The Ice",
+      "layout": "stat-counter",
+      "kicker": "ICE AGES PULSE LIKE TIDES",
+      "headline": "WALLS OF ICE ADVANCE AND MELT",
+      "highlightText": "WALLS OF ICE",
+      "narration": "At a hundred thousand years per second, mile-thick blue glacial walls grind cleanly over your old valley, longer now than modern humans ever walked Earth. Ice ages breathe in and out like ocean tides, scraping every trace of soft soil down to naked silver granite beneath crisp open skies.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Towering blue glacier walls advance over soil and carve stone."
+      },
+      "shots": [
+        {
+          "shotId": "scene-09-shot-01",
+          "narrationSegment": "At a hundred thousand years per second, mile-thick blue glacial walls grind cleanly over your old valley, longer now than modern humans ever walked Earth.",
+          "visualPurpose": "Colossal blue glacier wall towers behind amazed mascot.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 856,000 · ICE AGE PEAKS",
+          "visualIdea": "Mascot stands small before a towering jagged blue-white glacier cliff glowing in pale arctic sun over pristine wind-swept snowfields.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot leans slightly backward staring up at huge glacier cliff.",
+          "cameraDirection": "16:9 epic low-angle vista emphasizing immense height of glacier wall.",
+          "transitionToNext": "Glacier melts away revealing sculpted bare granite.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 80000,
+            "valueTo": 120000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "THE YEAR 856,000",
+            "contextLabel": "GLACIAL ICE CARVES THE CONTINENT",
+            "nextLabel": "NEXT · A STAR PASSES CLOSE IN 436K YRS",
+            "badgeLabel": "OUT THERE · LONGER THAN HUMANS EXISTED",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.34,
+            "radarProgressTo": 0.37,
+            "secondaryEyebrow": "YOUR WATCH · 02:26",
+            "secondaryValueFrom": 141,
+            "secondaryValueTo": 150,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE HUNDRED THOUSAND YEARS PER SEC"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot braces gently staring up at colossal ice wall.",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-09-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot leans backward looking upward in awe while fine snow powder blows gently across the massive sparkling blue glacier wall. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-09-shot-02",
+          "narrationSegment": "Ice ages breathe in and out like ocean tides, scraping every trace of soft soil down to naked silver granite beneath crisp open skies.",
+          "visualPurpose": "Retreating glaciers leave polished granite valleys.",
+          "layout": "timeline-flow",
+          "onScreenText": "ICE RETREATS LIKE TIDES",
+          "visualIdea": "Mascot stands beside crystal glacial meltwater pools reflecting clear pale sunlight across freshly carved silver granite boulders.",
+          "characterPose": "idle",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot gazes across bright meltwater pools and granite ridges.",
+          "cameraDirection": "16:9 wide glacial meltwater landscape framing clear reflections.",
+          "transitionToNext": "Orange rogue star blazes cleanly overhead.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 130000,
+            "valueTo": 240000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 1.1 MILLION",
+            "contextLabel": "ICE SHEETS BREATHE IN AND BACK OUT",
+            "nextLabel": "NEXT · A STAR PASSES CLOSE BY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.37,
+            "radarProgressTo": 0.4,
+            "secondaryEyebrow": "YOUR WATCH · 02:36",
+            "secondaryValueFrom": 151,
+            "secondaryValueTo": 160,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "BEDROCK EXPOSED TO SKY"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot scans bright newly carved granite landscape.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-09-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot glances calmly left to right across gleaming turquoise glacial meltwater ripples and bare carved granite ridges under clear northern light. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "chapter": "The Canyon",
+      "layout": "narrator-explain",
+      "kicker": "COSMIC VISITOR & EROSION",
+      "headline": "A ROGUE STAR & DEEP CANYONS",
+      "highlightText": "DEEP CANYONS",
+      "narration": "Around year one point three million, a wandering orange star named Gliese seven-ten blazes bright as twilight planets overhead for one quick second before vanishing. Over millions more years, rushing rivers slice slowly like quiet saws straight into solid stone until a grand layered canyon opens beneath your feet.",
+      "characterPose": "pointing",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Gliese 710 blazes overhead while rivers saw through granite."
+      },
+      "shots": [
+        {
+          "shotId": "scene-10-shot-01",
+          "narrationSegment": "Around year one point three million, a wandering orange star named Gliese seven-ten blazes bright as twilight planets overhead for one quick second before vanishing.",
+          "visualPurpose": "Mascot waves up toward bright passing orange star Gliese 710.",
+          "layout": "narrator-explain",
+          "onScreenText": "GLIESE 710 BRUSHES PAST",
+          "visualIdea": "Mascot waves joyfully upward with one white-gloved hand at a dazzling glowing orange star shining intensely bright in a deep indigo twilight sky over canyon rocks.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot waves happily upward toward brilliant passing star.",
+          "cameraDirection": "16:9 twilight rocky ridge framing brilliant orange star above.",
+          "transitionToNext": "Sunlight illuminates rushing river carving steep rock cliffs.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 280000,
+            "valueTo": 480000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 1.3 MILLION",
+            "contextLabel": "GLIESE 710 PASSES NEAR SOLAR SYSTEM",
+            "nextLabel": "NEXT · RIVERS CARVE A DEEP CANYON",
+            "badgeLabel": "COSMIC BRUSH · BRIGHTEST STAR IN NIGHT SKY",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.4,
+            "radarProgressTo": 0.43,
+            "secondaryEyebrow": "YOUR WATCH · 02:46",
+            "secondaryValueFrom": 161,
+            "secondaryValueTo": 168,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONE SECOND BRUSH BY A STAR"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "wave",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot waves brightly toward passing orange star overhead.",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-10-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot waves cheerfully upward toward the radiant orange star twinkling brightly amidst twilight stars above quiet desert ridges. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-10-shot-02",
+          "narrationSegment": "Over millions more years, rushing rivers slice slowly like quiet saws straight into solid stone until a grand layered canyon opens beneath your feet.",
+          "visualPurpose": "Steep red-gold layered canyon walls deepen beside rushing river.",
+          "layout": "stat-counter",
+          "onScreenText": "RIVERS SLICE THE BEDROCK",
+          "visualIdea": "Mascot stands safely on a sunlit red sandstone overlook peering amazed down into a breathtaking deep striped canyon with a sparkling turquoise river far below.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot peers cautiously over sunlit canyon ledge.",
+          "cameraDirection": "16:9 sweeping canyon overlook perspective with rich layered red rock.",
+          "transitionToNext": "Rock strata buckle skyward into jagged new mountains.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 550000,
+            "valueTo": 1400000,
+            "unit": "YEARS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 12 MILLION",
+            "contextLabel": "WATER CARVES A GRAND CANYON BELOW",
+            "nextLabel": "NEXT · CONTINENTS RAISE NEW MOUNTAINS",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.43,
+            "radarProgressTo": 0.46,
+            "secondaryEyebrow": "YOUR WATCH · 02:56",
+            "secondaryValueFrom": 169,
+            "secondaryValueTo": 178,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "OVER ONE MILLION YEARS PER SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot peers carefully down into steep sunlit canyon.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-10-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands steady on the sunlit sandstone rim looking down in awe as wind-swept dust glints subtly above the winding deep canyon river. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-11",
+      "chapter": "New Mountains",
+      "layout": "timeline-flow",
+      "kicker": "MILLIONS OF YEARS PER SECOND",
+      "headline": "EARTH FOLDS INTO NEW MOUNTAINS",
+      "highlightText": "NEW MOUNTAINS",
+      "narration": "Now four million years tick by every second; entire continental plates collide gently beneath you, folding flat ground upward into brand-new snow-capped mountain ranges. At ten million years a second, jagged peaks rise like breathing ocean waves and weather softly back down into rolling stone.",
+      "characterPose": "idle",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Crust buckles smoothly skyward into snow-capped granite ridges."
+      },
+      "shots": [
+        {
+          "shotId": "scene-11-shot-01",
+          "narrationSegment": "Now four million years tick by every second; entire continental plates collide gently beneath you, folding flat ground upward into brand-new snow-capped mountain ranges.",
+          "visualPurpose": "Jagged snow-dusted granite mountain ridges uplift around mascot.",
+          "layout": "timeline-flow",
+          "onScreenText": "CRUST BUCKLES INTO PEAKS",
+          "visualIdea": "Mascot balances playfully on an elevated rocky outcrop while jagged snow-crowned granite mountain peaks rise dramatically behind swirling high white clouds.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot spreads arms gently balancing on mountain ridge.",
+          "cameraDirection": "16:9 dramatic high-altitude alpine vista framing snow peaks.",
+          "transitionToNext": "Peaks erode smoothly into emerald plateaus.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2,
+            "valueTo": 5.5,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 45 MILLION",
+            "contextLabel": "TECTONIC PLATES RAISE NEW RANGES",
+            "nextLabel": "NEXT · ONE SUPERCONTINENT FORMS",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.46,
+            "radarProgressTo": 0.49,
+            "secondaryEyebrow": "YOUR WATCH · 03:08",
+            "secondaryValueFrom": 179,
+            "secondaryValueTo": 188,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "STONE BEHAVES LIKE SLOW CLAY"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "stand_up",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot balances cheerfully arms-out on alpine rock.",
+                "intensity": 0.95
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-11-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot holds both white-gloved arms out for cheerful balance on its mountain rock while crisp white alpine clouds drift swiftly around towering sunlit snow peaks. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-11-shot-02",
+          "narrationSegment": "At ten million years a second, jagged peaks rise like breathing ocean waves and weather softly back down into rolling stone.",
+          "visualPurpose": "Mountain ranges rise and erode smoothly across horizon.",
+          "layout": "stat-counter",
+          "onScreenText": "STONE BREATHES LIKE WAVES",
+          "visualIdea": "Mascot sits casually on a flat smooth hilltop rock watching soft silver rain clouds sweep over alternating granite ridges and rolling green ridges.",
+          "characterPose": "idle",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot rests hands beside rock watching hills weather.",
+          "cameraDirection": "16:9 panoramic mountain ridge perspective under bright open sky.",
+          "transitionToNext": "Oceans close inward merging all continents.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 6,
+            "valueTo": 12,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 120 MILLION",
+            "contextLabel": "MOUNTAINS RISE AND ERODE AWAY",
+            "nextLabel": "NEXT · ONE SUPERCONTINENT",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.49,
+            "radarProgressTo": 0.52,
+            "secondaryEyebrow": "YOUR WATCH · 03:18",
+            "secondaryValueFrom": 189,
+            "secondaryValueTo": 196,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "OLD EARTH COMPLETELY REBUILT"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "sit_down",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot sits calmly on boulder gazing over mountain horizon.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-11-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot rests comfortably seated on a low foreground rock facing three-quarters right while dappled cloud shadows glide smoothly over distant rolling ridges. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-12",
+      "chapter": "One Supercontinent",
+      "layout": "warning-alert",
+      "kicker": "YEAR 347 MILLION",
+      "headline": "ALL LAND COLLIDES INTO ONE SUPERCONTINENT",
+      "highlightText": "SUPERCONTINENT",
+      "narration": "Three hundred million years in, shrinking oceans pinch shut cleanly as every continent on the globe collides into one endless blazing desert supercontinent. Far inland away from ocean rain, endless copper sand dunes stretch outward beneath a steadily brightening sun warming the whole atmosphere.",
+      "characterPose": "pointing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Shrinking turquoise sea locks continents into vast red desert."
+      },
+      "shots": [
+        {
+          "shotId": "scene-12-shot-01",
+          "narrationSegment": "Three hundred million years in, shrinking oceans pinch shut cleanly as every continent on the globe collides into one endless blazing desert supercontinent.",
+          "visualPurpose": "Vast arid red-stone plateau overlooking shrinking coastal sea.",
+          "layout": "warning-alert",
+          "onScreenText": "YEAR 347M · ONE SUPERCONTINENT",
+          "visualIdea": "Mascot shades its eyes standing on high rust-red canyon sandstone gazing toward a shrinking narrow turquoise sea wedged between vast desert cliffs.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot shields eyes gazing out across closing desert sea.",
+          "cameraDirection": "16:9 sweeping high desert cliff framing red mesas and closing sea.",
+          "transitionToNext": "Wind-swept dunes spread around the very last hardy tree.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 13,
+            "valueTo": 17.1,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 347 MILLION",
+            "contextLabel": "EVERY CONTINENT LOCKED TOGETHER",
+            "nextLabel": "NEXT · THE LAST TREE IN 253M YRS",
+            "badgeLabel": "OUT THERE · LONGER THAN SINCE DINOSAURS",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.52,
+            "radarProgressTo": 0.55,
+            "secondaryEyebrow": "YOUR WATCH · 03:28",
+            "secondaryValueFrom": 197,
+            "secondaryValueTo": 205,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "17 MILLION YEARS PER SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot shades eyes scanning endless supercontinent horizon.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-12-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot holds one white-gloved hand above its eyes as warm golden wind gently lifts fine sand across red desert cliffs overlooking a distant blue inlet. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-12-shot-02",
+          "narrationSegment": "Far inland away from ocean rain, endless copper sand dunes stretch outward beneath a steadily brightening sun warming the whole atmosphere.",
+          "visualPurpose": "Copper dunes roll under intense golden sun beside lone scrub tree.",
+          "layout": "narrator-explain",
+          "onScreenText": "BLISTERING INLAND DESERTS",
+          "visualIdea": "Mascot stands calmly beside a small gnarled lone desert cypress across golden wind-rippled copper dunes beneath a bright white-gold sky.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot examines lone hardy desert tree against rising heat.",
+          "cameraDirection": "16:9 wide golden desert panorama centered on lone cypress and mascot.",
+          "transitionToNext": "Camera tightens onto the very last leaf falling.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 19,
+            "valueTo": 30,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 500 MILLION",
+            "contextLabel": "THE SUN GROWS BRIGHTER EACH EON",
+            "nextLabel": "NEXT · THE LAST TREE ON EARTH",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.55,
+            "radarProgressTo": 0.57,
+            "secondaryEyebrow": "YOUR WATCH · 03:38",
+            "secondaryValueFrom": 206,
+            "secondaryValueTo": 214,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "CARBON DIOXIDE BEGINS FALLING"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot looks thoughtfully at gnarled desert cypress.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-12-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot looks calmly at a small twisted cypress tree swaying slightly in warm desert breezes while fine sand streams softly across golden dune crests. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-13",
+      "chapter": "The Last Tree",
+      "layout": "stat-counter",
+      "kicker": "YEAR 600 MILLION",
+      "headline": "THE VERY LAST TREE DROPS ITS FINAL LEAF",
+      "highlightText": "LAST TREE",
+      "narration": "Six hundred million years from now, brighter sunlight strips carbon dioxide from the air until Earth's very last tree drops its final pale golden leaf. Without green leaves anchoring moisture or shade, all continents turn to quiet sunlit ochre plains waiting beneath an unforgiving summer sky.",
+      "characterPose": "idle",
+      "characterEmotion": "tired",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Carbon starvation ends photosynthesis as last golden leaf falls."
+      },
+      "shots": [
+        {
+          "shotId": "scene-13-shot-01",
+          "narrationSegment": "Six hundred million years from now, brighter sunlight strips carbon dioxide from the air until Earth's very last tree drops its final pale golden leaf.",
+          "visualPurpose": "Mascot gently catches the last golden leaf falling from lone dying tree.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 600M · NO CO2 FOR TREES",
+          "visualIdea": "Mascot reaches out gently with both white-gloved hands to catch one glowing pale golden leaf drifting down from a weathered silver-barked final tree on dry stone.",
+          "characterPose": "curious",
+          "characterEmotion": "tired",
+          "characterAction": "Mascot gently catches final pale golden tree leaf in gloves.",
+          "cameraDirection": "16:9 poignant medium close composition bathed in warm golden twilight.",
+          "transitionToNext": "Barren rocky valleys glisten empty beneath blazing sunlight.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 34,
+            "valueTo": 48,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 600 MILLION",
+            "contextLabel": "PHOTOSYNTHESIS STOPS ACROSS LAND",
+            "nextLabel": "NEXT · THE OCEANS BEGIN BOILING",
+            "badgeLabel": "BIOSPHERE MILESTONE · LAST PLANT",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.57,
+            "radarProgressTo": 0.6,
+            "secondaryEyebrow": "YOUR WATCH · 03:48",
+            "secondaryValueFrom": 215,
+            "secondaryValueTo": 223,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "FORESTS NEVER GROW AGAIN"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "grab",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot cups both gloved hands catching last golden leaf.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-13-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot holds out its white-gloved hands softly catching a single delicate golden leaf floating gently down from bare silver branches against warm light. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-13-shot-02",
+          "narrationSegment": "Without green leaves anchoring moisture or shade, all continents turn to quiet sunlit ochre plains waiting beneath an unforgiving summer sky.",
+          "visualPurpose": "Vast plantless ochre plains stretch cleanly beneath bright sun.",
+          "layout": "narrator-explain",
+          "onScreenText": "CONTINENTS TURN BARREN",
+          "visualIdea": "Mascot stands alone on warm sunlit rust-ochre stone hills with zero plants or grass visible anywhere under a large bright white-gold sky.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot looks slowly across vast silent plantless hills.",
+          "cameraDirection": "16:9 wide desolate landscape emphasizing barren ochre hills.",
+          "transitionToNext": "Distant oceans begin smoking and boiling into thick steam.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 50,
+            "valueTo": 60,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 850 MILLION",
+            "contextLabel": "ZERO FORESTS REMAIN ON EARTH",
+            "nextLabel": "NEXT · OCEANS BOIL AWAY",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.6,
+            "radarProgressTo": 0.62,
+            "secondaryEyebrow": "YOUR WATCH · 03:58",
+            "secondaryValueFrom": 224,
+            "secondaryValueTo": 232,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ONLY MICROBES LEFT IN DEEP WATER"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_left",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot turns slightly scanning silent ochre hills.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-13-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands quietly scanning empty ochre stone plains as heat shimmer rises subtly from dry sunlit soil beneath crisp glare. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-14",
+      "chapter": "The Oceans Boil",
+      "layout": "warning-alert",
+      "kicker": "ONE BILLION YEARS PASSED",
+      "headline": "THE OCEANS BOIL INTO STEAM",
+      "highlightText": "OCEANS BOIL",
+      "narration": "Past one billion years, blistering solar heat forces every ocean on Earth to simmer and boil, towering thick white steam plumes straight into space. Two point three billion years out, the last puddle steams dry, leaving cracked white salt flats stretching clear to every horizon.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Boiling oceans vent thick white steam plumes before leaving white salt beds."
+      },
+      "shots": [
+        {
+          "shotId": "scene-14-shot-01",
+          "narrationSegment": "Past one billion years, blistering solar heat forces every ocean on Earth to simmer and boil, towering thick white steam plumes straight into space.",
+          "visualPurpose": "Boiling ocean shore emits huge steam clouds while mascot braces.",
+          "layout": "warning-alert",
+          "onScreenText": "YEAR 1.2B · ALL SEAS BOILING",
+          "visualIdea": "Mascot steps backward surprised on dark basalt coastal boulders as foaming warm sea swells emit dramatic towering white steam plumes into hazy amber clouds.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot steps back in awe at towering ocean steam clouds.",
+          "cameraDirection": "16:9 wide coastal viewpoint contrasting foreground rock with steam ocean.",
+          "transitionToNext": "Seabed dries completely into sparkling cracked salt flats.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 62,
+            "valueTo": 82,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 1.5 BILLION",
+            "contextLabel": "OCEANS EVAPORATE INTO SPACE",
+            "nextLabel": "NEXT · THE LAST LIVING THING",
+            "badgeLabel": "STEAM RUNAWAY · 63M YEARS / SEC",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.62,
+            "radarProgressTo": 0.65,
+            "secondaryEyebrow": "YOUR WATCH · 04:08",
+            "secondaryValueFrom": 233,
+            "secondaryValueTo": 242,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "OCEANS SHRINKING EVERY SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "jump_back",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot hops back slightly watching ocean steam rise.",
+                "intensity": 1
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-14-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot steps lightly back with wide amazed eyes on sturdy coastal basalt while slow white steam clouds billow softly upward from warm simmering sea water. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-14-shot-02",
+          "narrationSegment": "Two point three billion years out, the last puddle steams dry, leaving cracked white salt flats stretching clear to every horizon.",
+          "visualPurpose": "Cracked white salt seabed stretches infinitely beneath scorching sun.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 2.28B · SEABEDS DRY",
+          "visualIdea": "Mascot wipes its pure white round brow casually standing across bright geometric white cracked salt flats stretching far under glaring amber clouds.",
+          "characterPose": "exhausted",
+          "characterEmotion": "tired",
+          "characterAction": "Mascot wipes forehead with gloved hand on cracked white salt flat.",
+          "cameraDirection": "16:9 low wide salt-flat expanse framing geometric polygon cracks.",
+          "transitionToNext": "Single glowing hot spring fissure hides last tiny microbes.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 85,
+            "valueTo": 105,
+            "unit": "M YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 2.28 BILLION",
+            "contextLabel": "NOT ONE DROP OF OCEAN WATER REMAINS",
+            "nextLabel": "NEXT · LAST LIVING THING IN 522M YRS",
+            "badgeLabel": null,
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.65,
+            "radarProgressTo": 0.67,
+            "secondaryEyebrow": "YOUR WATCH · 04:18",
+            "secondaryValueFrom": 243,
+            "secondaryValueTo": 252,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "OLD OCEAN FLOORS BAKED DRY"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "rub_eyes",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot wipes brow gently under blazing white sky.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-14-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot casually brushes one white-gloved hand across its brow while shimmering desert heat ripples smoothly over white polygonal salt crust behind it. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-15",
+      "chapter": "The Last Living Thing",
+      "layout": "narrator-explain",
+      "kicker": "YEAR 2.8 BILLION",
+      "headline": "THE VERY LAST LIVING SPARK FADES",
+      "highlightText": "LAST LIVING SPARK",
+      "narration": "Nearly three billion years ahead, the toughest microbes tucked inside deep volcanic hot springs finally flicker out in silent rising vapor. Earth sits utterly quiet once again—just windless rock floating beneath crisp dark daytime stars while two galaxies race steadily toward a collision.",
+      "characterPose": "curious",
+      "characterEmotion": "curious",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Deep thermal vent microbes flicker out leaving Earth quiet stone."
+      },
+      "shots": [
+        {
+          "shotId": "scene-15-shot-01",
+          "narrationSegment": "Nearly three billion years ahead, the toughest microbes tucked inside deep volcanic hot springs finally flicker out in silent rising vapor.",
+          "visualPurpose": "Mascot peers curiously into glowing teal geothermal fissure as vapor stops.",
+          "layout": "narrator-explain",
+          "onScreenText": "YEAR 2.8B · LAST MICROBES FADE",
+          "visualIdea": "Mascot leans gently over a glowing turquoise-amber geothermal rock pool crack inside dark volcanic stone as faint bioluminescent sparkles fade quietly.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot leans calmly peering into glowing geothermal fissure.",
+          "cameraDirection": "16:9 atmospheric close-medium volcanic rim shot.",
+          "transitionToNext": "Still barren stone cools calmly beneath dusk-red horizon.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 108,
+            "valueTo": 122,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 2.80 BILLION",
+            "contextLabel": "LIFE ENDS AFTER 6+ BILLION YEARS",
+            "nextLabel": "NEXT · ANDROMEDA FILLS THE SKY",
+            "badgeLabel": "OUT THERE · LONGER THAN ANIMALS EXISTED",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.67,
+            "radarProgressTo": 0.7,
+            "secondaryEyebrow": "YOUR WATCH · 04:35",
+            "secondaryValueFrom": 253,
+            "secondaryValueTo": 265,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "EARTH RETURNS TO PURE MINERAL STONE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot leans down inspecting last fading geothermal pool.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-15-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot leans smoothly forward peering with gentle curiosity down at faint glowing turquoise wisps disappearing silently inside the warm volcanic rock pool. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-15-shot-02",
+          "narrationSegment": "Earth sits utterly quiet once again—just windless rock floating beneath crisp dark daytime stars while two galaxies race steadily toward a collision.",
+          "visualPurpose": "Quiet twilight stone plain under starry sky awaiting Andromeda.",
+          "layout": "timeline-flow",
+          "onScreenText": "SILENT STONE BENEATH THE STARS",
+          "visualIdea": "Mascot stands calmly on silent smooth slate-gray planet bedrock looking up toward an enormous bright milky band and approaching spiral galaxy glow in dark dusk sky.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot stands quietly gazing upward at starry dusk sky.",
+          "cameraDirection": "16:9 wide serene dusk planet horizon revealing stars above.",
+          "transitionToNext": "Andromeda galaxy blooms brightly across half the night.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 124,
+            "valueTo": 136,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 3.5 BILLION",
+            "contextLabel": "ATMOSPHERE THINS TO CLEAR DUSK",
+            "nextLabel": "NEXT · ANDROMEDA COLLISION",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.7,
+            "radarProgressTo": 0.72,
+            "secondaryEyebrow": "YOUR WATCH · 04:45",
+            "secondaryValueFrom": 266,
+            "secondaryValueTo": 275,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "A SECOND GALAXY APPROACHES"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot looks peacefully upward toward approaching stars.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-15-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands motionless and calm in gentle slate twilight gazing up at crisp stars gradually brightening above the rocky horizon. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-16",
+      "chapter": "Andromeda",
+      "layout": "stat-counter",
+      "kicker": "YEAR 4.5 BILLION",
+      "headline": "ANDROMEDA SPILLS ACROSS THE SKY",
+      "highlightText": "ANDROMEDA",
+      "narration": "At four point five billion years, the Andromeda galaxy blooms huge overhead, spilling glittering violet and golden star ribbons across half the sky. Stars glide effortlessly through vast empty space without colliding, weaving both spiral disks smoothly into one radiant golden elliptical galaxy overhead.",
+      "characterPose": "pointing",
+      "characterEmotion": "happy",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Spiral arms of Andromeda swirl across half the night sky."
+      },
+      "shots": [
+        {
+          "shotId": "scene-16-shot-01",
+          "narrationSegment": "At four point five billion years, the Andromeda galaxy blooms huge overhead, spilling glittering violet and golden star ribbons across half the sky.",
+          "visualPurpose": "Massive Andromeda spiral disk fills dark sky above joyful mascot.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 4.5B · GALAXIES COLLIDE",
+          "visualIdea": "Mascot points happily upward with one white glove at a colossal luminous spiral galaxy disk swirling in gold, sapphire, and magenta across crisp starry night sky.",
+          "characterPose": "pointing",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot points eagerly up at colossal Andromeda spiral.",
+          "cameraDirection": "16:9 majestic low-angle night ridge showcasing gigantic spiral galaxy.",
+          "transitionToNext": "Twin galactic cores coalesce into bright golden nebula halo.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 138,
+            "valueTo": 148,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 4.5 BILLION",
+            "contextLabel": "MILKY WAY & ANDROMEDA MERGE",
+            "nextLabel": "NEXT · THE SUN REACHES YOU",
+            "badgeLabel": "STARS PASS EMPTY SPACE · ZERO DIRECT HITS",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.72,
+            "radarProgressTo": 0.75,
+            "secondaryEyebrow": "YOUR WATCH · 04:55",
+            "secondaryValueFrom": 276,
+            "secondaryValueTo": 285,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "MILKOMEDA GALAXY BORN OVERHEAD"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot points excitedly up toward gigantic spiral galaxy.",
+                "intensity": 0.95
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-16-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot points happily upward toward the colossal glowing spiral arms of Andromeda slowly rotating in velvet starry darkness overhead. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-16-shot-02",
+          "narrationSegment": "Stars glide effortlessly through vast empty space without colliding, weaving both spiral disks smoothly into one radiant golden elliptical galaxy overhead.",
+          "visualPurpose": "Joined glowing golden galaxy core fills dark night sky cleanly.",
+          "layout": "narrator-explain",
+          "onScreenText": "ONE GIANT ELLIPTICAL SKY",
+          "visualIdea": "Mascot admires a glowing golden elliptical star-cloud dome arching peacefully over calm dark lunar-like canyon basalt ridges.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot folds hands admiring radiant merged galaxy glow.",
+          "cameraDirection": "16:9 deep space horizon silhouette against radiant merged galaxy.",
+          "transitionToNext": "Horizon glows crimson as our Sun swells enormously.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 148,
+            "valueTo": 152,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 5.5 BILLION",
+            "contextLabel": "TWO SPIRALS BECOME MILKOMEDA",
+            "nextLabel": "NEXT · THE SUN REACHES EARTH",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.75,
+            "radarProgressTo": 0.77,
+            "secondaryEyebrow": "YOUR WATCH · 05:05",
+            "secondaryValueFrom": 286,
+            "secondaryValueTo": 295,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "NOW WATCH THE HORIZON GROW RED"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot gazes steadily upward into warm merged galaxy glow.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-16-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot stands in peaceful dark silhouette with clear pure-white round head watching golden starlight shimmer smoothly across the new merged galaxy core. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-17",
+      "chapter": "The Sun Reaches You",
+      "layout": "warning-alert",
+      "kicker": "FIVE MINUTES ON YOUR WATCH",
+      "headline": "THE SUN FILLS HALF THE SKY",
+      "highlightText": "HALF THE SKY",
+      "narration": "Remember that crimson flash from five seconds into the video? At seven point six billion years, our swelling Red Giant Sun now engulfs the entire horizon. Moments later, the bloated star exhales glowing turquoise shells outward into space, collapsing down into a tiny blazing diamond-white dwarf core.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Red giant Sun arrives right where cold open started, then becomes white dwarf."
+      },
+      "shots": [
+        {
+          "shotId": "scene-17-shot-01",
+          "narrationSegment": "Remember that crimson flash from five seconds into the video? At seven point six billion years, our swelling Red Giant Sun now engulfs the entire horizon.",
+          "visualPurpose": "Match the cold open Red Giant scene smoothly at 5:07 watch mark.",
+          "layout": "warning-alert",
+          "onScreenText": "YEAR 7.6B · RED GIANT ARRIVES",
+          "visualIdea": "Mascot shields its eyes bracing slightly against an enormous blazing crimson Red Giant Sun spanning the entire horizon over dark basalt rock.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot shields eyes confronting full-horizon Red Giant Sun.",
+          "cameraDirection": "16:9 sweeping epic horizon shot mirroring cold-open framing.",
+          "transitionToNext": "Crimson shell sheds cleanly into turquoise-gold planetary nebula.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 155,
+            "valueTo": 175,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 7.6 BILLION",
+            "contextLabel": "THIS IS WHERE THE VIDEO STARTED",
+            "nextLabel": "NEXT · THE SUN SHRINKS TO A DIAMOND EMBER",
+            "badgeLabel": "OUT THERE · LONGER THAN EARTH EXISTED",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.77,
+            "radarProgressTo": 0.8,
+            "secondaryEyebrow": "YOUR WATCH · 05:15",
+            "secondaryValueFrom": 296,
+            "secondaryValueTo": 308,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "155 MILLION YEARS PER SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot shields eyes facing blazing Red Giant solar edge.",
+                "intensity": 1.1
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-17-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot shields its eyes carefully with one white-gloved hand while slow billowing crimson solar plasma waves softly illuminate dark foreground stones. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-17-shot-02",
+          "narrationSegment": "Moments later, the bloated star exhales glowing turquoise shells outward into space, collapsing down into a tiny blazing diamond-white dwarf core.",
+          "visualPurpose": "Glowing planetary nebula shell expands around tiny white dwarf star.",
+          "layout": "timeline-flow",
+          "onScreenText": "YEAR 8.4B · PLANETARY NEBULA",
+          "visualIdea": "Mascot floats steadily atop a small dark rocky asteroid terrace watching a stunning luminous turquoise-gold planetary nebula ring bloom gently around a pinpoint white-blue dwarf star.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot watches radiant nebula shell expand softly in quiet space.",
+          "cameraDirection": "16:9 rich cosmic wide framing featuring luminous nebula ring.",
+          "transitionToNext": "Nebula disperses cleanly leaving galaxies drifting apart.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 200,
+            "valueTo": 950,
+            "unit": "M YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 8.43 BILLION",
+            "contextLabel": "SUN BECOMES A WHITE DWARF EMBER",
+            "nextLabel": "NEXT · ALL GALAXIES DRIFT AWAY",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.8,
+            "radarProgressTo": 0.83,
+            "secondaryEyebrow": "YOUR WATCH · 05:27",
+            "secondaryValueFrom": 309,
+            "secondaryValueTo": 320,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "EARTH VAPORIZED OR SCORCHED CLEAN"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot marvels gently at turquoise nebula and tiny white dwarf.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-17-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot gazes calmly upward from a stable dark asteroid ledge as luminous cyan and gold gas rings drift smoothly outward around a tiny sparkling white star. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-18",
+      "chapter": "The Galaxies Leave",
+      "layout": "narrator-explain",
+      "kicker": "COSMIC HORIZON EMPTIES",
+      "headline": "EVERY OTHER GALAXY FADES AWAY",
+      "highlightText": "FADES AWAY",
+      "narration": "Billions of years per heartbeat now stretch space faster; distant galaxy spirals redden like dying embers and vanish silently past the cosmic horizon. Soon not a single other galaxy can ever be seen again, leaving our quiet island of aging stars alone inside endless midnight.",
+      "characterPose": "idle",
+      "characterEmotion": "curious",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Redshifted spiral galaxies fade beyond the cosmic horizon."
+      },
+      "shots": [
+        {
+          "shotId": "scene-18-shot-01",
+          "narrationSegment": "Billions of years per heartbeat now stretch space faster; distant galaxy spirals redden like dying embers and vanish silently past the cosmic horizon.",
+          "visualPurpose": "Distant ruby-redshifted galaxies stretch outward leaving pitch black void.",
+          "layout": "narrator-explain",
+          "onScreenText": "100 BILLION YEARS · SPACE EXPANDS",
+          "visualIdea": "Mascot floats calmly in serene zero-gravity space watching dim ruby-red spiral galaxies recede smoothly into pure pitch velvet blackness around faint starry dust.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot tilts round white head watching distant galaxies fade red.",
+          "cameraDirection": "16:9 wide deep-space void emphasizing growing darkness.",
+          "transitionToNext": "One lone star island remains illuminated.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 2,
+            "valueTo": 35,
+            "unit": "B YRS / s",
+            "decimals": 1,
+            "locationLabel": "YEAR 120 BILLION",
+            "contextLabel": "DARK ENERGY PUSHES GALAXIES PAST HORIZON",
+            "nextLabel": "NEXT · LAST OTHER GALAXY FADES",
+            "badgeLabel": "COSMIC LONELINESS BEGINS",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.83,
+            "radarProgressTo": 0.85,
+            "secondaryEyebrow": "YOUR WATCH · 05:44",
+            "secondaryValueFrom": 321,
+            "secondaryValueTo": 335,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "BILLIONS OF YEARS EVERY SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_right",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot gently tracks fading redshifted galaxies vanishing.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-18-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot floats steadily in serene deep-space profile watching tiny distant ruby-red galaxy specks slowly dim and vanish into smooth blackness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-18-shot-02",
+          "narrationSegment": "Soon not a single other galaxy can ever be seen again, leaving our quiet island of aging stars alone inside endless midnight.",
+          "visualPurpose": "Single dim galaxy floats alone inside vast pitch-black space.",
+          "layout": "stat-counter",
+          "onScreenText": "YEAR 240B · ALONE IN THE DARK",
+          "visualIdea": "Mascot floats peacefully near the foreground looking at one lone glowing pale gold-amber galaxy swirling quietly inside total black cosmos.",
+          "characterPose": "idle",
+          "characterEmotion": "tired",
+          "characterAction": "Mascot floats calm and thoughtful gazing at last lone galaxy.",
+          "cameraDirection": "16:9 stark lonely space panorama with clear center silhouette.",
+          "transitionToNext": "Bright giant stars burn out leaving only red dwarf embers.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 45,
+            "valueTo": 220,
+            "unit": "B YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 240 BILLION",
+            "contextLabel": "ONE ISOLATED GALAXY LEFT VISIBLE",
+            "nextLabel": "NEXT · THE LAST STAR",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.85,
+            "radarProgressTo": 0.87,
+            "secondaryEyebrow": "YOUR WATCH · 05:58",
+            "secondaryValueFrom": 336,
+            "secondaryValueTo": 348,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "UNIVERSE EXPANDS OUT OF SIGHT"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot watches silent solitary galaxy glow.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-18-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot drifts calmly in space looking thoughtfully toward a lone faint golden galaxy shimmering peacefully against total midnight darkness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-19",
+      "chapter": "The Last Star",
+      "layout": "timeline-flow",
+      "kicker": "TRILLIONS OF YEARS",
+      "headline": "THE VERY LAST RED DWARF FLICKERS OUT",
+      "highlightText": "LAST RED DWARF",
+      "narration": "At a hundred trillion years, a thousand times longer than today's universe has existed, every bright star is dead—leaving only dim coal-red dwarfs simmering quietly. Then even those patient red dwarfs run empty and cool dark, ending the bright era of starlight everywhere across the cosmos forever.",
+      "characterPose": "curious",
+      "characterEmotion": "tired",
+      "sfx": "page-turn",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Dim coal-red stars go dark one by one in deep space."
+      },
+      "shots": [
+        {
+          "shotId": "scene-19-shot-01",
+          "narrationSegment": "At a hundred trillion years, a thousand times longer than today's universe has existed, every bright star is dead—leaving only dim coal-red dwarfs simmering quietly.",
+          "visualPurpose": "Faint crimson red-dwarf embers glimmer gently beside floating mascot.",
+          "layout": "timeline-flow",
+          "onScreenText": "YEAR 100 TRILLION · DYING EMBERS",
+          "visualIdea": "Mascot floats carefully warming its white-gloved hands slightly near a tiny dim coal-crimson red dwarf star glowing softly in very dark empty space.",
+          "characterPose": "curious",
+          "characterEmotion": "tired",
+          "characterAction": "Mascot holds white-gloved hands near soft red dwarf glow.",
+          "cameraDirection": "16:9 intimate deep-space shot bathed in gentle crimson ember light.",
+          "transitionToNext": "Final dim crimson ember fades softly black.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 120,
+            "valueTo": 238,
+            "unit": "T YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 100 TRILLION",
+            "contextLabel": "LAST RED DWARFS SPEND FINAL HYDROGEN",
+            "nextLabel": "NEXT · GALAXY COMES APART IN 100Q YRS",
+            "badgeLabel": "OUT THERE · 1,000x AGE OF UNIVERSE",
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.87,
+            "radarProgressTo": 0.89,
+            "secondaryEyebrow": "YOUR WATCH · 06:16",
+            "secondaryValueFrom": 349,
+            "secondaryValueTo": 365,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "238 TRILLION YEARS PER SECOND"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot hovers gently near dim glowing red dwarf ember.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-19-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot hovers serenely holding its white-gloved hands toward a small dimming coal-crimson red dwarf glowing quietly in dark empty cosmos. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-19-shot-02",
+          "narrationSegment": "Then even those patient red dwarfs run empty and cool dark, ending the bright era of starlight everywhere across the cosmos forever.",
+          "visualPurpose": "Last red ember blinks out plunging space into silent starless dusk.",
+          "layout": "warning-alert",
+          "onScreenText": "STARS EXTINGUISHED FOREVER",
+          "visualIdea": "Mascot stares wide-eyed in pitch darkness as the last tiny dull-red star spark dims to cold charcoal gray, leaving only faint curved space silhouettes.",
+          "characterPose": "idle",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot watches last red star ember fade completely black.",
+          "cameraDirection": "16:9 stark dark void highlighting mascot pure white outline.",
+          "transitionToNext": "Dead star remnants slingshot around giant black hole.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 350,
+            "valueTo": 950,
+            "unit": "T YRS / s",
+            "decimals": 0,
+            "locationLabel": "YEAR 750 TRILLION",
+            "contextLabel": "THE STELLIFEROUS ERA ENDS",
+            "nextLabel": "NEXT · BLACK HOLES RULE ALONE",
+            "badgeLabel": null,
+            "badgeTone": "coral",
+            "radarProgressFrom": 0.89,
+            "radarProgressTo": 0.91,
+            "secondaryEyebrow": "YOUR WATCH · 06:28",
+            "secondaryValueFrom": 366,
+            "secondaryValueTo": 378,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "NO MORE STARLIGHT IN SPACE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot blinks in surprise as final star spark goes dark.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-19-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot floats cleanly illuminated in dark twilight space watching a faint crimson cinder star glow smoothly fade out into complete stillness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-20",
+      "chapter": "The Black Hole",
+      "layout": "stat-counter",
+      "kicker": "GALAXY FALLS APART",
+      "headline": "ONLY DEAD CORES & BLACK HOLES REMAIN",
+      "highlightText": "BLACK HOLES REMAIN",
+      "narration": "Past ten to the twenty years, dying galaxies fling frozen remnants outward while their heavy cores collapse down into colossal spinning black holes. Soon even faint stray dust drains silently past the event horizon, leaving cold solid rocks drifting alone through pitch darkness.",
+      "characterPose": "bracing",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Dead remnants fall into central supermassive black hole."
+      },
+      "shots": [
+        {
+          "shotId": "scene-20-shot-01",
+          "narrationSegment": "Past ten to the twenty years, dying galaxies fling frozen remnants outward while their heavy cores collapse down into colossal spinning black holes.",
+          "visualPurpose": "Mascot floats safely beside luminous black hole accretion distortion.",
+          "layout": "stat-counter",
+          "onScreenText": "10^20 YEARS · GALAXY DISSOLVES",
+          "visualIdea": "Mascot floats cautiously sideways gazing at a giant pitch-black circular event horizon ringed by faint cool silver-cyan gravitational lensing light.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot steadies posture watching huge silent black hole.",
+          "cameraDirection": "16:9 dramatic sci-fi void composition framing black hole gravity lens.",
+          "transitionToNext": "Last cold star dust drains cleanly across horizon.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 1,
+            "valueTo": 20,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^20",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^20",
+            "contextLabel": "FROZEN PLANETS FLUNG INTO VOID",
+            "nextLabel": "NEXT · EVERY ATOM DECAYS",
+            "badgeLabel": "DEGENERATE ERA",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.91,
+            "radarProgressTo": 0.93,
+            "secondaryEyebrow": "YOUR WATCH · 06:48",
+            "secondaryValueFrom": 379,
+            "secondaryValueTo": 392,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "100 QUINTILLION YEARS ELAPSED"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot floats alertly watching giant spinning black hole.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-20-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot floats calmly watching from safe distance as faint silvery gravitational lensing light circles silently around a dark event horizon. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-20-shot-02",
+          "narrationSegment": "Soon even faint stray dust drains silently past the event horizon, leaving cold solid rocks drifting alone through pitch darkness.",
+          "visualPurpose": "Cold silent rock floats dark in space before proton decay begins.",
+          "layout": "narrator-explain",
+          "onScreenText": "10^28 YEARS · SILENT DEBRIS",
+          "visualIdea": "Mascot floats calmly resting one white-gloved hand atop a cold dark jagged iron rock adrift in vast midnight space under subtle violet starlight rim.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot rests glove gently on floating cold iron boulder.",
+          "cameraDirection": "16:9 quiet wide deep-space silhouette highlighting lonely rock.",
+          "transitionToNext": "Solid stone softly dissolves atom by atom.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 25,
+            "valueTo": 30,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^28",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^28",
+            "contextLabel": "MATTER SHRINKS TO COLD BLACK IRON",
+            "nextLabel": "NEXT · THE LAST ATOM IN 10^39 YRS",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.93,
+            "radarProgressTo": 0.94,
+            "secondaryEyebrow": "YOUR WATCH · 07:02",
+            "secondaryValueFrom": 393,
+            "secondaryValueTo": 405,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "WATCH APPROACHES SEVEN MINUTES"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot rests hand thoughtfully on cold floating iron rock.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-20-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot drifts serenely with one white-gloved hand resting softly on a cold dark floating asteroid under minimal pale cosmic rim light. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-21",
+      "chapter": "The Last Atom",
+      "layout": "timeline-flow",
+      "kicker": "NO COMPARISON LEFT",
+      "headline": "EVERY LAST ATOM DISSOLVES AWAY",
+      "highlightText": "LAST ATOM",
+      "narration": "At ten to the thirty-three years per second, no comparison from human life fits anymore; solid iron stones quietly dissolve proton by proton into light. Momentarily, the very last atom in creation vanishes cleanly—leaving you floating intact in a universe built solely from black holes and light.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "whoosh",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Cold boulders evaporate proton by proton into faint sparkles."
+      },
+      "shots": [
+        {
+          "shotId": "scene-21-shot-01",
+          "narrationSegment": "At ten to the thirty-three years per second, no comparison from human life fits anymore; solid iron stones quietly dissolve proton by proton into light.",
+          "visualPurpose": "Cold iron boulder sparkles gently away into dissolving faint mist.",
+          "layout": "timeline-flow",
+          "onScreenText": "10^33 YEARS · MATTER DISSOLVES",
+          "visualIdea": "Mascot reaches carefully in amazement as the dark iron boulder beside it quietly dissolves into faint drifting silver-cyan sparkles across pitch blackness.",
+          "characterPose": "curious",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot watches cold stone dissolve cleanly into light particles.",
+          "cameraDirection": "16:9 close-medium space shot showing peaceful sparkling evaporation.",
+          "transitionToNext": "Even final speck of normal matter vanishes cleanly.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 33,
+            "valueTo": 36,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^33",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^33",
+            "contextLabel": "PROTONS DECAY INTO SOFT RADIATION",
+            "nextLabel": "NEXT · ONLY BLACK HOLES REMAIN",
+            "badgeLabel": "OUT THERE · NO COMPARISON IS LEFT",
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.94,
+            "radarProgressTo": 0.95,
+            "secondaryEyebrow": "YOUR WATCH · 07:16",
+            "secondaryValueFrom": 406,
+            "secondaryValueTo": 416,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "STONES TURN BACK TO LIGHT"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot watches amazed as dark boulder sparkles into mist.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-21-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot raises both white-gloved hands gently watching tiny faint silver particles float softly upward off the shrinking dark asteroid until calm mist. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-21-shot-02",
+          "narrationSegment": "Momentarily, the very last atom in creation vanishes cleanly—leaving you floating intact in a universe built solely from black holes and light.",
+          "visualPurpose": "Mascot inspects its intact white gloves floating in empty void.",
+          "layout": "narrator-explain",
+          "onScreenText": "LAST ATOM GONE FOREVER",
+          "visualIdea": "Mascot floats calmly checking both white-gloved cartoon hands curiously in silent deep blackness after the very last faint glowing dust mote fades out.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot glances surprised at its own intact white gloves.",
+          "cameraDirection": "16:9 clean centered zero-gravity framing against crisp black void.",
+          "transitionToNext": "Black holes slowly glow faint violet along their edges.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 39,
+            "valueTo": 45,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^42",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^42",
+            "contextLabel": "ZERO ORDINARY ATOMS REMAIN ANYWHERE",
+            "nextLabel": "NEXT · THE BLACK HOLE ERA",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.95,
+            "radarProgressTo": 0.96,
+            "secondaryEyebrow": "YOUR WATCH · 07:28",
+            "secondaryValueFrom": 417,
+            "secondaryValueTo": 426,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "BLACK HOLES WAIT ALONE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "shrug",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot inspects white gloves calmly in totally empty void.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-21-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot floats serenely turning both white-gloved hands slightly in front of itself with curious wide eyes as the final tiny light mote fades. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-22",
+      "chapter": "Only Black Holes Are Left",
+      "layout": "warning-alert",
+      "kicker": "THE BLACK HOLE ERA",
+      "headline": "EVEN BLACK HOLES EVAPORATE AWAY",
+      "highlightText": "EVAPORATE",
+      "narration": "By ten to the sixty-four years, only black holes inhabit space, slowly leaking whisper-thin violet Hawking radiation across unimaginable expanses of time. Each shrinking horizon loses mass faster and faster, popping into quiet azure sparks until only one final supermassive black hole remains. Shrunk smaller than an atom yet burning bright as a star, the final black hole trembles silver right on the edge of nothingness.",
+      "characterPose": "curious",
+      "characterEmotion": "shocked",
+      "sfx": "vine-boom",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Hawking radiation shrinks final supermassive black holes down to a spark."
+      },
+      "shots": [
+        {
+          "shotId": "scene-22-shot-01",
+          "narrationSegment": "By ten to the sixty-four years, only black holes inhabit space, slowly leaking whisper-thin violet Hawking radiation across unimaginable expanses of time.",
+          "visualPurpose": "Massive dark black hole leaks faint violet Hawking shimmer.",
+          "layout": "warning-alert",
+          "onScreenText": "10^64 YEARS · HAWKING GLOW",
+          "visualIdea": "Mascot floats calmly in profile facing a colossal silent black circle edged with a delicate faint violet quantum halo shimmering against absolute blackness.",
+          "characterPose": "curious",
+          "characterEmotion": "curious",
+          "characterAction": "Mascot floats alertly watching subtle violet Hawking glow.",
+          "cameraDirection": "16:9 stark sci-fi contrast balancing mascot beside faint purple halo.",
+          "transitionToNext": "Smaller black holes vanish in crisp blue flashes.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 63,
+            "valueTo": 70,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^64",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^64",
+            "contextLabel": "HAWKING RADIATION SHRINKS BLACK HOLES",
+            "nextLabel": "NEXT · LAST BLACK HOLE IN 10^100 YRS",
+            "badgeLabel": "BLACK HOLE ERA",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.96,
+            "radarProgressTo": 0.97,
+            "secondaryEyebrow": "YOUR WATCH · 07:42",
+            "secondaryValueFrom": 427,
+            "secondaryValueTo": 438,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "UNIMAGINABLY SLOW EVAPORATION"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot tilts round white head studying faint purple halo.",
+                "intensity": 0.8
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-22-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot drifts calmly in profile watching faint ghostly violet shimmer ripple smoothly around the smooth black sphere edge. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-22-shot-02",
+          "narrationSegment": "Each shrinking horizon loses mass faster and faster, popping into quiet azure sparks until only one final supermassive black hole remains.",
+          "visualPurpose": "Distant azure sparks vanish leaving one final glowing core.",
+          "layout": "stat-counter",
+          "onScreenText": "ONE FINAL BLACK HOLE LEFT",
+          "visualIdea": "Mascot reaches softly forward while tiny distant azure quantum sparks pop softly away, leaving one bright crisp silver-rimmed micro-black hole shrinking at center.",
+          "characterPose": "pointing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot points toward last shrinking supermassive black hole.",
+          "cameraDirection": "16:9 clean cosmic symmetry centered on final shrinking core.",
+          "transitionToNext": "Final black hole blazes silver right before its last flash.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 85,
+            "valueTo": 98,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^95",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^95",
+            "contextLabel": "ONLY ONE FINAL BLACK HOLE REMAINS",
+            "nextLabel": "NEXT · THE VERY LAST LIGHT",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.97,
+            "radarProgressTo": 0.98,
+            "secondaryEyebrow": "YOUR WATCH · 07:55",
+            "secondaryValueFrom": 439,
+            "secondaryValueTo": 448,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "FINAL SECONDS OF THE UNIVERSE"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "point_to",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot points softly toward final shrinking black hole.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-22-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot points gently toward the last shrinking black hole rimmed by crisp icy silver light as soft azure sparkles gently fade nearby. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-22-shot-03",
+          "narrationSegment": "Shrunk smaller than an atom yet burning bright as a star, the final black hole trembles silver right on the edge of nothingness.",
+          "visualPurpose": "Tiny intense silver-white quantum core trembles before last flash.",
+          "layout": "timeline-flow",
+          "onScreenText": "10^100 YEARS · FINAL INSTANT",
+          "visualIdea": "Mascot leans gently forward watching one tiny brilliant silver-white starlike sphere trembling smoothly inside pure darkness before final burst.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot leans attentively near bright silver shrinking point.",
+          "cameraDirection": "16:9 tight crisp focus pairing mascot silhouette with glowing orb.",
+          "transitionToNext": "Silent radiant silver-cyan flash illuminates dark void.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 99,
+            "valueTo": 100,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^100",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^100",
+            "contextLabel": "GOOGOL YEARS REACHED AT LAST",
+            "nextLabel": "NEXT · THE VERY LAST FLASH OF LIGHT",
+            "badgeLabel": null,
+            "badgeTone": "yellow",
+            "radarProgressFrom": 0.98,
+            "radarProgressTo": 0.99,
+            "secondaryEyebrow": "YOUR WATCH · 08:06",
+            "secondaryValueFrom": 449,
+            "secondaryValueTo": 458,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "THE FINAL EVENT HORIZON SHRINKS"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "recoil",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot braces lightly as tiny bright core shimmers intensely.",
+                "intensity": 0.9
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-22-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot leans cautiously back watching the tiny silver-white pinpoint glow pulse smoothly brighter inside total quiet darkness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    },
+    {
+      "id": "scene-23",
+      "chapter": "The Last Light",
+      "layout": "outro-twist",
+      "kicker": "THE END AND THE BEGINNING",
+      "headline": "THE LAST LIGHT — BACK ON YOUR STREET",
+      "highlightText": "YOUR STREET",
+      "narration": "With one crisp silent burst of silver-cyan light, the last black hole vanishes completely—emitting the very final beam of light space will ever make. Ten to the three-ninety years pass; nothing moves anywhere—only quiet emptiness remains until you glance down at your watch ticking eight minutes. And back at Monday, October twelfth, five forty-two and eight seconds—this is your street, where every ordinary second quietly carries eternity.",
+      "characterPose": "idle",
+      "characterEmotion": "happy",
+      "sfx": "ding",
+      "visualConfig": {
+        "statFrom": null,
+        "statTo": null,
+        "statUnit": null,
+        "leftLabel": null,
+        "rightLabel": null,
+        "customVisualIdea": "Final flash dissolves into total stillness, then snaps warmly back to Monday street."
+      },
+      "shots": [
+        {
+          "shotId": "scene-23-shot-01",
+          "narrationSegment": "With one crisp silent burst of silver-cyan light, the last black hole vanishes completely—emitting the very final beam of light space will ever make.",
+          "visualPurpose": "Final silver-cyan quantum burst illuminates mascot peacefully.",
+          "layout": "outro-twist",
+          "onScreenText": "YEAR 10^103 · THE LAST LIGHT",
+          "visualIdea": "Mascot raises one white-gloved hand slightly to shield its expressive eyes from a graceful expanding silver-cyan starburst halo glowing cleanly in pure darkness.",
+          "characterPose": "bracing",
+          "characterEmotion": "shocked",
+          "characterAction": "Mascot shields eyes softly against universe final flash.",
+          "cameraDirection": "16:9 clean luminous center-burst silhouette composition.",
+          "transitionToNext": "Light dissolves smoothly into total timeless stillness.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 103,
+            "valueTo": 106,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^103",
+            "decimals": 0,
+            "locationLabel": "YEAR 10^103",
+            "contextLabel": "THE FINAL PHOTON IN COSMIC HISTORY",
+            "nextLabel": "NEXT · COMPLETE STILLNESS",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.99,
+            "radarProgressTo": 1,
+            "secondaryEyebrow": "YOUR WATCH · 08:16",
+            "secondaryValueFrom": 459,
+            "secondaryValueTo": 468,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "ALL LIGHT DISPERSES FOREVER"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot shields eyes softly as silver-cyan final halo fades.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-23-shot-01.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot holds one white-gloved hand softly beside its round head as a delicate expanding ring of silver-cyan light fades gently back to quiet darkness. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-23-shot-02",
+          "narrationSegment": "Ten to the three-ninety years pass; nothing moves anywhere—only quiet emptiness remains until you glance down at your watch ticking eight minutes.",
+          "visualPurpose": "Total serene cosmic emptiness as mascot glances at cyan wristband.",
+          "layout": "narrator-explain",
+          "onScreenText": "10^390 YEARS · COMPLETE STILLNESS",
+          "visualIdea": "Mascot floats serenely alone inside absolute dark velvet void looking gently down at its glowing cyan wristband in quiet timeless contemplation.",
+          "characterPose": "idle",
+          "characterEmotion": "neutral",
+          "characterAction": "Mascot looks calmly down at its cyan watch in dark stillness.",
+          "cameraDirection": "16:9 minimalist quiet frame highlighting mascot and cyan band.",
+          "transitionToNext": "Snap back to warm golden Monday afternoon street.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 390,
+            "valueTo": 390,
+            "unit": "YEARS / s",
+            "valueOverrideText": "10^390",
+            "decimals": 0,
+            "locationLabel": "HEAT DEATH · STILLNESS",
+            "contextLabel": "THE UNIVERSE HAS NOTHING LEFT TO DO",
+            "nextLabel": "NEXT · MONDAY, OCTOBER 12 · 5:42 PM",
+            "badgeLabel": null,
+            "badgeTone": "cyan",
+            "radarProgressFrom": 1,
+            "radarProgressTo": 1,
+            "secondaryEyebrow": "YOUR WATCH · 08:46",
+            "secondaryValueFrom": 520,
+            "secondaryValueTo": 526,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "UNDER NINE MINUTES TOTAL"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "look_at",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot gazes gently down at cyan watch in timeless void.",
+                "intensity": 0.75
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-23-shot-02.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot floats completely calm in dark stillness looking quietly down at its single bright cyan wristband before a gentle warm golden glow hints at return. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        },
+        {
+          "shotId": "scene-23-shot-03",
+          "narrationSegment": "And back at Monday, October twelfth, five forty-two and eight seconds—this is your street, where every ordinary second quietly carries eternity.",
+          "visualPurpose": "Full-circle return to sunlit autumn sidewalk closing loop smoothly.",
+          "layout": "outro-twist",
+          "onScreenText": "THIS IS YOUR STREET.",
+          "visualIdea": "Mascot stands smiling happily on the exact warm golden autumn suburban sidewalk from the start beneath glowing maples and streetlamps, tapping its cyan wristband once.",
+          "characterPose": "idle",
+          "characterEmotion": "happy",
+          "characterAction": "Mascot smiles warmly looking down peaceful sunlit street.",
+          "cameraDirection": "16:9 warm golden eye-level loop closing frame on street.",
+          "transitionToNext": "End cleanly on peaceful afternoon street.",
+          "hudTelemetry": {
+            "eyebrow": "CLOCK SPEED",
+            "valueFrom": 1,
+            "valueTo": 1,
+            "unit": "SECOND / s",
+            "decimals": 1,
+            "locationLabel": "MONDAY · OCT 12",
+            "contextLabel": "THIS IS YOUR STREET · BACK AT 1x TIME",
+            "nextLabel": null,
+            "badgeLabel": "SUBSCRIBE FOR NEXT WHAT IF",
+            "badgeTone": "cyan",
+            "radarProgressFrom": 0.01,
+            "radarProgressTo": 0.01,
+            "secondaryEyebrow": "YOUR WATCH · 00:01",
+            "secondaryValueFrom": 5,
+            "secondaryValueTo": 8,
+            "secondaryUnit": "SEC",
+            "secondarySubLabel": "5:42:08 PM · RIGHT WHERE WE STARTED"
+          },
+          "characterAnimation": {
+            "rig": "stick-v2",
+            "startPosition": {
+              "x": 0.5,
+              "y": 0,
+              "facing": "right",
+              "posture": "standing"
+            },
+            "actions": [
+              {
+                "type": "wave",
+                "target": null,
+                "syncToText": null,
+                "motion": "Mascot smiles peacefully tapping cyan wristband on home street.",
+                "intensity": 0.85
+              }
+            ]
+          },
+          "shotImage": "shots/ep008/scene-23-shot-03.jpg",
+          "flowPrompt": "2D cel-shaded cartoon animation continuing directly from the exact start frame, locking the exact cute round pure-white-headed stick-figure cartoon mascot with bold black ink outlines, zero cheek blush, large expressive black-and-white eyes, sleek solid-black stick torso and legs ending in simple solid-black rounded oval feet with zero shoes, white 4-finger cartoon gloves, and ONE bright cyan (#22D3EE) wristband on its left wrist facing three-quarters toward camera (never turning completely away, never adding pink cheeks or sneakers or clothes), 16:9 widescreen: The mascot smiles happily facing three-quarters toward camera on the sunny autumn sidewalk as gentle golden maple leaves drift lazily past behind it. Keep top-left and top-right corners dark and uncluttered for Remotion HUD, smooth 24fps cartoon motion, zero jump cuts, no text or numbers.",
+          "flowVideo": null,
+          "flowVideoDurationSec": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "channel": "You Just Invented",
+  "tagline": "No engineering degree needed. Watch till the end and congrats—you just invented it.",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "colors": {
+    "skyTop": "#38BDF8",
+    "skyBottom": "#BAE6FD",
+    "orangeShirt": "#F97316",
+    "hardHat": "#FACC15",
+    "kyleGreen": "#16A34A",
+    "kyleCap": "#EF4444",
+    "calloutBg": "rgba(15, 23, 42, 0.88)",
+    "alertBg": "#DC2626",
+    "captionWhite": "#FFFFFF"
+  },
+  "voice": {
+    "language": "en-US",
+    "elevenLabsVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "edgeVoice": "en-US-GuyNeural"
+  }
+}
