@@ -1,0 +1,14 @@
+{
+  "brand": "Chuyện Nhà Đèn Vàng",
+  "tagline": "Những câu chuyện gia đình chạm đến trái tim",
+  "language": "vi-VN",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "storageRoot": "D:\\Làm Youtube\\Chuyen Nha Den Vang",
+  "voice": {
+    "edgeVoice": "vi-VN-HoaiMyNeural",
+    "edgeRate": "-4%",
+    "edgePitch": "-2Hz"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "episodeId": "ep05",
+  "seriesId": "Series01",
+  "seriesTitle": "Bữa Cơm 5 Giờ Sáng & Cuốn Sổ Cũ",
+  "episodeNumber": 5,
+  "audioMode": "film-native",
+  "coverTopLine": "TẬP CUỐI",
+  "coverMainLine": "BỮA CƠM MUỘN\nVÀ LỜI XIN LỖI",
+  "coverAccentColor": "gold",
+  "coverImage": "shots/ep05/09_shot-09.jpg",
+  "cliffhangerLabel": "THEO DÕI XEM BỘ MỚI →",
+  "ambientAudio": "audio/warm-drama-bed.mp3",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "9:16",
+  "fbCaption": "Bàn tay nứt nẻ vì nước đá chợ sớm của mẹ chồng và mâm cơm muộn dưới ánh đèn vàng ấm áp... Hóa ra tình thương của mẹ chưa bao giờ nói thành lời, chỉ lặng lẽ hy sinh tất cả cho con cháu. ❤️\n\n👉 Nhấn Theo Dõi page Chuyện Nhà Đèn Vàng để đón xem Bộ Phim Ngắn Số 02 nhé!\n\n#ChuyenNhaDenVang #PhimNganGiaDinh #DramaGiaDinh #MeChongNangDau #PhimHay #ReelsVietNam",
+  "ytTitle": "Tập Cuối: Bữa Cơm Muộn Dưới Ánh Đèn Vàng Và Lời Xin Lỗi Mẹ Chồng #Shorts",
+  "ytTags": [
+    "Chuyện Nhà Đèn Vàng",
+    "phim ngắn gia đình",
+    "mẹ chồng nàng dâu",
+    "drama gia đình",
+    "tình cảm gia đình",
+    "phim ngắn AI",
+    "Shorts"
+  ],
+  "beats": [
+    {
+      "id": "shot-01",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Các con đến rồi đấy à... mẹ không sao đâu, đừng lo.",
+      "dialogueSpeaker": "Bà Lan",
+      "dialogueLine": "Các con đến rồi đấy à... mẹ không sao đâu, đừng lo.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside a modest sunlit Vietnamese hospital recovery room (pale cream walls, white metal hospital bed, soft golden late-afternoon sunlight streaming through window blinds, clear IV stand softly blurred). Strictly match Ba Lan from Panel 3 of the cast reference sheet (62-year-old Vietnamese mother, gray-streaked hair resting neatly back, wearing pale-blue striped Vietnamese hospital patient shirt): propped gently on white pillows turning toward the doorway with a weak yet deeply loving warm smile, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second warm poignant Vietnamese TV drama scene, 9:16 vertical, realistic quiet sunlit hospital room acoustics, no background music. Late afternoon golden sunlight warms Ba Lan propped softly on white pillows in a pale hospital shirt; she turns gently toward the doorway with a loving faint smile and speaks weakly yet warmly in a soft raspy Northern Vietnamese older woman's voice: \"Các con đến rồi đấy à... mẹ không sao đâu, đừng lo.\" Natural lip-sync.",
+      "shotImage": "shots/ep05/01_shot-01.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-02",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Tay mẹ nứt nẻ hết rồi này... sao mẹ khổ thế mà chẳng chịu nói với con một câu!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Tay mẹ nứt nẻ hết rồi... sao mẹ khổ thế mà chẳng chịu nói với con một câu!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama emotional close-up inside a warm golden-sunlit Vietnamese hospital recovery room. Strictly match Linh from Panel 1 of the cast sheet (cream knit cardigan over beige blouse, low ponytail) and Ba Lan's weathered chapped hands (Panel 3, pale-blue hospital sleeve): seated close beside the white hospital bed, Linh cradles Ba Lan's rough weathered hand gently against her tear-streaked cheek with loving tearful eyes, closed lips, golden afternoon window glow, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg"
+      ],
+      "flowPrompt": "8-second tear-jerking Vietnamese TV drama close-up, 9:16 vertical, realistic intimate hospital room acoustics, no background music. Beside the sunlit bed, Linh cradles Ba Lan's weathered chapped hand tenderly against her tear-streaked cheek and speaks chokingly in a soft emotional Northern Vietnamese young woman's voice: \"Tay mẹ nứt nẻ hết rồi... sao mẹ khổ thế mà chẳng chịu nói với con một câu!\" Natural lip-sync, warm gentle hand squeeze.",
+      "shotImage": "shots/ep05/02_shot-02.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-03",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Con dâu ngốc... mẹ chỉ mong hai đứa sớm có căn nhà nhỏ yên ấm thôi.",
+      "dialogueSpeaker": "Bà Lan",
+      "dialogueLine": "Con dâu ngốc... mẹ chỉ mong hai đứa sớm có căn nhà nhỏ yên ấm thôi.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama heartwarming two-shot inside the warm sunlit Vietnamese hospital recovery room. Strictly match Ba Lan (Panel 3 of cast sheet, pale-blue hospital shirt resting against white pillows) and Linh (Panel 1, cream knit cardigan over beige blouse) seated right beside the bed: Ba Lan reaches her weathered hand gently stroking Linh's hair with loving maternal eyes while Linh leans close with happy glistening tears, warm golden afternoon sunlight, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg"
+      ],
+      "flowPrompt": "8-second deeply touching Vietnamese TV drama two-shot, 9:16 vertical, realistic warm room acoustics, no background music. In golden afternoon sunlight, Ba Lan reaches her weathered hand to stroke Linh's hair tenderly while Linh leans close wiping happy tears; Ba Lan speaks fondly in a gentle slightly raspy maternal Northern Vietnamese older woman's voice: \"Con dâu ngốc... mẹ chỉ mong hai đứa sớm có căn nhà nhỏ yên ấm thôi.\" Natural lip-sync.",
+      "shotImage": "shots/ep05/03_shot-03.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-04",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Mẹ ơi, con xin lỗi mẹ... Linh ơi, anh xin lỗi vì đã làm em tổn thương.",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Mẹ ơi, con xin lỗi mẹ... Linh ơi, anh xin lỗi vì đã làm em tổn thương.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the warm sunlit Vietnamese hospital recovery room. Strictly match Minh (Panel 2 of cast sheet: dark charcoal turtleneck) and Linh (Panel 1: cream knit cardigan) standing beside Ba Lan's hospital bed (Ba Lan's shoulder/hand visible in pale-blue hospital shirt on the left edge): Minh has red glistening eyes bowing his head sincerely toward his mother while clasping Linh's hand warmly beside him, golden late-afternoon window sunlight, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg"
+      ],
+      "flowPrompt": "8-second sincere Vietnamese TV drama reconciliation scene, 9:16 vertical, realistic hospital room acoustics, no background music. Standing beside the hospital bed with red glistening eyes, Minh bows his head deeply toward Ba Lan and clasps Linh's hand warmly beside him, speaking earnestly in a deep emotional Northern Vietnamese young man's voice: \"Mẹ ơi, con xin lỗi mẹ... Linh ơi, anh xin lỗi vì đã làm em tổn thương.\" Natural lip-sync.",
+      "shotImage": "shots/ep05/04_shot-04.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-05",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-left",
+      "durationSec": 8,
+      "narration": "Mẹ uống ngụm nước ấm đi ạ. Từ giờ con không dám ăn nói hồ đồ với chị nữa đâu.",
+      "dialogueSpeaker": "Thảo",
+      "dialogueLine": "Mẹ uống ngụm nước ấm đi ạ. Từ giờ con không dám hồ đồ với chị nữa đâu.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the warm sunlit Vietnamese hospital recovery room. Strictly match Thao from Panel 4 of the cast sheet (burgundy-wine silk blouse, black trousers, sleek dark shoulder-length hair): she gently places a clear glass of warm water onto the white hospital bedside nightstand beside Ba Lan's bed, glancing humbly and apologetically sideways with softened moist eyes, golden afternoon sunlight, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg"
+      ],
+      "flowPrompt": "8-second warm reconciliatory Vietnamese TV drama scene, 9:16 vertical, realistic room acoustics, no background music. Thao carefully places a glass of warm water onto the hospital bedside nightstand with a soft clink, glances humbly toward Linh with moist apologetic eyes, and speaks gently in a softened sincere Northern Vietnamese young woman's voice: \"Mẹ uống ngụm nước ấm đi ạ. Từ giờ con không dám hồ đồ với chị nữa đâu.\" Natural lip-sync.",
+      "shotImage": "shots/ep05/05_shot-05.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-06",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "(Chiều đón mẹ xuất viện, Linh mỉm cười cất gọn chiếc vali sâu vào ngăn tủ.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT bedroom from the second reference photo (soft cream walls, sheer white and taupe curtains with warm golden late-afternoon sunlight streaming through, dark walnut wooden wardrobe). Strictly match Linh (Panel 1 of cast sheet: cream knit cardigan over beige blouse, low ponytail) and the EXACT weathered dark-brown vintage suitcase from the second reference photo: Linh smiles serenely tucking the closed dark-brown suitcase neatly away inside the open dark-walnut wardrobe, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second peaceful silent Vietnamese TV drama scene, 9:16 vertical, realistic home foley only, zero speech, no background music. Golden late-afternoon sunlight streams through sheer bedroom curtains as Linh lifts the small brown suitcase off the floor, tucks it neatly back inside the wooden wardrobe, and closes the wooden door softly with a serene relieved smile. Gentle wardrobe door click and warm afternoon birds outside.",
+      "shotImage": "shots/ep05/06_shot-06.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-07",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-right",
+      "durationSec": 8,
+      "narration": "Canh sườn mẹ thích chín rồi đây, anh dọn ra bàn giúp em nhé!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Canh sườn mẹ thích chín rồi đây, anh dọn ra bàn giúp em nhé!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT cozy modern Vietnamese townhouse kitchen/dining room from the second reference photo (smooth cream walls, dark walnut cabinets, warm golden overhead lamp, subtle realistic wisps of steam). Strictly match Linh (Panel 1 of cast sheet: cream knit cardigan over beige blouse) ladling fragrant steaming pork-rib soup into a porcelain bowl while Minh (Panel 2: dark charcoal turtleneck) stands happily beside her setting out rice bowls and chopsticks, both smiling warmly with closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setE_dining.jpg"
+      ],
+      "flowPrompt": "8-second heartwarming Vietnamese TV drama kitchen scene, 9:16 vertical, realistic cozy kitchen foley, no background music. Under warm golden kitchen light, Linh ladles fragrant steaming soup into a ceramic bowl while Minh smiles happily setting out chopsticks; Linh laughs softly speaking in a bright warm Northern Vietnamese young woman's voice: \"Canh sườn mẹ thích chín rồi đây, anh dọn ra bàn giúp em nhé!\" Gentle simmering broth and ceramic clink, natural lip-sync.",
+      "shotImage": "shots/ep05/07_shot-07.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-08",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Lâu lắm rồi nhà mình mới lại có bữa cơm đông đủ ấm áp thế này...",
+      "dialogueSpeaker": "Bà Lan",
+      "dialogueLine": "Lâu lắm rồi nhà mình mới lại có bữa cơm đông đủ ấm áp thế này...",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama intimate close-up inside the EXACT warm yellow-lit Vietnamese townhouse dining room from the second reference photo (cream walls, dark walnut cabinets and table, warm golden dining light). Strictly match Ba Lan from Panel 3 of the cast sheet (62yo Vietnamese mother, dark plum-brown silk blouse, gray-streaked low bun): seated at the dinner table looking warmly across home-cooked Vietnamese dishes with deeply happy glistening eyes and a gentle closed-lip smile, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setE_dining.jpg"
+      ],
+      "flowPrompt": "8-second luminous emotional Vietnamese TV drama close-up, 9:16 vertical, realistic cozy dining room acoustics, no background music. Under the glowing yellow dining lamp, Ba Lan looks lovingly across the steaming dishes with joyful glistening eyes, speaking warmly in a soft tender Northern Vietnamese older woman's voice: \"Lâu lắm rồi nhà mình mới lại có bữa cơm đông đủ ấm áp thế này...\" Natural lip-sync, warm family meal ambiance.",
+      "shotImage": "shots/ep05/08_shot-08.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-09",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Con mời mẹ ăn cơm ạ! Từ mai mẹ ngủ thật ngon, không phải dậy sớm nữa nhé!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Con mời mẹ ăn cơm ạ! Từ mai mẹ ngủ thật ngon, không phải dậy sớm nữa nhé!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama heartwarming 4-person family dinner reunion framed cleanly in the upper 60% (with clean uncluttered dark walnut table foreground in the bottom 35% for Tập Cuối cover title) inside the EXACT warm golden-lit Vietnamese townhouse dining room from the second reference photo (cream walls, dark walnut cabinets and dining table, warm pendant lamp, subtle natural steam). Strictly match ALL FOUR family members from the 4-panel cast reference sheet: Ba Lan (Panel 3, dark plum silk blouse) smiling tenderly at the left; Linh (Panel 1, cream knit cardigan) leaning affectionately serving soup into Ba Lan's bowl; Minh (Panel 2, dark charcoal turtleneck) and Thao (Panel 4, burgundy-wine silk blouse) smiling warmly across the steaming home-cooked Vietnamese meal, closed natural lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setE_dining.jpg"
+      ],
+      "flowPrompt": "8-second heartwarming Vietnamese TV drama family dinner finale, 9:16 vertical, realistic warm dining room acoustics, no background music. All four family members smile warmly around the steaming dinner table under the golden lamp as Linh gently serves soup into Ba Lan's bowl, speaking joyfully in a loving Northern Vietnamese young woman's voice: \"Con mời mẹ ăn cơm ạ! Từ mai mẹ ngủ thật ngon, không phải dậy sớm nữa nhé!\" Minh and Thao smile warmly nodding in agreement. Natural lip-sync.",
+      "shotImage": "shots/ep05/09_shot-09.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-10",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "(Ánh đèn vàng tỏa ấm từ ô cửa sổ gia đình giữa màn đêm yên bình.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama peaceful closing exterior shot of the EXACT modest 2-story urban Vietnamese townhouse from the attached reference photo in serene blue evening twilight (exact brown wood-and-iron folding front door and living-room window glowing warmly with rich golden yellow family lamp light inside, potted green plants by the threshold, narrow peaceful concrete urban alleyway settling into quiet twilight — STRICTLY NO rural house, NO luxury villa), harmonious heartwarming mood, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setF_townhouse_front.jpg"
+      ],
+      "flowPrompt": "8-second poetic closing Vietnamese TV drama exterior shot, 9:16 vertical, realistic peaceful evening ambiance only, zero speech, no background music. Slow pull-back from a cozy Vietnamese home window glowing softly with warm golden light inside as peaceful twilight settles over the quiet alley and potted leaves sway gently. Faint warm muffled family laughter inside blending with gentle evening crickets outside.",
+      "shotImage": "shots/ep05/10_shot-10.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    }
+  ]
+}

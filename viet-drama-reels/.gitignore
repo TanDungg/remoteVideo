@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+storage/
+public/flow/
+.env
+.env.*
+!.env.example
+*.log
+.chrome-agent-profile/
+Open-Agent-Chrome.bat
+.youtube-secrets/

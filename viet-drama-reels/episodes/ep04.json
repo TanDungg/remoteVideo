@@ -1,0 +1,218 @@
+{
+  "episodeId": "ep04",
+  "seriesId": "Series01",
+  "seriesTitle": "Bữa Cơm 5 Giờ Sáng & Cuốn Sổ Cũ",
+  "episodeNumber": 4,
+  "audioMode": "film-native",
+  "coverTopLine": "TẬP 4",
+  "coverMainLine": "SỰ THẬT TRONG\nTÚI VẢI ĐEN",
+  "coverAccentColor": "red",
+  "coverImage": "shots/ep04/02_shot-02.jpg",
+  "cliffhangerLabel": "ĐÓN XEM TẬP CUỐI →",
+  "ambientAudio": "audio/warm-drama-bed.mp3",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "9:16",
+  "fbCaption": "Mở chiếc túi vải đen ở bệnh viện, Minh và Thảo chết lặng trước xấp phiếu phụ chợ 4 giờ sáng cùng cuốn sổ tiết kiệm đứng tên hai vợ chồng... Nước mắt rơi khi hiểu ra sự hy sinh thầm lặng của mẹ! 😭\n\n👉 Nhấn Theo Dõi page Chuyện Nhà Đèn Vàng để đón xem TẬP CUỐI (Tập 5) nhé!\n\n#ChuyenNhaDenVang #PhimNganGiaDinh #DramaGiaDinh #MeChongNangDau #PhimHay #ReelsVietNam",
+  "ytTitle": "Tập 4: Sự Thật Trong Chiếc Túi Vải Đen Khiến Cả Nhà Bật Khóc #Shorts",
+  "ytTags": [
+    "Chuyện Nhà Đèn Vàng",
+    "phim ngắn gia đình",
+    "mẹ chồng nàng dâu",
+    "drama gia đình",
+    "chuyện gia đình",
+    "phim ngắn AI",
+    "Shorts"
+  ],
+  "beats": [
+    {
+      "id": "shot-01",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Minh kéo ra xấp phiếu nhàu nhĩ, cuốn sổ cũ và một cuốn sổ tiết kiệm xanh.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT pale green-white fluorescent Vietnamese hospital corridor from the attached reference photo: Minh's hands (dark charcoal turtleneck sleeves) lift a worn bundle of creased white Vietnamese market work receipt slips, an ordinary worn dark-cover stitched lined notebook, and a clean light-blue Vietnamese bank savings passbook folder out of the open worn matte black cloth drawstring bag, cool clinical hospital hallway lighting, ZERO legible text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second emotional close-up Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. In cool hospital hallway light, Minh's hands lift a thick worn bundle of creased paper slips, an aged stitched notebook, and a clean light-blue bank passbook folder out of the open black cloth bag. Crisp rustling of aged folded papers and fabric, stunned breathless silence.",
+      "shotImage": "shots/ep04/01_shot-01.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-02",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Phiếu phụ nhặt rau, bốc hàng ca bốn giờ sáng ngoài chợ đầu mối... mẹ đi làm thuê suốt mấy tháng qua sao?!",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Phiếu phụ bốc hàng ca bốn giờ sáng... mẹ đi làm thuê suốt mấy tháng qua sao?!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama 3-person shot framed cleanly in the upper 60% (clean uncluttered space in lower third for cover title) inside the EXACT pale green-white Vietnamese hospital corridor from the second reference photo (stainless steel waiting chairs, frosted doors, fluorescent ceiling lights). Strictly match all three characters from the 4-panel cast reference sheet: Thao on the left (burgundy-wine blouse, sleek dark shoulder-length hair) pale and frozen in guilt; Minh in the center (dark charcoal turtleneck) shocked and devastated holding the worn white market receipt slips and black cloth bag; Linh on the right (cream knit cardigan over beige blouse) with glistening tear-filled eyes, all mouths closed naturally, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second devastating Vietnamese TV drama revelation, 9:16 vertical, realistic hospital corridor acoustics, no background music. Minh in the center stares down at the worn market work slips in his trembling hands, voice cracking in stunned grief in a deep Northern Vietnamese young man's voice: \"Phiếu phụ bốc hàng ca bốn giờ sáng... mẹ đi làm thuê suốt mấy tháng qua sao?!\" Linh's eyes fill with tears on the right while Thao turns pale and frozen in guilt on the left. Natural lip-sync.",
+      "shotImage": "shots/ep04/02_shot-02.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-03",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-right",
+      "durationSec": 8,
+      "narration": "(Hồi tưởng 4h45 sáng: bà Lan lặng lẽ ngồi nhặt rau giữa sương lạnh chợ đầu mối.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama predawn flashback at an authentic misty 4:45 AM Vietnamese wholesale produce market (wet concrete market floor, hanging warm bare yellow market bulbs, bamboo baskets of green leafy vegetables, misty blue predawn air). Strictly match Ba Lan from Panel 3 of the cast reference sheet (62-year-old Vietnamese mother, gray-streaked low bun, dark plum-brown silk blouse under her worn dark wool shawl, black trousers, wet dark sandals): she sits on a low plastic stool sorting wet green vegetables into bamboo baskets with weathered tired hands, quiet dignified closed lips, ZERO legible text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg"
+      ],
+      "flowPrompt": "8-second poignant flashback Vietnamese TV drama scene, 9:16 vertical, realistic predawn market foley only, zero speech, no background music. Misty chilly 4:45 AM Vietnamese wholesale produce market under warm hanging bulbs: Ba Lan in her dark shawl bends patiently sorting wet green vegetables into bamboo baskets with weathered cold hands, briefly pressing her aching lower back before continuing quietly. Distant muffled market chatter, wet basket scrapes, chilly wind.",
+      "shotImage": "shots/ep04/03_shot-03.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-04",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Cuốn sổ ghi nợ cũ thời Minh khởi nghiệp thua lỗ — từng dòng lãi mẹ đã gạch xóa trả hết.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT pale green-white Vietnamese hospital corridor from the attached reference photo: Minh's hands (dark charcoal turtleneck sleeves) hold open an ordinary dog-eared Vietnamese lined paper notebook with faint handwritten rows neatly crossed out in blue ballpoint pen (STRICTLY NO medieval calligraphy, NO legible words or numbers), the worn matte black cloth bag resting blurred below, cool fluorescent hospital lighting, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second heartfelt close-up Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. Minh's trembling thumb slowly flips through worn pages of an aged lined paper notebook filled with faded handwritten entries neatly crossed off line by line. Crisp old paper turning sound and quiet shaky exhale.",
+      "shotImage": "shots/ep04/04_shot-04.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-05",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Đây là sổ nợ cũ hồi anh làm ăn thua lỗ... hóa ra mẹ âm thầm gánh trả hết thay anh!",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Đây là sổ nợ cũ hồi anh làm ăn thua lỗ... mẹ âm thầm trả hết thay anh rồi!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT pale green-white Vietnamese hospital corridor from the second reference photo (pale green-white tiled wall, stainless benches blurred behind). Strictly match Minh from Panel 2 of the cast reference sheet (dark charcoal turtleneck, clean short dark hair): glistening tears roll down his pale cheeks in devastated remorse as he stares down at the open worn lined notebook in his hands, closed trembling lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second tear-jerking Vietnamese TV drama close-up, 9:16 vertical, realistic hospital corridor acoustics, no background music. Warm tears roll down Minh's pale face as he gazes at the worn notebook in devastated remorse, speaking chokingly in a deep heartbroken Northern Vietnamese young man's voice: \"Đây là sổ nợ cũ hồi anh làm ăn thua lỗ... mẹ âm thầm trả hết thay anh rồi!\" Natural lip-sync, quiet emotional sniffle.",
+      "shotImage": "shots/ep04/05_shot-05.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-06",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Anh Minh nhìn này... sổ tiết kiệm tiền cọc mua nhà, mẹ đứng tên hai vợ chồng mình!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Anh Minh nhìn này... sổ tiết kiệm mua nhà, mẹ đứng tên hai vợ chồng mình!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT pale green-white Vietnamese hospital corridor from the attached reference photo: Linh's hands (cream knit cardigan cuffs) and Minh's hands (dark charcoal turtleneck cuffs) hold open a clean light-blue Vietnamese bank savings passbook folder resting atop the worn matte black cloth bag, cool fluorescent hospital light, ZERO legible text or numbers, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second moving close-up Vietnamese TV drama scene, 9:16 vertical, realistic hospital acoustics, no background music. Linh's gentle fingers open the clean light-blue bank savings passbook folder resting beside the black bag as Minh's trembling hand steadies it. Off-camera Linh exclaims softly through tears in a warm emotional Northern Vietnamese young woman's voice: \"Anh Minh nhìn này... sổ tiết kiệm mua nhà, mẹ đứng tên hai vợ chồng mình!\" Crisp folder paper sound.",
+      "shotImage": "shots/ep04/06_shot-06.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-07",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Mẹ gom từng đồng tiền công bù cho đủ... vậy mà tụi con lại nghi ngờ mẹ...",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Mẹ gom từng đồng tiền công bù cho đủ... vậy mà tụi con lại nghi ngờ mẹ...",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama emotional close-up inside the EXACT pale green-white Vietnamese hospital corridor from the second reference photo. Strictly match Linh from Panel 1 of the cast reference sheet (cream knit cardigan over beige blouse, low ponytail): quiet tears glisten down her cheeks in deep gratitude and regret, pressing one hand softly to her chest, closed lips, cool clinical corridor light, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second deeply emotional Vietnamese TV drama close-up, 9:16 vertical, realistic corridor acoustics, no background music. Tears stream quietly down Linh's cheeks as she presses one trembling hand near her chest, speaking tenderly through heartbreak in a soft warm Northern Vietnamese young woman's voice: \"Mẹ gom từng đồng tiền công bù cho đủ... vậy mà tụi con lại nghi ngờ mẹ...\" Natural lip-sync.",
+      "shotImage": "shots/ep04/07_shot-07.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-08",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "Chị Linh... em xin lỗi... em đã hiểu lầm chị rồi.",
+      "dialogueSpeaker": "Thảo",
+      "dialogueLine": "Chị Linh... em xin lỗi... em đã hiểu lầm chị rồi.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT pale green-white Vietnamese hospital corridor from the second reference photo (pale green-white hospital wall, stainless steel chairs). Strictly match Thao from Panel 4 of the cast reference sheet (burgundy-wine silk blouse, black trousers, sleek dark shoulder-length hair): she leans numbly against the hospital corridor wall with lowered arms and bowed head, pale humbled eyes glistening with shame, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second humbling Vietnamese TV drama scene, 9:16 vertical, realistic quiet hospital acoustics, no background music. Leaning numbly against the pale hospital corridor wall, Thao drops her arms weakly, bows her head in pale shame with glistening eyes, and speaks quietly in a humbled softer Northern Vietnamese young woman's voice: \"Chị Linh... em xin lỗi... em đã hiểu lầm chị rồi.\" Natural lip-sync.",
+      "shotImage": "shots/ep04/08_shot-08.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-09",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Mẹ ơi... con bất hiếu quá mẹ ơi...",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Mẹ ơi... con bất hiếu quá mẹ ơi...",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT pale green-white Vietnamese hospital corridor from the second reference photo (row of stainless steel waiting chairs against pale green-white wall). Strictly match Minh (Panel 2, dark charcoal turtleneck) and Linh (Panel 1, cream knit cardigan over beige blouse) from the cast sheet: Minh sits slumped on the stainless bench clutching the worn matte black cloth bag tightly to his chest weeping quietly while Linh kneels gently beside him wrapping a comforting hand over his shoulder, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second heartbreaking Vietnamese TV drama scene, 9:16 vertical, realistic hospital hallway acoustics, no background music. Minh slumps forward on the stainless corridor bench clutching the worn black cloth bag tightly against his chest, sobbing quietly in a choked broken Northern Vietnamese young man's voice: \"Mẹ ơi... con bất hiếu quá mẹ ơi...\" Linh kneels softly beside him wrapping her comforting hand around his shoulder. Natural lip-sync and soft sobs.",
+      "shotImage": "shots/ep04/09_shot-09.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-10",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Bác gái tỉnh rồi, gia đình có thể vào thăm bác nhé.",
+      "dialogueSpeaker": "Bác sĩ",
+      "dialogueLine": "Bác gái tỉnh rồi, gia đình có thể vào thăm bác nhé.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT pale green-white Vietnamese hospital corridor from the attached reference photo: a frosted-glass hospital room door swings open spilling warm golden afternoon sunlight into the cool hallway as a kind 45-year-old Vietnamese male doctor in a clean white lab coat and stethoscope stands in the doorway giving a gentle reassuring warm smile with closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second uplifting Vietnamese TV drama cliffhanger, 9:16 vertical, realistic hospital acoustics, no background music. A hospital room door gently swings open spilling warm afternoon sunlight into the cool hallway; a kind Vietnamese male doctor in a white coat steps aside with a gentle reassuring smile and speaks calmly in a warm Northern Vietnamese doctor's voice: \"Bác gái tỉnh rồi, gia đình có thể vào thăm bác nhé.\" Soft door click and natural lip-sync.",
+      "shotImage": "shots/ep04/10_shot-10.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    }
+  ]
+}

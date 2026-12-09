@@ -1,0 +1,37 @@
+{
+  "name": "viet-drama-reels",
+  "version": "1.0.0",
+  "description": "Chuyện Nhà Đèn Vàng — Serialized AI Vietnamese Family Short-Drama (Facebook Reels + YouTube Shorts & Full Movie)",
+  "private": true,
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@remotion/cli": "4.0.543",
+    "@remotion/google-fonts": "4.0.543",
+    "@remotion/media": "4.0.543",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.543",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.543",
+    "@types/react": "19.3.0",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc",
+    "gen:voice": "node scripts/generate-voiceover.mjs",
+    "sync:episodes": "node scripts/sync-episodes.mjs",
+    "sync:flow": "node scripts/sync-flow-clips.mjs",
+    "export:flow": "node scripts/export-flow-pack.mjs",
+    "upload:flow": "node scripts/upload-flow-frames.mjs",
+    "download:flow": "node scripts/download-flow-clips.mjs",
+    "render:cover": "node scripts/render-cover.mjs",
+    "render:final": "node scripts/render-final.mjs",
+    "render:full": "node scripts/render-full-series.mjs"
+  }
+}

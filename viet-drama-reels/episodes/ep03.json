@@ -1,0 +1,218 @@
+{
+  "episodeId": "ep03",
+  "seriesId": "Series01",
+  "seriesTitle": "Bữa Cơm 5 Giờ Sáng & Cuốn Sổ Cũ",
+  "episodeNumber": 3,
+  "audioMode": "film-native",
+  "coverTopLine": "TẬP 3",
+  "coverMainLine": "TIN DỮ TRONG MƯA\nVÀ CHIẾC VALI",
+  "coverAccentColor": "gold",
+  "coverImage": "shots/ep03/03_shot-03.jpg",
+  "cliffhangerLabel": "ĐÓN XEM TẬP 4 →",
+  "ambientAudio": "audio/warm-drama-bed.mp3",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "9:16",
+  "fbCaption": "Linh vừa kéo vali ra tới cổng thì bác hàng xóm đội mưa báo tin dữ: mẹ chồng ngất xỉu giữa chợ đầu mối lúc 6 giờ sáng! Trong chiếc túi vải đen bà ôm chặt tới lúc ngất có gì? 😢\n\n👉 Nhấn Theo Dõi page Chuyện Nhà Đèn Vàng để đón xem TẬP 4 vén màn sự thật!\n\n#ChuyenNhaDenVang #PhimNganGiaDinh #DramaGiaDinh #MeChongNangDau #PhimHay #ReelsVietNam",
+  "ytTitle": "Tập 3: Cuộc Gọi Trong Mưa Và Chiếc Túi Vải Đen Ở Bệnh Viện #Shorts",
+  "ytTags": [
+    "Chuyện Nhà Đèn Vàng",
+    "phim ngắn gia đình",
+    "mẹ chồng nàng dâu",
+    "drama gia đình",
+    "chuyện gia đình",
+    "phim ngắn AI",
+    "Shorts"
+  ],
+  "beats": [
+    {
+      "id": "shot-01",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Linh ơi! Minh ơi! Mẹ cháu ngất xỉu ngoài chợ đầu mối, người ta đưa đi cấp cứu rồi!",
+      "dialogueSpeaker": "Hàng xóm",
+      "dialogueLine": "Linh ơi! Minh ơi! Mẹ cháu ngất xỉu ngoài chợ đầu mối, đưa đi cấp cứu rồi!",
+      "imagePrompt": "Vertical 9:16 rainy Vietnamese alley with worried 55yo neighbor woman in dark navy raincoat gripping wet iron gate.",
+      "refImages": [
+        "refs/ref_setF_townhouse_front.jpg"
+      ],
+      "flowPrompt": "8-second urgent Vietnamese TV drama scene, 9:16 vertical, realistic heavy rain acoustics, no background music. Pouring morning rain in a Vietnamese alley: a drenched 55-year-old neighbor woman in a navy plastic raincoat grips the wet iron gate bars shaking them urgently and calls out breathlessly in a panicked Northern Vietnamese older woman's voice: \"Linh ơi! Minh ơi! Mẹ cháu ngất xỉu ngoài chợ đầu mối, đưa đi cấp cứu rồi!\" Natural lip-sync, heavy pouring rain and rattling iron gate.",
+      "shotImage": "shots/ep03/01_shot-01.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-02",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Cái gì cơ bác?! Chợ đầu mối... sao mẹ lại ở ngoài đó lúc sáu giờ sáng?!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Cái gì cơ bác?! Chợ đầu mối... sao mẹ lại ở ngoài đó lúc sáu giờ sáng?!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up of Linh (Panel 1 of cast sheet: cream knit cardigan over beige blouse, low ponytail) standing under the EXACT urban townhouse concrete entryway overhang from the second reference photo in pouring gray morning rain (brown wood-and-iron doorway frame and narrow concrete urban alleyway with neighboring concrete townhouses blurred behind her — STRICTLY NO rural red-tile roofs, NO countryside eaves): Linh's face turns pale in sudden shock pressing one hand to her chest, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg"
+      ],
+      "flowPrompt": "8-second shocked Vietnamese TV drama close-up, 9:16 vertical, realistic rain doorway acoustics, no background music. Under the urban townhouse concrete entryway overhang with pouring rain in the narrow city alley behind her, Linh's face turns pale in sudden alarm, hand pressing over her heart as she exclaims shakily in a frightened warm Northern Vietnamese young woman's voice: \"Cái gì cơ bác?! Chợ đầu mối... sao mẹ lại ở ngoài đó lúc sáu giờ sáng?!\" Natural lip-sync, steady pouring rain outside.",
+      "shotImage": "shots/ep03/02_shot-02.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-03",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "Bỏ vali lại đi em! Lên xe nhanh đến bệnh viện với mẹ!",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Bỏ vali lại đi em! Lên xe nhanh đến bệnh viện với mẹ!",
+      "imagePrompt": "Vertical 9:16 single continuous photorealistic Vietnamese TV drama shot (framed cleanly in the upper 60% with clean uncluttered rainy sky/alley negative space in the bottom 35% for cover title) at the EXACT urban Vietnamese townhouse front doorway from the second reference photo (exact brown wood-and-iron folding front door, warm yellow interior hallway glow, concrete step stepping onto narrow rain-drenched urban concrete alley with potted plants — STRICTLY NO rural yellow plaster house, NO clay roof tiles): strictly match Minh (Panel 2, dark charcoal turtleneck) and Linh (Panel 1, cream cardigan) rushing urgently out the townhouse front door together into pouring gray morning rain leaving her weathered dark-brown vintage suitcase (third reference photo) abandoned on the wet concrete step, anxious expressions with closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second urgent Vietnamese TV drama scene, 9:16 vertical, realistic heavy rain foley, no background music. At the brown wood-and-iron urban townhouse front doorway under warm entryway light: Minh rushes out beside Linh leaving the dark brown suitcase abandoned on the wet concrete step, grabs Linh's wrist urgently, and calls out in an anxious deep Northern Vietnamese young man's voice: \"Bỏ vali lại đi em! Lên xe nhanh đến bệnh viện với mẹ!\" Both dash out into the pouring rainy urban alley. Natural lip-sync, splashing footsteps and rain.",
+      "shotImage": "shots/ep03/03_shot-03.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-04",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-right",
+      "durationSec": 8,
+      "narration": "(Minh và Linh hớt hải chạy dọc hành lang bệnh viện lạnh toát.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 Vietnamese hospital corridor with Minh and Linh hurrying forward toward emergency room doors.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second urgent silent Vietnamese TV drama tracking shot, 9:16 vertical, realistic hospital corridor foley only, zero speech, no background music. Minh and Linh with rain-damp shoulders hurry briskly forward down a pale fluorescent-lit Vietnamese hospital corridor toward frosted emergency doors. Urgent echoing leather shoe footsteps on hospital tile, anxious heavy breathing, faint distant hospital hallway hum.",
+      "shotImage": "shots/ep03/04_shot-04.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-05",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Cũng tại nhà cửa lộn xộn nên mẹ mới suy nghĩ mà ngất xỉu đấy!",
+      "dialogueSpeaker": "Thảo",
+      "dialogueLine": "Cũng tại nhà cửa lộn xộn nên mẹ mới suy nghĩ mà ngất xỉu đấy!",
+      "imagePrompt": "Vertical 9:16 hospital waiting corridor shot of Thao folding arms shooting cold resentful glare.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second tense Vietnamese TV drama scene, 9:16 vertical, realistic hospital corridor acoustics, no background music. Standing stiffly beside stainless hospital benches with folded arms, Thao in a burgundy silk blouse shoots a cold accusing glare sideways and snaps bitterly in a sharp Northern Vietnamese young woman's voice: \"Cũng tại nhà cửa lộn xộn nên mẹ mới suy nghĩ mà ngất xỉu đấy!\" Natural lip-sync, hushed clinical corridor echo.",
+      "shotImage": "shots/ep03/05_shot-05.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-06",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Mẹ sẽ không sao đâu anh... cầu trời cho mẹ bình an.",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Mẹ sẽ không sao đâu anh... cầu trời cho mẹ bình an.",
+      "imagePrompt": "Vertical 9:16 hospital waiting chairs shot of Linh clasping Minh's tense hand gently with tearful eyes.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second tender emotional Vietnamese TV drama scene, 9:16 vertical, realistic hushed hospital hallway acoustics, no background music. Seated on stainless hospital benches, Linh gently squeezes Minh's tense clenched hand with both palms and whispers softly through glistening tears in a warm comforting Northern Vietnamese young woman's voice: \"Mẹ sẽ không sao đâu anh... cầu trời cho mẹ bình an.\" Minh nods tightly staring toward the emergency doors. Natural lip-sync.",
+      "shotImage": "shots/ep03/06_shot-06.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-07",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Bác gái qua cơn nguy kịch rồi. Đây là đồ cá nhân bác ôm chặt lúc nhập viện.",
+      "dialogueSpeaker": "Y tá",
+      "dialogueLine": "Bác gái qua cơn nguy kịch rồi. Đây là đồ cá nhân bác ôm chặt lúc nhập viện.",
+      "imagePrompt": "Vertical 9:16 hospital emergency doorway with kind female nurse stepping out holding worn black cloth bag.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second realistic Vietnamese TV drama scene, 9:16 vertical, realistic hospital acoustics, no background music. A kind Vietnamese female nurse in pale-blue scrubs and white coat steps calmly through the swinging emergency room door, holding out the worn black cloth drawstring bag with both hands, speaking gently in a calm warm Northern Vietnamese female nurse's voice: \"Bác gái qua cơn nguy kịch rồi. Đây là đồ cá nhân bác ôm chặt lúc nhập viện.\" Door hinge click and natural lip-sync.",
+      "shotImage": "shots/ep03/07_shot-07.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-08",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Tay Minh đón lấy chiếc túi vải đen cũ sờn từ tay cô y tá.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 close-up of Minh's dark charcoal sleeves receiving the worn frayed black cloth bag from the nurse.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second tactile close-up Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. Tight close-up in the hospital corridor as Minh's hands carefully accept the heavy frayed black cloth drawstring bag from the nurse's hands, his fingers lingering slowly over the damp coarse fabric and knotted cords. Subtle fabric weight rustle and quiet clinical hallway stillness.",
+      "shotImage": "shots/ep03/08_shot-08.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-09",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Đúng là chiếc túi đen sáng hôm qua mẹ giấu rồi anh Minh ơi...",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Đúng là chiếc túi đen sáng hôm qua mẹ giấu rồi anh Minh ơi...",
+      "imagePrompt": "Vertical 9:16 hospital corridor 3-person shot with Thao, Minh holding black bag, and Linh tearful.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setG_hospital.jpg"
+      ],
+      "flowPrompt": "8-second suspenseful Vietnamese TV drama scene, 9:16 vertical, realistic hushed corridor acoustics, no background music. Standing close together in the hospital hallway, Minh stares gravely at the worn black cloth bag while Thao leans closer frowning curiously. Linh on the right looks down with glistening tearful eyes and whispers urgently in a soft warm Northern Vietnamese young woman's voice: \"Đúng là chiếc túi đen sáng hôm qua mẹ giấu rồi anh Minh ơi...\" Natural lip-sync.",
+      "shotImage": "shots/ep03/09_shot-09.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-10",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Tay Minh run rẩy tháo dây rút, từ từ mở miệng chiếc túi vải đen.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama macro close-up inside the EXACT pale green-white fluorescent Vietnamese hospital corridor from the attached reference photo: Minh's hands (dark charcoal turtleneck sleeves) untie the knotted drawstring and pull open the mouth of the EXACT worn matte black cloth drawstring bag from the reference photo, revealing folded creased white market work receipt slips, an ordinary worn dark-cover lined notebook, and the clean corner of a light-blue Vietnamese bank savings passbook tucked inside, cool hospital hallway light, ZERO legible text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_setG_hospital.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second suspenseful cliffhanger macro close-up, 9:16 vertical, realistic crisp foley only, zero speech, no background music. Minh's slightly trembling fingers untie the tight knot on the worn black cloth drawstring bag and slowly pull the dark mouth open, revealing folded aged cream paper slips and the corner of a clean light-blue savings booklet tucked inside. Crisp cord untying, heavy cloth opening, paper rustle, tense quiet inhale.",
+      "shotImage": "shots/ep03/10_shot-10.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "episodeId": "ep02",
+  "seriesId": "Series01",
+  "seriesTitle": "Bữa Cơm 5 Giờ Sáng & Cuốn Sổ Cũ",
+  "episodeNumber": 2,
+  "audioMode": "film-native",
+  "coverTopLine": "TẬP 2",
+  "coverMainLine": "TIỀN MUA NHÀ\nBIẾN MẤT BÍ ẨN?",
+  "coverAccentColor": "red",
+  "coverImage": "shots/ep02/02_shot-02.jpg",
+  "cliffhangerLabel": "ĐÓN XEM TẬP 3 →",
+  "ambientAudio": "audio/warm-drama-bed.mp3",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "9:16",
+  "fbCaption": "Em chồng bóng gió đổ lỗi Linh gửi tiền cọc về nhà ngoại, chồng im lặng đặt mạnh chiếc hộp xuống bàn bỏ lên phòng... Chiếc vali đã kéo ra tới cổng thì chuông điện thoại reo dồn dập! 😢\n\n👉 Nhấn Theo Dõi page Chuyện Nhà Đèn Vàng để xem ngay TẬP 3 nhé!\n\n#ChuyenNhaDenVang #PhimNganGiaDinh #DramaGiaDinh #MeChongNangDau #PhimHay #ReelsVietNam",
+  "ytTitle": "Tập 2: Tiền Mua Nhà Không Cánh Mà Bay Và Sự Im Lặng Của Chồng #Shorts",
+  "ytTags": [
+    "Chuyện Nhà Đèn Vàng",
+    "phim ngắn gia đình",
+    "mẹ chồng nàng dâu",
+    "drama gia đình",
+    "chuyện gia đình",
+    "phim ngắn AI",
+    "Shorts"
+  ],
+  "beats": [
+    {
+      "id": "shot-01",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Phòng khách chìm vào im lặng nặng nề bên chiếc hộp gỗ trống rỗng.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT townhouse living room from the second reference photo (same dark-walnut tea table, vertical dark wood wall paneling, sheer white and taupe curtains, warm corner lamp): the EXACT open empty dark-walnut velvet-lined wooden keepsake box sits starkly on the dark walnut tea table beside a plain white porcelain teacup, while softly out of focus in the background sit ONLY the three exact family members from the first reference sheet — Thao on left (burgundy silk blouse), Minh center (dark charcoal turtleneck), Linh on right (cream knit cardigan) — STRICTLY NO strangers, NO older people, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second silent tense Vietnamese TV drama opening, 9:16 vertical, realistic room acoustics only, zero speech, no background music. Slow push-in across a dark wooden tea table toward an open empty wooden keepsake box beside a porcelain teacup while blurred family members sit frozen behind it. Subtle wall clock ticking, heavy quiet breathing in a silent living room.",
+      "shotImage": "shots/ep02/01_shot-01.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-02",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Tuần trước bố chị ở quê mới nhập viện cần tiền gấp... trùng hợp ghê nhỉ?",
+      "dialogueSpeaker": "Thảo",
+      "dialogueLine": "Tuần trước bố chị ở quê mới nhập viện cần tiền gấp... trùng hợp ghê nhỉ?",
+      "imagePrompt": "Vertical 9:16 living room 3-person confrontation with Thao smirking, Minh holding empty wooden box, Linh hurt.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second dramatic Vietnamese TV drama confrontation, 9:16 vertical, realistic indoor acoustics, no background music. Thao on the left tilts her chin with a cold sly smirk glancing toward Minh and speaks in a sharp sarcastic Northern Vietnamese young woman's voice: \"Tuần trước bố chị ở quê mới nhập viện cần tiền gấp... trùng hợp ghê nhỉ?\" Minh grips the empty wooden box tensely in the center while Linh looks shocked and hurt on the right. Natural lip-sync.",
+      "shotImage": "shots/ep02/02_shot-02.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-03",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Anh Minh... anh cũng không tin em sao? Anh nói gì đi chứ!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Anh Minh... anh cũng không tin em sao? Anh nói gì đi chứ!",
+      "imagePrompt": "Vertical 9:16 close-up of Linh looking pleadingly with tear-filled eyes toward Minh.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg"
+      ],
+      "flowPrompt": "8-second emotional Vietnamese TV drama close-up, 9:16 vertical, realistic room acoustics, no background music. Intimate close-up on Linh in a cream knit cardigan looking pleadingly at Minh's blurred shoulder with glistening tearful eyes, speaking softly in a hurt trembling warm Northern Vietnamese young woman's voice: \"Anh Minh... anh cũng không tin em sao? Anh nói gì đi chứ!\" Natural lip-sync, quiet painful silence afterward.",
+      "shotImage": "shots/ep02/03_shot-03.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-04",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "Thôi đủ rồi... để anh yên tĩnh một lát đi.",
+      "dialogueSpeaker": "Minh",
+      "dialogueLine": "Thôi đủ rồi... để anh yên tĩnh một lát đi.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT townhouse living room from the second reference photo (smooth warm cream wall, vertical dark walnut paneling, sheer white and taupe curtains, warm corner lamp, dark walnut tea table — STRICTLY NO grand staircase, NO different room): strictly match Minh (Panel 2 of cast sheet, dark charcoal turtleneck) averting his eyes downward as he sets the EXACT open empty dark-walnut velvet-lined keepsake box from the second reference photo onto the dark walnut tea table and turns away toward the hallway doorway, closed tense lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "8-second tense Vietnamese TV drama scene, 9:16 vertical, realistic indoor acoustics, no background music. Inside the townhouse living room with taupe curtains and dark walnut tea table, Minh in a dark charcoal turtleneck averts his eyes downward, sets the dark-walnut empty keepsake box down with a sharp wooden thud onto the table, speaks weary and cold in a deep restrained Northern Vietnamese young man's voice: \"Thôi đủ rồi... để anh yên tĩnh một lát đi.\" Then turns away walking toward the hallway doorway. Crisp wood thud and retreating footsteps, natural lip-sync.",
+      "shotImage": "shots/ep02/04_shot-04.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-05",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Chiều muộn, bà Lan trở về với gấu quần dính bùn ướt lạnh, lặng lẽ khép cửa.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium-low shot at the EXACT urban Vietnamese townhouse front entryway from the second reference photo at blue dusk (exact brown wood-and-iron folding front door opening onto narrow concrete urban alley with potted plants, warm yellow interior hallway glow, glossy light-gray ceramic interior tile floor — STRICTLY NO red terracotta floor tiles, NO wide asphalt street): strictly match Ba Lan (Panel 3 of cast sheet: dark plum-brown silk blouse, dark wool shawl, black trousers splattered at the hem with damp street mud, wet dark sandals) stepping heavily inside across the threshold clutching her worn black cloth drawstring bag with tired guarded closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg"
+      ],
+      "flowPrompt": "8-second silent poignant Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. Inside the warm-lit urban townhouse front entryway opening onto a narrow blue-dusk concrete alley: Ba Lan steps heavily across the threshold clutching her damp worn black cloth bag, mud splattered on her black trouser hem and wet sandals, lets out a quiet exhausted sigh and pulls the brown wood-and-iron front door shut. Wet sandal squeak on ceramic tile, distant alley dusk hum, door latch click.",
+      "shotImage": "shots/ep02/05_shot-05.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-06",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Bà Lan vội cất chiếc túi vải đen vào góc tủ sâu rồi tra chìa khóa lại.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 covert night doorway view of Ba Lan kneeling to lock the black cloth bag inside bottom wooden wardrobe.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setB_balan_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second covert suspense Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. Peering through a cracked dark wooden doorway at night under a yellow bedside lamp: Ba Lan kneels by the bottom wooden wardrobe pushing her black cloth bag deep inside, closes the cabinet panel softly, and turns the small brass key in the lock. Crisp metallic key turn click, soft wood knock, quiet night silence.",
+      "shotImage": "shots/ep02/06_shot-06.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-07",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-left",
+      "durationSec": 8,
+      "narration": "Sống chung một nhà mà chẳng ai tin mình... ở lại còn ý nghĩa gì nữa...",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Sống chung một nhà mà chẳng ai tin mình... ở lại còn ý nghĩa gì nữa...",
+      "imagePrompt": "Vertical 9:16 night bedroom scene of Linh crying alone on bed edge while Minh sleeps turned away.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second heartbreaking Vietnamese TV drama night scene, 9:16 vertical, realistic quiet bedroom acoustics, no background music. Dim blue moonlit bedroom: Minh lies rigid facing away in the background while Linh sits on the bed edge with glistening tears rolling down her cheeks, whispering softly through quiet sobs in a gentle broken Northern Vietnamese young woman's voice: \"Sống chung một nhà mà chẳng ai tin mình... ở lại còn ý nghĩa gì nữa...\" Natural lip-sync, soft tearful breath.",
+      "shotImage": "shots/ep02/07_shot-07.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-08",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Linh lặng lẽ gấp quần áo xếp gọn vào chiếc vali cũ trong nước mắt.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 overcast morning bedroom shot of Linh folding clothes tearfully into an open dark-brown vintage suitcase.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second poignant silent Vietnamese TV drama scene, 9:16 vertical, realistic foley only, zero speech, no background music. Overcast gray morning bedroom: tear-stained Linh gently lays her neatly folded cotton shirt into the open vintage brown suitcase on the bed, pauses wiping a tear silently, then closes the suitcase lid and snaps the brass clasps shut. Soft fabric folding sound, crisp vintage leather suitcase clasp click, distant morning rain starting outside.",
+      "shotImage": "shots/ep02/08_shot-08.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-09",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Mưa sáng tầm tã, Linh xách vali bước ra hiên nhà vắng lặng.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama rainy morning shot at the EXACT urban Vietnamese townhouse front doorway from the second reference photo (exact brown wood-and-iron folding townhouse front door under flat concrete balcony overhang opening onto the narrow wet concrete urban alleyway with neighboring concrete townhouses and potted plants — STRICTLY NO rural red-tile roof house, NO brick countryside courtyard): strictly match Linh (Panel 1 of cast sheet: cream knit cardigan over beige blouse, low ponytail) standing just inside the sheltered townhouse threshold gripping her weathered dark-brown vintage suitcase (matching the brown suitcase from the third reference photo) gazing sorrowfully out into heavy pouring gray morning rain, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second cinematic rain-drenched Vietnamese TV drama scene, 9:16 vertical, realistic rain foley only, zero speech, no background music. Heavy pouring morning rain over a narrow concrete urban Vietnamese alleyway outside a modest two-story townhouse: Linh stands under the concrete entryway overhang gripping her dark brown suitcase, gazing sorrowfully out through falling sheets of rain before glancing briefly back at the dim open doorway behind her. Rich steady rain pouring off the concrete ledge and splashing on wet alley pavement.",
+      "shotImage": "shots/ep02/09_shot-09.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    },
+    {
+      "id": "shot-10",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Tiếng gì ngoài kia thế... có chuyện gì rồi?!",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Tiếng gì ngoài kia thế... có chuyện gì rồi?!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama suspenseful rainy shot at the EXACT urban Vietnamese townhouse front door/gate from the second reference photo (exact brown wood-and-iron folding townhouse front door opening onto the narrow pouring-rain concrete urban alley with potted plants and warm yellow interior hallway glow behind her — STRICTLY NO white luxury villa, NO rural red-tile roof): strictly match Linh (Panel 1 of cast sheet: cream knit cardigan slightly damp at shoulders, low ponytail) with one hand on the wet brown wood-and-iron door handle and the other gripping her weathered dark-brown vintage suitcase (matching third reference photo), freezing abruptly and turning her head in sudden alarm toward the rainy alley, closed lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg",
+        "refs/ref_setD_couple_bedroom.jpg"
+      ],
+      "flowPrompt": "8-second cliffhanger Vietnamese TV drama scene, 9:16 vertical, realistic rain and urgent alley call foley, no background music. Heavy pouring rain at the brown wood-and-iron urban townhouse front doorway: just as Linh grasps the wet door handle holding her suitcase, frantic shouts echo down the rainy concrete alley and a phone rings inside the house. Linh freezes in alarm, whips her head around with wide eyes, and gasps softly in a startled Northern Vietnamese young woman's voice: \"Tiếng gì ngoài kia thế... có chuyện gì rồi?!\" Natural lip-sync.",
+      "shotImage": "shots/ep02/10_shot-10.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": null
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "episodeId": "ep01",
+  "seriesId": "Series01",
+  "seriesTitle": "Bữa Cơm 5 Giờ Sáng & Cuốn Sổ Cũ",
+  "episodeNumber": 1,
+  "audioMode": "film-native",
+  "coverTopLine": "TẬP 1",
+  "coverMainLine": "MẸ CHỒNG DẬY\nTỪ 4 GIỜ SÁNG?",
+  "coverAccentColor": "gold",
+  "coverImage": "shots/ep01/10_shot-10_start.jpg",
+  "cliffhangerLabel": "ĐÓN XEM TẬP 2 →",
+  "ambientAudio": "audio/warm-drama-bed.mp3",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "9:16",
+  "fbCaption": "4 giờ 30 sáng, mẹ chồng lén bỏ thứ gì đó vào chiếc túi vải đen rồi khóa trái cửa... Sáng hôm sau khoản tiền cọc mua nhà biến mất không dấu vết! 😢\n\n👉 Nhấn Theo Dõi page Chuyện Nhà Đèn Vàng để xem tiếp TẬP 2 nhé!\n\n#ChuyenNhaDenVang #PhimNganGiaDinh #DramaGiaDinh #MeChongNangDau #PhimHay #ReelsVietNam",
+  "ytTitle": "Tập 1: Mẹ Chồng Dậy Từ 4 Giờ Sáng Và Chiếc Túi Vải Đen Bí Ẩn #Shorts",
+  "ytTags": [
+    "Chuyện Nhà Đèn Vàng",
+    "phim ngắn gia đình",
+    "mẹ chồng nàng dâu",
+    "drama gia đình",
+    "chuyện gia đình",
+    "phim ngắn AI",
+    "Shorts"
+  ],
+  "beats": [
+    {
+      "id": "shot-01",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Bốn rưỡi sáng rồi... sao phòng mẹ vẫn sáng đèn thế nhỉ?",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Bốn rưỡi sáng rồi... sao phòng mẹ vẫn sáng đèn thế nhỉ?",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama still, natural 35mm cinema lens. Strictly match Linh's face, low ponytail, and cream knit cardigan over beige blouse from the first reference sheet (Panel 1), and strictly match the EXACT modern middle-class Vietnamese townhouse hallway architecture from the second reference photo: smooth clean cream-white painted walls, dark walnut wooden bedroom doors, warm brass wall sconce, glossy light-gray ceramic floor tiles — NO peeling colonial plaster, NO antique cement tiles. At 4:30 AM dim blue-slate hallway shadow with warm golden lamp light spilling from a cracked-open dark walnut bedroom door on the left, Linh stands near the door peeking worriedly toward the crack with closed natural resting lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setA_hallway.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC CAMERA, ZERO scene cuts, ZERO camera jumps, keep exact upstairs hallway, single left bedroom door, lighting, and woman unchanged. The dark walnut bedroom door on the left stays slightly ajar with a smooth warm glow (NEVER swings wider or breaks). The young woman in the cream cardigan takes a quiet small step closer leaning slightly forward listening worriedly and whispers softly to herself in a gentle natural Northern Vietnamese young woman's voice: \"Bốn rưỡi sáng rồi... sao phòng mẹ vẫn sáng đèn thế nhỉ?\" Natural lip-sync strictly on her alone, faint quiet 4:30 AM ambiance. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/01_shot-01_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/01_shot-01_end.jpg"
+    },
+    {
+      "id": "shot-02",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Linh nhìn qua khe cửa thấy bà Lan lom khom bên tủ gỗ cũ.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 over-the-shoulder still peering through cracked bedroom door at Ba Lan crouching beside dark timber wardrobe.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setB_balan_bedroom.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC CAMERA, ZERO camera movement, ZERO scene cuts. The dark walnut bedroom door on the left stays 100% stationary and NEVER swings open wider; the young woman in the cream cardigan tucked quietly behind the right doorframe stays still peeking silently and NEVER steps into the doorway or touches the door. Inside the dim warm-lit bedroom visible through the narrow gap, ONLY the older woman crouching by the wooden stool moves gently: completely unaware anyone is watching, she lifts her matte black cloth drawstring bag up against her knees and glances cautiously sideways toward the window. ZERO speech, ZERO human voices, quiet subtle cloth rustling and faint 4:30 AM room silence only. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/02_shot-02_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/02_shot-02_end.jpg"
+    },
+    {
+      "id": "shot-03",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Đôi tay bà Lan run run nhét xấp giấy vào túi vải đen rồi buộc chặt.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the exact warm amber-lit townhouse bedroom from the attached reference photo (warm cream wall, amber bedside lamp, dark mahogany-walnut furniture): an older Vietnamese woman's weathered hands (dark plum-brown silk cuff from cast sheet Panel 3) hurriedly tucking modern folded white Vietnamese market receipt paper slips and an ordinary worn dark-cover lined school/ledger notebook (STRICTLY NO medieval parchment scrolls, NO wax seals, NO antique leather-bound books) into her matte worn black cloth drawstring bag resting on a simple dark walnut wooden stool, warm golden 4:30 AM lamp light, ZERO legible text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setB_balan_bedroom.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC CLOSE-UP CAMERA on the dark wooden stool and amber bedroom lighting, ZERO scene cuts, ZERO zoom jumps. The older woman's weathered hands in dark plum-brown silk cuffs gently push the folded white paper slips and worn dark-navy lined notebook neatly inside the matte black cotton drawstring bag on the wooden stool, then pull both frayed black cords firmly shut. ZERO speech, ZERO human voices, crisp paper rustling and soft cloth drawstring friction only. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/03_shot-03_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/03_shot-03_end.jpg"
+    },
+    {
+      "id": "shot-04",
+      "sceneType": "flow-video",
+      "zoomMode": "pan-right",
+      "durationSec": 8,
+      "narration": "Linh: Con mời mẹ ăn cơm ạ, tuần này tụi con cần tiền cọc nhà... — Bà Lan: Chuyện tiền nong trong nhà, con cứ để mẹ lo.",
+      "dialogueSpeaker": "Linh & Bà Lan",
+      "dialogueLine": "Con mời mẹ ăn cơm ạ... — Chuyện tiền nong trong nhà, con cứ để mẹ lo.",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV family drama still inside a modest modern middle-class Vietnamese townhouse dining room connected to the same home as the attached living-room reference photo (smooth clean cream-white walls, dark walnut kitchen cabinets and dining table, warm understated overhead pendant lamp, realistic tiny faint wisps of soup steam — STRICTLY NO thick smoke cloud, NO oversized gold dome lamp). Strictly match all three faces and outfits from the 4-panel cast reference sheet: Ba Lan (Panel 3, dark plum silk blouse, gray-streaked low bun) sits sternly on the left with eyes lowered; Minh (Panel 2, dark charcoal turtleneck) sits quietly tense on the right; Linh (Panel 1, cream knit cardigan over beige blouse) leans naturally from the far side placing a porcelain soup bowl onto the modest home-cooked Vietnamese meal (rice bowls, stir-fried greens, braised fish), all mouths naturally closed, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC WIDE CAMERA keeping all three people fully visible around the dark walnut dining table, ZERO scene cuts, ZERO camera zooms. Exact timed two-person dialogue turn-taking: [0s-3.5s] The young woman in the center (cream cardigan) gently sets the porcelain soup bowl cleanly down onto the table with a soft clink, straightens up clasping her hands anxiously, and ONLY she moves her lips speaking respectfully in a gentle Northern Vietnamese young woman's voice: \"Mẹ ơi, tuần này tụi con cần tiền cọc nhà...\" (the older woman on the left and man on the right stay silent with CLOSED LIPS). [4s-8s] The young woman closes her mouth and stops speaking; ONLY the older woman seated on the left (dark plum blouse) moves her lips keeping her eyes sternly lowered and replies firmly in a slightly raspy authoritative Northern Vietnamese older woman's voice: \"Chuyện tiền nong trong nhà, con cứ để mẹ lo.\" (the man on the right stays silent throughout). Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/04_shot-04_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/04_shot-04_end.jpg"
+    },
+    {
+      "id": "shot-05",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-out",
+      "durationSec": 8,
+      "narration": "Linh: Mẹ ơi, sớm thế mẹ đi đâu đấy ạ? — Bà Lan: Việc của người lớn, con đừng tò mò!",
+      "dialogueSpeaker": "Linh & Bà Lan",
+      "dialogueLine": "Mẹ ơi, sớm thế mẹ đi đâu đấy ạ? — Việc của người lớn, con đừng tò mò!",
+      "imagePrompt": "Vertical 9:16 dramatic hallway shot of Ba Lan turning sharply hiding the black cloth bag behind her back.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setA_hallway.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC HALLWAY CAMERA, ZERO scene cuts, ZERO camera flips. Starting from the older woman turned in the dim sconce-lit hallway hiding her matte black cloth bag behind her hip: [0s-3s] The older woman on screen keeps her mouth STRICTLY CLOSED and freezes tensely listening as a gentle off-screen young woman's voice from behind the camera asks softly in Northern Vietnamese: \"Mẹ ơi, sớm thế mẹ đi đâu đấy ạ?\" [3.5s-8s] The off-screen voice finishes; now ONLY the older woman on screen pulls her dark wool shawl firmly together defensively, moves her lips, and snaps sternly in a slightly raspy authoritative Northern Vietnamese older woman's voice: \"Việc của người lớn, con đừng tò mò!\" Subtle cloth rustle. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/05_shot-05_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/05_shot-05_end.jpg"
+    },
+    {
+      "id": "shot-06",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Sao mẹ lúc nào cũng giấu mình như người ngoài vậy...",
+      "dialogueSpeaker": "Linh",
+      "dialogueLine": "Sao mẹ lúc nào cũng giấu mình như người ngoài vậy...",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama close-up inside the EXACT same modern townhouse hallway from the second reference photo (smooth cream-white walls, warm brass wall sconce, dark walnut doors, glossy light-gray tile floor — STRICTLY NO glass condo balcony door). Strictly match Linh (Panel 1 of cast sheet: cream knit cardigan over beige blouse, low ponytail) standing in the foreground hurt with glistening eyes clutching her cardigan hem, closed natural resting lips, while in the soft blurred background walking away toward the dark wooden front entryway is Ba Lan (Panel 3: dark plum-brown silk blouse, dark wool shawl, BLACK trousers — STRICTLY NO khaki or beige pants) carrying her black cloth bag, dim 4:30 AM hallway light, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setA_hallway.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC CAMERA in the dim sconce-lit upstairs hallway, ZERO scene cuts, ZERO zoom jumps. In the soft background, the older woman in dark charcoal wool shawl and black trousers walks quietly away down the hallway toward the wooden staircase balustrade at the far left carrying her matte black cloth bag. In the sharp foreground, ONLY the young woman in the cream cardigan lowers her glistening tearful eyes while clutching her cardigan hem and whispers softly in a hurt gentle Northern Vietnamese young woman's voice: \"Sao mẹ lúc nào cũng giấu mình như người ngoài vậy...\" Natural lip-sync strictly on the foreground young woman only, soft distant retreating footsteps. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/06_shot-06_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/06_shot-06_end.jpg"
+    },
+    {
+      "id": "shot-07",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "(Bà Lan lặng lẽ bước ra con ngõ sương sớm lúc 5 giờ sáng.)",
+      "dialogueSpeaker": null,
+      "dialogueLine": null,
+      "imagePrompt": "Vertical 9:16 wide shot from behind Ba Lan walking out the wooden-iron gate into misty 5 AM Vietnamese alleyway.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setF_townhouse_front.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC CAMERA looking down the exact narrow damp concrete Hanoi alleyway with the modern 2-story townhouse and warm glowing open 4-wing dark charcoal glass front door on the left — ZERO scene cuts, ZERO architectural changes, NO new gates or houses. Seen from behind, the older woman in dark charcoal wool shawl, dark plum blouse, black trousers, and dark flat sandals steps off the dark granite doorstep and walks calmly and steadily 5 to 6 meters forward down the damp misty 5 AM concrete alleyway carrying her matte black cotton drawstring bag in her right hand as her figure gradually recedes down the lane. ZERO speech, ZERO human voices, quiet steady footsteps on damp concrete and faint chilly predawn breeze only. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/07_shot-07_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/07_shot-07_end.jpg"
+    },
+    {
+      "id": "shot-08",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Minh: Ơ... tiền cọc mua nhà đâu hết rồi hả Linh?! — Linh: Em không biết nữa, hôm qua em vẫn cất kỹ trong này mà!",
+      "dialogueSpeaker": "Minh & Linh",
+      "dialogueLine": "Ơ... tiền cọc mua nhà đâu hết rồi hả Linh?! — Hôm qua em vẫn cất kỹ trong này mà!",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT bedroom from the second reference photo (soft cream walls, sheer white and taupe curtains, dark walnut wardrobe — STRICTLY NO floating flat-pack drawer). Strictly match Minh (Panel 2 of cast sheet: dark charcoal turtleneck) and Linh (Panel 1: cream cardigan over beige blouse), and strictly match the EXACT open empty dark-walnut velvet-lined wooden keepsake box from the third reference photo (STRICTLY NO light-orange pine or cedar box): beside an open dark-walnut wardrobe compartment in bright morning daylight, Minh holds the open empty dark-walnut velvet-lined keepsake box in pale disbelief while Linh watches anxiously behind his shoulder, both with closed natural resting lips, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setD_couple_bedroom.jpg",
+        "refs/ref_setC_living_room.jpg",
+        "refs/ref_props_series01.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC MEDIUM CAMERA inside the exact 2nd-floor morning bedroom (open dark walnut wardrobe on left, tall Xingfa glass balcony door behind), ZERO scene cuts, ZERO angle switches. Exact timed two-person dialogue turn-taking: [0s-4s] ONLY the young man on the left (dark charcoal turtleneck) stares into the open empty dark-walnut velvet box in his hands, turns his head sharply sideways to look directly at his wife, and moves his lips speaking in a stunned deep Northern Vietnamese male voice: \"Ơ... tiền cọc mua nhà trong hộp đâu hết rồi hả Linh?!\" (the woman beside him stays silent with CLOSED LIPS looking shocked). [4.5s-8s] The man closes his mouth staring suspiciously; now ONLY the young woman on the right (cream cardigan) raises one hand anxiously near her collarbone looking straight back at him and moves her lips replying in a worried gentle Northern Vietnamese female voice: \"Em không biết nữa, hôm qua em vẫn cất kỹ trong này mà!\" Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/08_shot-08_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/08_shot-08_end.jpg"
+    },
+    {
+      "id": "shot-09",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Phòng anh chị khóa kín thế... người ngoài làm sao vào lấy được?",
+      "dialogueSpeaker": "Thảo",
+      "dialogueLine": "Phòng anh chị khóa kín thế... người ngoài làm sao vào lấy được?",
+      "imagePrompt": "Vertical 9:16 photorealistic Vietnamese TV drama medium shot inside the EXACT townhouse living room from the second reference photo (smooth warm cream walls, vertical dark walnut wood wall paneling, sheer white and taupe curtains, warm corner floor lamp — STRICTLY NO antique carved wooden sofa). Strictly match Thao from Panel 4 of the first reference sheet (burgundy-wine silk blouse, black trousers, sleek dark shoulder-length hair): she leans calmly against the dark walnut doorway frame with arms crossed, cold skeptical closed-lip expression glancing sideways, morning indoor lighting, ZERO text, ZERO watermarks.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC LIVING ROOM CAMERA, ZERO scene cuts, ZERO camera jumps, ZERO extra people entering frame, keep the exact living room with dark walnut TV console on the left, dark walnut sofa and coffee table on the right, and open 4-wing dark charcoal glass front door facing the horizontal alley unchanged. Standing in her burgundy silk blouse and black trousers, the young woman folds both arms neatly across her chest, tilts her chin slightly upward with a cool skeptical smirk, and speaks clearly in a crisp sarcastic Northern Vietnamese young woman's voice: \"Phòng anh chị khóa kín thế... người ngoài làm sao vào lấy được?\" Natural lip-sync strictly on her alone, quiet indoor room tone. Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/09_shot-09_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/09_shot-09_end.jpg"
+    },
+    {
+      "id": "shot-10",
+      "sceneType": "flow-video",
+      "zoomMode": "zoom-in",
+      "durationSec": 8,
+      "narration": "Minh: Linh, em nói thật đi... tiền đâu rồi? — Linh: Em không lấy... nhưng bốn giờ sáng nay mẹ xách túi đen đi đâu?!",
+      "dialogueSpeaker": "Minh & Linh",
+      "dialogueLine": "Em nói thật đi, tiền đâu rồi? — Em không lấy... nhưng bốn giờ sáng mẹ xách túi đen đi đâu?!",
+      "imagePrompt": "Vertical 9:16 dramatic 3-person living room confrontation with Thao left, Minh center, Linh tearful right.",
+      "refImages": [
+        "refs/ref_cast_series01.jpg",
+        "refs/ref_setC_living_room.jpg"
+      ],
+      "flowPrompt": "Smooth continuous transition from the exact start frame to the exact end frame. LOCKED STATIC WIDE 3-PERSON CAMERA keeping all three characters, the open empty dark-walnut box on the coffee table, TV console on left, sofa on right, and open 4-wing glass front door behind clearly in frame, ZERO scene cuts, ZERO sudden zooms. The woman in burgundy on the left keeps her arms crossed watching coldly with CLOSED SILENT LIPS throughout the entire clip. Exact timed two-person dialogue turn-taking: [0s-3.5s] ONLY the man in the center (dark charcoal turtleneck) looks sternly toward his wife on the right and moves his lips speaking heavily in a tense deep Northern Vietnamese male voice: \"Linh, em nói thật đi... tiền trong hộp đâu rồi?\" (the woman on the right keeps her lips closed with glistening tears). [4s-8s] The man stops speaking and closes his mouth looking stunned and conflicted; now ONLY the woman on the right (cream cardigan) leans slightly forward raising her clasped hands pleadingly and moves her lips speaking urgently through trembling tears in an emotional Northern Vietnamese female voice: \"Em không lấy... nhưng sáng nay bốn giờ, mẹ xách túi đen đi đâu?!\" Strictly no on-screen text, no subtitles, no background music.",
+      "shotImage": "shots/ep01/10_shot-10_start.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "endImage": "shots/ep01/10_shot-10_end.jpg"
+    }
+  ]
+}
