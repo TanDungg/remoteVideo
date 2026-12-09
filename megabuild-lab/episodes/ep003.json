@@ -1,0 +1,365 @@
+{
+  "episodeId": "ep003",
+  "title": "How Dubai Built an 828-Meter Skyscraper on Loose Desert Sand (Without It Toppling Over)",
+  "inventionName": "Burj Khalifa Buttressed Core & Desert Friction Pile Foundation",
+  "format": "documentary",
+  "renderMode": "flow",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "16:9",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "Hook: The Half-Million-Ton Needle Standing On Sand",
+      "chapterTitle": "INTRODUCTION // IMPOSSIBLE DESERT GIANT",
+      "durationSec": 22,
+      "narration": "Rising eight hundred twenty-eight meters straight out of the Arabian desert, the Burj Khalifa weighs half a million metric tons—more than a thousand fully loaded jumbo jets stacked nose to tail. Yet beneath downtown Dubai there is no solid granite bedrock at all, only loose coastal sand, weak sandstone, and super-salty groundwater. So how doesn't it sink or snap in half?",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic breathtaking wide 16:9 aerial daylight photograph of the gleaming silver-and-blue glass Burj Khalifa needle soaring dramatically above sunlit golden Dubai skyline with bright turquoise Persian Gulf ocean and golden desert dunes stretching to the far horizon, crisp sunlit documentary colors, zero text.",
+      "flowPrompt": "Sweeping cinematic aerial drone orbit gliding upward around the gleaming silver-blue glass spire of the Burj Khalifa towering over sunlit golden Dubai rooftops and turquoise coastal waters, vivid documentary cinematography.",
+      "shotImage": "shots/ep003/01_beat-01_burj-skyline.jpg",
+      "flowVideo": "flow/ep003/01_beat-01.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "828-METER DESERT SPIRE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "828 M",
+        "label": "World's Tallest Structure"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-02",
+      "label": "Why Ordinary Skyscraper Designs Fail At 800 Meters",
+      "chapterTitle": "CHAPTER 1 // THE DESERT GEOLOGY TRAP",
+      "durationSec": 21,
+      "narration": "When engineers in two thousand four were challenged to beat the world height record by more than three hundred meters, every textbook rule broke down. Below Dubai's streets sat meters of shifting marine sand above soft calcareous sandstone so weak you could crumble samples by hand—soaked in groundwater three times saltier than the open ocean, eager to eat steel rebar alive.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 bright scientific geological cross-section cutaway beneath sunlit golden Arabian desert sands showing loose yellow coastal sand over porous pale tan sandstone layers saturated with shimmering turquoise-blue salty groundwater far beneath the surface, crisp vivid documentary illustration, zero text.",
+      "flowPrompt": "Smooth steady camera glide descending along a crystal-clear sunlit desert geological cross-section revealing golden sand layers above porous sandstone strata shimmering with underground coastal saltwater.",
+      "shotImage": "shots/ep003/02_beat-02_desert-geology.jpg",
+      "flowVideo": "flow/ep003/02_beat-02.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "ZERO SOLID BEDROCK",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "500,000 T",
+        "label": "Total Tower Mass On Sand"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Iconic Tower Heights Compared (Meters)",
+        "items": [
+          {
+            "label": "Eiffel Tower (Paris)",
+            "value": 330,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Taipei 101 (Previous Record)",
+            "value": 508,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Burj Khalifa (Dubai)",
+            "value": 828,
+            "unit": "m",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-03",
+      "label": "192 Giant Concrete Friction Piles Gripping The Earth",
+      "chapterTitle": "CHAPTER 2 // ANCHORING INTO LOOSE SAND",
+      "durationSec": 22,
+      "narration": "Without bedrock to rest on, engineers turned to skin friction—the same grip that makes pulling a stake straight out of wet sand nearly impossible. Giant rotary rigs drilled one hundred ninety-two concrete piles, each one-point-five meters wide and fifty meters deep, locking the tower into the earth through immense side friction rather than standing on a single hard rock shelf.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic engineering cutaway photograph showing massive yellow rotary foundation drilling rigs on a bright sunlit Dubai desert construction site driving dozens of giant vertical concrete cylinder friction piles fifty meters deep into golden sand and layered tan sandstone, crisp vibrant daylight, zero text.",
+      "flowPrompt": "Slow sweeping engineering camera glide moving across tall yellow foundation drilling rigs sinking massive vertical cylindrical concrete friction piles deep beneath sunlit golden desert sand layers.",
+      "shotImage": "shots/ep003/03_beat-03_friction-piles.jpg",
+      "flowVideo": "flow/ep003/03_beat-03.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "192 FRICTION PILES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "50 M",
+        "label": "Depth Of Each Friction Pile"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-04",
+      "label": "The 3.7-Meter Y-Shaped Raft & Anti-Rust Electric Shield",
+      "chapterTitle": "CHAPTER 2 // ANCHORING INTO LOOSE SAND",
+      "durationSec": 22,
+      "narration": "Capping all one hundred ninety-two piles is a monolithic Y-shaped concrete raft three-point-seven meters thick—poured from twelve thousand five hundred cubic meters of ultra-dense waterproof concrete. Even smarter, engineers wired an active titanium cathodic protection system straight into the foundation, running a gentle continuous electrical current through the steel rebar that chemically stops corrosive salty groundwater from ever rusting it.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 elevated sunlit construction photography of a colossal Y-shaped reinforced concrete foundation mat grid packed with gleaming steel rebar lattices and heavy concrete boom pumps pouring dense concrete inside a massive excavated pit under bright blue Dubai skies, vivid natural colors, zero text.",
+      "flowPrompt": "Smooth elevated drone pan sweeping over a colossal Y-shaped steel rebar and wet concrete foundation mat as bright concrete pump booms distribute dense concrete across the sunlit excavation pit.",
+      "shotImage": "shots/ep003/04_beat-04_y-raft-mat.jpg",
+      "flowVideo": "flow/ep003/04_beat-04.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "TITANIUM ELECTRIC SHIELD",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "3.7 M",
+        "label": "Solid Concrete Raft Thickness"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-05",
+      "label": "The Genius Y-Shaped Buttressed Core",
+      "chapterTitle": "CHAPTER 3 // THE BUTTRESSED CORE",
+      "durationSec": 22,
+      "narration": "To hold eight hundred meters of steel and glass upright without wasting interior floor space on giant X-braces, structural engineer Bill Baker invented the buttressed core. Inspired by the three-petaled desert spider lily, a super-stiff hexagonal central concrete spine is braced by three sweeping concrete wings—so each wing acts like a giant tripod buttress preventing the other two from bending or twisting.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 top-down angled architectural photograph looking down along the iconic three-winged Y-shaped silver-and-blue glass profile of the Burj Khalifa rising from a sparkling turquoise lagoon plaza in bright golden sunshine, highlighting its crisp symmetrical three-wing tripod geometry, vivid colors, zero text.",
+      "flowPrompt": "Graceful slow aerial orbit tilting down across the striking symmetrical three-winged Y-shaped tower geometry rising from sunlit turquoise fountains and lush palm plazas below.",
+      "shotImage": "shots/ep003/05_beat-05_buttressed-core.jpg",
+      "flowVideo": "flow/ep003/05_beat-05.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "3-WING BUTTRESSED CORE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "3 WINGS",
+        "label": "Tripod Anti-Twist Concrete Spine"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-06",
+      "label": "Pumping Ice-Chilled Concrete At Night",
+      "chapterTitle": "CHAPTER 4 // CONCRETE AT 606 METERS",
+      "durationSec": 22,
+      "narration": "Building that massive concrete skeleton in Dubai's brutal fifty-degree desert summer created a chemistry crisis: hot sun cures wet concrete right inside delivery pipes, turning hoses into solid rock. Crews solved it by pouring strictly at night and replacing mixing water with tons of flaked ice—keeping every batch chilled below twenty-eight degrees Celsius as it raced skyward.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic twilight-blue construction site photograph at the base of the rising Burj Khalifa concrete tower showing glowing floodlit concrete mixer trucks, bright frosty ice-chilling silos, and gleaming steel high-pressure pumping pipelines climbing vertically up the illuminated facade against a deep cobalt evening sky, crisp vivid lighting, zero text.",
+      "flowPrompt": "Smooth atmospheric twilight tracking shot gliding past floodlit concrete mixer trucks and chilled pumping stations as high-pressure steel concrete pipes climb vertically up the brightly illuminated skyscraper core.",
+      "shotImage": "shots/ep003/06_beat-06_night-ice-concrete.jpg",
+      "flowVideo": "flow/ep003/06_beat-06.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "ICE-CHILLED NIGHT POURS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "50°C",
+        "label": "Summer Heat Beaten With Ice"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-07",
+      "label": "World Record: Pumping Liquid Stone 606 Meters Straight Up",
+      "chapterTitle": "CHAPTER 4 // CONCRETE AT 606 METERS",
+      "durationSec": 22,
+      "narration": "Even chilled concrete had to climb higher than any liquid stone in human history. Three custom ultra-high-pressure pumps roared at over two hundred bar—enough pressure to blast heavy concrete straight up steel pipes for forty minutes per batch, shattering every engineering record by pumping concrete continuously to a dizzying six hundred six meters above the desert floor.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic high-altitude sunlit construction photograph atop the open concrete deck of the towering Burj Khalifa six hundred meters in the sky, bright yellow tower cranes and workers in high-visibility vests guiding a steel concrete boom pouring gray liquid concrete with miniature clouds and Dubai coastline far below, vivid daylight, zero text.",
+      "flowPrompt": "Dizzying smooth aerial dolly shot gliding across the open high-altitude concrete deck six hundred meters above sunlit Dubai as bright yellow tower cranes swing overhead and crews pour fresh concrete.",
+      "shotImage": "shots/ep003/07_beat-07_606m-concrete-pump.jpg",
+      "flowVideo": "flow/ep003/07_beat-07.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "200-BAR VERTICAL PUMPS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "606 M",
+        "label": "World Record Concrete Pump"
+      },
+      "diagramType": "pressure-depth",
+      "diagramData": {
+        "title": "Vertical Concrete Pumping Records",
+        "items": [
+          {
+            "label": "Taipei 101 (2003)",
+            "value": 439,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Riva del Garda (1994)",
+            "value": 532,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Burj Khalifa (World Record)",
+            "value": 606,
+            "unit": "m",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-08",
+      "label": "Confusing Violent Wind With 27 Spiraling Setbacks",
+      "chapterTitle": "CHAPTER 5 // OUTSMARTING DESERT WINDS",
+      "durationSec": 22,
+      "narration": "At eight hundred meters, gravity isn't your deadliest enemy—wind is. Fast air racing past a tall flat skyscraper creates rhythmic alternating whirlpools called vortex shedding that can whip a tower sideways until it snaps. After over forty wind-tunnel tests, engineers sculpted twenty-seven spiraling setbacks up the wings, changing the building's width at every tier so wind vortices instantly shred themselves apart.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking sunlit architectural side-profile view of the Burj Khalifa's sleek silver-and-blue glass tiers stepping inward in twenty-seven dramatic spiraling setbacks against a vivid clear cerulean sky with subtle luminous white aerodynamic airflow ribbons curling gently and dispersing cleanly around the terraced edges, crisp documentary look, zero text.",
+      "flowPrompt": "Smooth rising aerial telephoto shot tracking upward along the twenty-seven spiraling glass-and-aluminum setbacks of the towering skyscraper as delicate sunlit wisps of cloud drift calmly past its tiered silhouette.",
+      "shotImage": "shots/ep003/08_beat-08_spiral-setbacks.jpg",
+      "flowVideo": "flow/ep003/08_beat-08.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "27 VORTEX-BREAKING TIERS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "27 TIERS",
+        "label": "Spiral Setbacks Confuse Wind"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-09",
+      "label": "The 200-Meter Steel Spire Jacked Out Like A Telescope",
+      "chapterTitle": "CHAPTER 5 // OUTSMARTING DESERT WINDS",
+      "durationSec": 21,
+      "narration": "Above six hundred meters, concrete became far too heavy and slow to lift, so the final two hundred meters switched to a four-thousand-ton structural steel spire. Rather than dangling giant steel beams from precarious rooftop cranes in gale-force gusts, crews bolted the spire together right inside the top of the tower—then hydraulically jacked the entire needle straight up through the roof like a telescope.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic sunlit engineering view looking slightly upward at the gleaming tapered structural steel spire needle emerging cleanly from the top glass crown of the Burj Khalifa high above bright puffy white clouds and sparkling turquoise coastline below, crisp sharp metallic detail, zero text.",
+      "flowPrompt": "Sweeping dramatic aerial climb rising smoothly past the gleaming metallic pinnacle crown as the towering slender steel spire stretches upward into crisp sunlit sky above white clouds.",
+      "shotImage": "shots/ep003/09_beat-09_steel-spire.jpg",
+      "flowVideo": "flow/ep003/09_beat-09.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "TELESCOPIC STEEL SPIRE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "4,000 T",
+        "label": "Spire Jacked Up From Inside"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-10",
+      "label": "Testing Sway, Heat Shielding & A 15-Million-Gallon Oasis",
+      "chapterTitle": "CHAPTER 6 // LIVING INSIDE THE CLOUDS",
+      "durationSec": 22,
+      "narration": "Even in fierce desert gales, those twenty-seven spiral setbacks slash wind forces so dramatically that the spire tip gently sways only around one-point-five to two meters—so smoothly guests never feel a thing. Meanwhile, twenty-four thousand reflective glass panels bounce away scorching desert heat, while air conditioners condense fifteen million gallons of fresh water from humid air every year to irrigate the parks below.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 gleaming close-up sunlit architectural view of the Burj Khalifa's sparkling curved silver-blue reflective double-glazed glass curtain wall shimmering with crisp sky reflections beside lush bright emerald-green landscaped palm gardens and turquoise fountain pools sparkling below in golden daylight, zero text.",
+      "flowPrompt": "Smooth cinematic glide descending gently along gleaming sun-reflective silver-blue skyscraper glass panels revealing vibrant green palm gardens and sparkling turquoise water pools far below.",
+      "shotImage": "shots/ep003/10_beat-10_glass-oasis.jpg",
+      "flowVideo": "flow/ep003/10_beat-10.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "SOLAR & WATER HARVEST",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "15 M GAL",
+        "label": "AC Water Recycled Per Year"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Peak Wind Sway At 828m Altitude",
+        "items": [
+          {
+            "label": "Straight Box Tower",
+            "value": 4.5,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Simple Tapered Tower",
+            "value": 2.8,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Burj 27-Setback Spiral",
+            "value": 1.5,
+            "unit": "m",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-11",
+      "label": "World's Fastest Double-Deck Elevators & Lightning Defense",
+      "chapterTitle": "CHAPTER 6 // LIVING INSIDE THE CLOUDS",
+      "durationSec": 22,
+      "narration": "Moving thirty-five thousand people inside a vertical city requires fifty-seven elevators—including high-speed double-deck cabins rocketing upward at ten meters per second, carrying visitors past one hundred twenty-four floors in less than one minute. And at the very tip, a dedicated lightning arrestor grid safely channels massive desert storm bolts straight down through the steel rebar into the damp earth below.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking panoramic view from the sunlit glass sky observation deck near the summit of the Burj Khalifa looking out over glittering golden Dubai skyscrapers, winding blue canals, and sunlit cloud tops far below with crisp gleaming stainless steel and glass interior framing, vivid daylight, zero text.",
+      "flowPrompt": "Smooth wide interior-to-exterior gimbal glide along the gleaming panoramic glass observation deck high above the clouds overlooking sparkling sunlit Dubai skyscrapers and blue coastline below.",
+      "shotImage": "shots/ep003/11_beat-11_observation-deck.jpg",
+      "flowVideo": "flow/ep003/11_beat-11.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "10 M/S SKY ELEVATORS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "10 M/S",
+        "label": "Double-Deck Elevator Speed"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-12",
+      "label": "Conclusion: Rewriting The Rules Of Vertical Gravity",
+      "chapterTitle": "CONCLUSION // ENGINEERING THE IMPOSSIBLE",
+      "durationSec": 21,
+      "narration": "From friction piles gripping loose desert sand and electric rust shields underground to ice-chilled concrete and wind-confusing spirals in the clouds, the Burj Khalifa proved humanity doesn't need bedrock to touch the sky—just smarter physics. What once seemed structurally impossible now defines an entire city's horizon. Subscribe to MegaBuild Lab to uncover the next impossible structure on Earth.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking golden-hour sunset aerial panorama of the entire illuminated Burj Khalifa soaring majestically above glowing warm-gold Downtown Dubai, sparkling turquoise fountain lagoons, and radiant amber-and-violet desert sunset clouds stretching to the horizon, zero text.",
+      "flowPrompt": "Majestic slow aerial pull-back at golden sunset as the towering illuminated silver-and-gold spire of the Burj Khalifa glows radiantly above Downtown Dubai's sparkling lagoons and amber desert horizon.",
+      "shotImage": "shots/ep003/12_beat-12_sunset-spire.jpg",
+      "flowVideo": "flow/ep003/12_beat-12.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "$1.5 BILLION SKY ICON",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "163",
+        "label": "Habitable Floors In The Sky"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    }
+  ]
+}

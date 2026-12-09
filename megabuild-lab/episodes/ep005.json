@@ -1,0 +1,365 @@
+{
+  "episodeId": "ep005",
+  "title": "How the Netherlands Built Two Eiffel-Tower Gates to Hold Back the North Sea (Below Sea Level)",
+  "inventionName": "Maeslantkering & Delta Works — Autonomous North Sea Storm Surge Barriers",
+  "format": "documentary",
+  "renderMode": "flow",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "16:9",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "Hook: Two Floating Eiffel-Tower Arms Guarding A Sunken Country",
+      "chapterTitle": "INTRODUCTION // HOLDING BACK AN OCEAN",
+      "durationSec": 22,
+      "narration": "Nearly a third of the Netherlands sits completely below sea level—with millions of people living, farming, and driving up to six-point-seven meters underneath the surface of the raging North Sea. Guarding the giant shipping entrance to Rotterdam are two colossal white steel arms, each longer than the Eiffel Tower, ready to swing out automatically and lock an entire ocean outside the gate.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic breathtaking wide 16:9 daylight aerial photograph of the Maeslantkering storm surge barrier near Rotterdam in the Netherlands, showing its two colossal curved white steel truss arms parked in concrete dry docks on opposite banks of a wide sparkling deep-blue shipping canal where a massive cargo ship sails cleanly between them toward the North Sea, crisp bright sunlit documentary colors, zero text.",
+      "flowPrompt": "Sweeping cinematic aerial drone glide over the wide sunlit Rotterdam shipping canal framed by the two gigantic white steel Eiffel-tower-sized curved truss arms of the Maeslantkering storm barrier as a huge container vessel cruises between the concrete docks toward the North Sea.",
+      "shotImage": "shots/ep005/01_beat-01_maeslantkering-aerial.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "MAESLANTKERING SEA GATES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "-6.7 M",
+        "label": "Lowest Dutch Land Below Sea"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-02",
+      "label": "The 1953 Storm Disaster That Changed Engineering Forever",
+      "chapterTitle": "CHAPTER 1 // THE NIGHT THE SEA BROKE IN",
+      "durationSec": 22,
+      "narration": "On a freezing night in February nineteen fifty-three, a violent North Sea hurricane collided with a spring high tide, driving a towering wall of seawater straight over centuries-old earthen Dutch dikes. In just hours, more than one hundred fifty dikes collapsed, drowning nearly two thousand square kilometers of farmland and killing over eighteen hundred people. The Netherlands vowed never again.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic moody storm-coastline photograph of towering dark turquoise-gray North Sea storm waves crashing explosively with high white sea spray against a fortified Dutch stone-and-concrete coastal seawall levee protecting bright green flat polder farmland and brick villages sitting visibly lower on the landward side, intense realistic documentary lighting, zero text.",
+      "flowPrompt": "Dramatic aerial tracking shot gliding along a fortified Dutch stone coastal seawall as massive white-capped North Sea storm waves crash against the outer armored slope while flat emerald-green farmland sits visibly lower behind the dike.",
+      "shotImage": "shots/ep005/02_beat-02_north-sea-storm-dike.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "THE 1953 DELTA PLEDGE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "1953",
+        "label": "Catastrophe That Launched Delta Works"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Steel Mass: Maeslantkering vs. Eiffel Tower",
+        "items": [
+          {
+            "label": "Eiffel Tower (Paris)",
+            "value": 7300,
+            "unit": "t",
+            "highlight": false
+          },
+          {
+            "label": "One Maeslantkering Gate Arm",
+            "value": 15000,
+            "unit": "t",
+            "highlight": false
+          },
+          {
+            "label": "Both Maeslantkering Gates",
+            "value": 30000,
+            "unit": "t",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-03",
+      "label": "Why Rotterdam Couldn't Just Build A Solid Dam",
+      "chapterTitle": "CHAPTER 2 // THE ROTTERDAM SHIPPING DILEMMA",
+      "durationSec": 22,
+      "narration": "Across most southern estuaries, Dutch engineers built the mighty Delta Works—giant concrete dams and sluice barriers sealing off the coast. Yet Rotterdam's New Waterway posed an impossible riddle: it is Europe's busiest maritime gateway, handling tens of thousands of mega-container ships every year. Building a fixed wall or narrow lock would strangle the entire European economy overnight.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 vibrant daylight aerial photograph of the colossal Port of Rotterdam shipping channel bustling with gigantic colorful container vessels, sleek tugboats, towering blue-and-yellow port gantry cranes, and endless neat shipping container terminals stretching toward the sparkling open North Sea horizon, crisp documentary clarity, zero text.",
+      "flowPrompt": "Sweeping wide aerial drone pan across the bustling Port of Rotterdam shipping waterway as colossal container ships glide smoothly past towering port cranes and vibrant shipping docks toward the open sunlit North Sea.",
+      "shotImage": "shots/ep005/03_beat-03_rotterdam-port-channel.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "360-METER OPEN CHANNEL",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "360 M",
+        "label": "Wide Unobstructed Ship Channel"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-04",
+      "label": "Two Curved Floating Steel Walls Each 210 Meters Wide",
+      "chapterTitle": "CHAPTER 2 // THE ROTTERDAM SHIPPING DILEMMA",
+      "durationSec": 22,
+      "narration": "The solution became one of the largest moving machines ever built by humankind: the Maeslantkering. Instead of blocking the channel, engineers parked two massive curved hollow steel retaining walls—each two hundred ten meters wide and twenty-two meters tall—inside dry docks on opposite riverbanks, leaving the entire three-hundred-sixty-meter waterway completely wide open on calm days.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 crisp architectural close-up aerial photograph of one gigantic curved white-painted hollow steel sector gate of the Maeslantkering barrier resting inside its massive sunlit concrete dry dock alongside the blue Rotterdam canal, highlighting its towering twenty-two-meter curved steel skin plate and vast triangular tubular white steel space-frame truss arms, vivid daylight, zero text.",
+      "flowPrompt": "Smooth elevated drone orbit circling one colossal curved white steel Maeslantkering sector gate parked inside its concrete dock beside sparkling blue canal water, showcasing its gigantic triangular tubular steel truss network.",
+      "shotImage": "shots/ep005/04_beat-04_curved-steel-gate.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "210-METER SECTOR GATES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "210 M",
+        "label": "Width Of Each Curved Sea Gate"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-05",
+      "label": "World's Largest Ball-And-Socket Joint Weighing 680 Tons",
+      "chapterTitle": "CHAPTER 3 // THE 680-TON STEEL HINGE",
+      "durationSec": 22,
+      "narration": "Every drop of furious North Sea storm pressure slamming against those giant curved gates funnels straight backward through two hundred thirty-seven-meter truss arms into a single mind-blowing pivot on each shore. Engineers forged the world's largest ball-and-socket joints—ten-meter-wide solid cast-steel spheres weighing six hundred eighty metric tons each—so the gates can swing smoothly horizontally AND sink vertically like a giant human shoulder.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic close-up engineering photograph of the colossal ten-meter-diameter gleaming white-and-steel spherical ball-and-socket pivot joint of the Maeslantkering anchored inside a massive reinforced concrete abutment block where enormous white tubular steel truss beams converge into the giant precision-machined steel sphere, bright crisp daylight, zero text.",
+      "flowPrompt": "Slow majestic camera arc gliding around the gigantic ten-meter spherical steel ball-and-socket pivot joint anchored in colossal reinforced concrete where huge white tubular truss beams meet at the shore abutment.",
+      "shotImage": "shots/ep005/05_beat-05_ball-socket-joint.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "10-METER BALL JOINT",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "680 T",
+        "label": "Weight Of Each Steel Ball Pivot"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-06",
+      "label": "How The Gates Float Out, Flood, And Lock Onto The Seabed",
+      "chapterTitle": "CHAPTER 4 // FLOATING & SINKING 30,000 TONS",
+      "durationSec": 22,
+      "narration": "When a major storm surge hits, the dry docks flood with water so the hollow steel gates naturally float off their concrete beds like giant curved ships. Huge electric rail locomotives drive both arms slowly across the canal until they nearly kiss at the center. Then internal valves open—flooding the hollow chambers with river water so both gates sink gently onto concrete sill blocks resting seventeen meters below.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking sunlit-through-storm-clouds aerial photograph of the two massive curved white steel gates of the Maeslantkering swung fully across the churning blue-gray Rotterdam waterway nearly meeting in the exact center to seal off the surging North Sea on one side from calm dark river water on the inland side, dramatic foam ripples, zero text.",
+      "flowPrompt": "Sweeping dramatic high aerial shot watching the two colossal curved white steel Maeslantkering barrier arms swinging slowly inward across the churning Rotterdam shipping canal until they meet in the center to seal out the surging North Sea.",
+      "shotImage": "shots/ep005/06_beat-06_gates-closing-center.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "FLOAT-AND-SINK CLOSURE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "350 MN",
+        "label": "Ocean Force Held Back Safely"
+      },
+      "diagramType": "pressure-depth",
+      "diagramData": {
+        "title": "Water Level Difference Held Back",
+        "items": [
+          {
+            "label": "Normal North Sea High Tide",
+            "value": 1.1,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Auto-Close Trigger Level",
+            "value": 3.0,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Max Design Storm Surge",
+            "value": 5.0,
+            "unit": "m",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-07",
+      "label": "Zero Human Error: The Autonomous Storm Computer BOS",
+      "chapterTitle": "CHAPTER 4 // FLOATING & SINKING 30,000 TONS",
+      "durationSec": 21,
+      "narration": "Closing Rotterdam's shipping lifeline costs millions of dollars per hour—yet hesitating by even thirty minutes could flood a million homes. To remove human hesitation completely, the Maeslantkering is operated by an autonomous computer brain called BOS. Connected directly to North Sea weather buoys and river sensors, the instant predicted storm water exceeds three meters above normal, the computer closes both giant gates automatically.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 sleek modern high-tech Dutch coastal storm control room overlooking the white steel truss arms of the Maeslantkering through panoramic floor-to-ceiling glass windows, showing glowing curved digital radar weather maps, blue hydrodynamic wave graphs, and clean illuminated status consoles with zero readable text, crisp realistic architectural lighting.",
+      "flowPrompt": "Smooth modern dolly glide across a sleek glass-walled Dutch hydraulic control center displaying glowing blue storm-tide wave visualizations as the giant white steel barrier arms stretch outside the panoramic windows.",
+      "shotImage": "shots/ep005/07_beat-07_autonomous-control.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "AUTONOMOUS BOS COMPUTER",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "+3.0 M",
+        "label": "Auto-Trigger Storm Threshold"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-08",
+      "label": "Oosterschelde: 62 Giant Sliding Gates Saving Marine Life",
+      "chapterTitle": "CHAPTER 5 // THE ENTIRE DELTA SHIELD",
+      "durationSec": 22,
+      "narration": "South of Rotterdam stands the Maeslantkering's mighty sister megastructure: the nine-kilometer-long Oosterschelde Storm Surge Barrier. Originally planned as a solid concrete dam, Dutch engineers redesigned it to preserve priceless saltwater mussel beds and tidal ecosystems. Sixty-five colossal concrete piers—each weighing eighteen thousand tons—hold sixty-two giant steel sluice gates that stay open to ocean tides daily and slam shut only during fierce storms.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking sunlit aerial panorama of the nine-kilometer-long Oosterschelde Storm Surge Barrier stretching straight across sparkling turquoise Dutch coastal waters, displaying a dramatic repeating row of massive gray concrete bridge piers holding gleaming wide steel hydraulic sluice gates lifted above shimmering ocean currents with a bright highway running across the top, crisp vivid daylight, zero text.",
+      "flowPrompt": "Sweeping dramatic aerial tracking flight gliding swiftly along the monumental repeating concrete piers and gleaming steel sluice gates of the nine-kilometer Oosterschelde storm barrier spanning sparkling turquoise Dutch tidal waters.",
+      "shotImage": "shots/ep005/08_beat-08_oosterschelde-barrier.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "62 TIDAL SLUICE GATES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "9 KM",
+        "label": "Oosterschelde Sea Barrier Span"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-09",
+      "label": "The Hidden Underground Battle: Pumping A Sunken Nation Dry",
+      "chapterTitle": "CHAPTER 5 // THE ENTIRE DELTA SHIELD",
+      "durationSec": 22,
+      "narration": "Even with ocean walls standing guard outside, rainwater and groundwater seepage never stop trying to refill the sunken Dutch polders from below. Across the country, thousands of kilometers of geometric drainage canals feed hundreds of massive modern electric pumping stations—descendants of historic Dutch windmills—continuously lifting millions of liters of water uphill every minute and discharging it back out into the North Sea.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 crisp sunlit Dutch landscape aerial view showing vibrant emerald-green geometric polder farmland, colorful tulip strips, and neat grid drainage canals sitting visibly lower than an elevated river embankment with a gleaming modern concrete-and-glass pumping station lifting foaming water smoothly up into the high sea-level canal beside a classic traditional wooden windmill on the horizon, zero text.",
+      "flowPrompt": "Smooth sunlit aerial glide soaring over neat geometric emerald Dutch polder fields and blue drainage canals leading to a modern coastal pumping station lifting clear water uphill over the dike toward the sparkling North Sea.",
+      "shotImage": "shots/ep005/09_beat-09_polder-pumping-grid.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "24/7 POLDER PUMPING GRID",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "3,700 KM",
+        "label": "Primary Dutch Flood Dikes"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Share Of Population Living In Flood Zones",
+        "items": [
+          {
+            "label": "United States",
+            "value": 13,
+            "unit": "%",
+            "highlight": false
+          },
+          {
+            "label": "Japan",
+            "value": 24,
+            "unit": "%",
+            "highlight": false
+          },
+          {
+            "label": "The Netherlands",
+            "value": 60,
+            "unit": "%",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-10",
+      "label": "Room For The River: Making Space Instead Of Building Higher Walls",
+      "chapterTitle": "CHAPTER 6 // ENGINEERING FOR RISING SEAS",
+      "durationSec": 22,
+      "narration": "With global sea levels climbing and river floods intensifying, Dutch engineers realized taller concrete walls alone won't last forever. Their latest breakthrough is called Room for the River: deliberately excavating deep auxiliary flood channels, lowering floodplains, and designing amphibious floating neighborhoods that rise harmlessly with floodwater—working alongside nature's physics rather than fighting every wave with brute force.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 bright sunny aerial photograph of a modern Dutch Room-for-the-River green bypass channel curving gracefully past a picturesque historic city with lush terraced riverside flood parks, graceful white arched pedestrian bridges, and sleek contemporary wooden floating canal homes moored safely on shimmering blue water, vivid documentary daylight, zero text.",
+      "flowPrompt": "Graceful aerial drone pan soaring over a sunlit green Dutch flood-bypass river park framed by elegant white pedestrian bridges and contemporary floating water homes resting calmly along sparkling blue channels.",
+      "shotImage": "shots/ep005/10_beat-10_room-for-the-river.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "ROOM FOR THE RIVER",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "1 IN 10,000",
+        "label": "Year Storm Protection Standard"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-11",
+      "label": "Storm Pia 2023: The Real-World Battle Test",
+      "chapterTitle": "CHAPTER 6 // ENGINEERING FOR RISING SEAS",
+      "durationSec": 21,
+      "narration": "In December two thousand twenty-three, howling gale Storm Pia roared across the North Sea—pushing surge levels past three meters and triggering all six major Dutch storm surge barriers simultaneously for the very first time in history. Without a single manual override, the Maeslantkering's two Eiffel-Tower arms swung shut in the dark, absorbed millions of tons of ocean fury, and kept Rotterdam completely dry.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic twilight-blue storm photograph of the illuminated white steel curved arms of the Maeslantkering locked firmly together across the raging white-capped Rotterdam shipping channel under dramatic floodlights and stormy cobalt clouds as surging ocean foam slams harmlessly against the outer curved steel barrier while calm lights of Rotterdam glow safely inland, zero text.",
+      "flowPrompt": "Dramatic cinematic twilight aerial orbit over the floodlit white steel Maeslantkering arms locked shut across foaming storm waves as raging North Sea swells break harmlessly against the curved steel shield guarding glowing Rotterdam behind.",
+      "shotImage": "shots/ep005/11_beat-11_storm-pia-test.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "2023 ALL-BARRIER LOCK",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "6 / 6",
+        "label": "Barriers Locked Simultaneously"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-12",
+      "label": "Conclusion: The Country That Out-Engineered The Ocean",
+      "chapterTitle": "CONCLUSION // ENGINEERING THE IMPOSSIBLE",
+      "durationSec": 21,
+      "narration": "From six-hundred-eighty-ton steel ball joints and autonomous floating sea gates to nine-kilometer tidal barriers and self-draining polder cities, the Netherlands turned Europe's most flood-prone delta into the safest coastal fortress on Earth. There's an old Dutch saying: God created the world, but the Dutch created the Netherlands. Subscribe to MegaBuild Lab to uncover the next impossible megastructure on Earth.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking golden-hour sunset aerial panorama looking over the gleaming curved white steel arms of the Maeslantkering glowing warmly in amber sunlight where the vast shimmering golden North Sea meets lush green Dutch coastline and the glittering skyline of Rotterdam on the horizon, vivid cinematic documentary look, zero text.",
+      "flowPrompt": "Majestic slow aerial pull-back at golden sunset as the gleaming white steel truss arms of the Maeslantkering glow warmly between the radiant amber North Sea and the glittering Dutch horizon.",
+      "shotImage": "shots/ep005/12_beat-12_netherlands-sunset.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "SEVEN WONDERS OF ENGINEERING",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "17 M+",
+        "label": "People Shielded From The Sea"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    }
+  ]
+}

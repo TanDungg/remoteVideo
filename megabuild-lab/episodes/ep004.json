@@ -1,0 +1,365 @@
+{
+  "episodeId": "ep004",
+  "title": "How Switzerland Drilled a 57 KM Tunnel Straight Under the Alps (And Survived 46°C Mountain Rock)",
+  "inventionName": "Gotthard Base Tunnel — 57 KM Deep Alpine Twin-Bore Rail Tunnel",
+  "format": "documentary",
+  "renderMode": "flow",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "16:9",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "Hook: 57 KM Straight Under 2,300 Meters Of Solid Alps",
+      "chapterTitle": "INTRODUCTION // PIERCING THE ALPS",
+      "durationSec": 22,
+      "narration": "Every day, sleek Swiss bullet trains blast at two hundred fifty kilometers per hour straight through the heart of Europe's tallest mountain barrier—cruising completely flat for fifty-seven kilometers under two thousand three hundred meters of solid Alpine granite. It is the longest and deepest railway tunnel ever built on Earth, taking seventeen years and twelve billion dollars to carve through living stone.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic breathtaking wide 16:9 daylight aerial photograph of a sleek red-and-white Swiss high-speed passenger train emerging dramatically from twin modern concrete railway tunnel portals carved directly into the base of towering snow-capped Swiss Alpine granite peaks beside lush emerald valleys and bright clear blue sky, vivid documentary colors, zero text.",
+      "flowPrompt": "Sweeping cinematic aerial drone tracking shot gliding toward twin concrete Alpine rail tunnel portals as a sleek red-and-white Swiss high-speed train bursts cleanly out of the massive snow-capped granite mountainside into sunlit green valley scenery, crisp documentary cinematography.",
+      "shotImage": "shots/ep004/01_beat-01_alps-portal.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "57 KM ALPINE BASE TUNNEL",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "57 KM",
+        "label": "World's Longest Rail Tunnel"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-02",
+      "label": "Why Climbing Over The Alps Choked European Freight",
+      "chapterTitle": "CHAPTER 1 // THE MOUNTAIN BOTTLENECK",
+      "durationSec": 22,
+      "narration": "For over a century, trains crossing between northern Europe and Italy had to climb more than a thousand meters up winding spiral bridges and steep mountain grades through the freezing Gotthard Pass. Heavy freight trains needed up to three locomotives just to crawl uphill, forcing millions of diesel trucks onto fragile alpine highways and choking the main trade artery of an entire continent.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 sunlit aerial photograph of an old curved stone viaduct railway winding steeply up rugged snow-dusted Swiss Alpine cliffs with a long freight train pulled by multiple red locomotives climbing alongside a packed serpentine mountain highway filled with cargo trucks, bright vivid natural daylight, zero text.",
+      "flowPrompt": "Smooth aerial dolly shot tracking a heavy multi-locomotive freight train climbing slowly up a steep winding Swiss mountain stone viaduct beside twisting alpine highway traffic under bright alpine sunshine.",
+      "shotImage": "shots/ep004/02_beat-02_steep-alpine-pass.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "FLAT VALLEY-TO-VALLEY RAIL",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "1,150 M",
+        "label": "Old Mountain Climb Eliminated"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "World's Longest Rail Tunnels (KM)",
+        "items": [
+          {
+            "label": "Channel Tunnel (UK–France)",
+            "value": 50.5,
+            "unit": "km",
+            "highlight": false
+          },
+          {
+            "label": "Seikan Tunnel (Japan)",
+            "value": 53.9,
+            "unit": "km",
+            "highlight": false
+          },
+          {
+            "label": "Gotthard Base Tunnel (Switzerland)",
+            "value": 57.1,
+            "unit": "km",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-03",
+      "label": "Four 410-Meter Steel Dragons Chewing Solid Granite",
+      "chapterTitle": "CHAPTER 2 // THE 410-METER BORING MACHINES",
+      "durationSec": 22,
+      "narration": "To punch two flat parallel tubes straight through the roots of the Alps, Switzerland unleashed four colossal gripper tunnel boring machines—each stretching four hundred ten meters long like an underground steel factory. Spinning nearly ten-meter-wide cutterheads studded with hardened tungsten-carbide roller discs, these mechanical giants crushed solid Swiss gneiss and granite at up to forty meters per day.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic well-lit underground engineering photograph inside a massive excavated granite cavern showing the gigantic ten-meter-wide circular steel cutterhead of a bright yellow-and-blue Swiss Tunnel Boring Machine studded with gleaming tungsten roller discs pressing against freshly fractured sparkling gray granite rock under crisp bright work floodlights, zero text.",
+      "flowPrompt": "Slow dramatic dolly-in toward a massive circular yellow-and-steel Tunnel Boring Machine cutterhead rotating steadily against glistening wet alpine granite rock inside a brightly floodlit cavern as hydraulic grippers brace against the tunnel walls.",
+      "shotImage": "shots/ep004/03_beat-03_tbm-cutterhead.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "410-METER GRIPPER TBMs",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "410 M",
+        "label": "Length Of Each Boring Machine"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-04",
+      "label": "The 2,300-Meter Overburden Crushing Trap",
+      "chapterTitle": "CHAPTER 3 // CRUSHING MOUNTAIN PRESSURE",
+      "durationSec": 22,
+      "narration": "More than two kilometers beneath the snowy peak of Piz Vatgira, engineers encountered physics that normally only happens deep inside Earth's crust. Two thousand three hundred meters of overhead mountain rock pressed down with over sixty megapascals of sheer crushing stress—causing solid rock walls to bulge inward like cold modeling clay and violently snap rigid steel support arches in half.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic scientific mountain cutaway illustration slicing cleanly through towering snow-capped Swiss Alps down two thousand three hundred meters of dense layered gray granite strata to reveal two tiny glowing circular concrete tunnel rings deep at the mountain base resisting intense converging subterranean rock pressure, bright crisp documentary clarity, zero text.",
+      "flowPrompt": "Steady vertical descending camera glide down a crisp geological mountain cutaway from sunlit snowy Alpine peaks deep through massive layered granite rock to twin glowing illuminated railway tubes buried two kilometers underground.",
+      "shotImage": "shots/ep004/04_beat-04_mountain-overburden.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "2,300 M ROCK OVERBURDEN",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "2,300 M",
+        "label": "Solid Rock Overhead Depth"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-05",
+      "label": "Telescoping Steel Rings That Yield Instead Of Breaking",
+      "chapterTitle": "CHAPTER 3 // CRUSHING MOUNTAIN PRESSURE",
+      "durationSec": 22,
+      "narration": "Fighting a two-kilometer mountain head-on with rigid steel was impossible—so Swiss engineers flipped the rulebook and designed steel arches meant to slide. Inside the softest squeezing fault zones, crews installed sliding telescoping steel ring beams with built-in friction clamps that deliberately shrank inward by up to seventy centimeters, letting the mountain relax safely before spraying thick final concrete.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 sharp underground construction photograph inside a cavernous curved Alpine tunnel showing heavy overlapping circular curved steel I-beam support arches locked with gleaming sliding friction clamps and reinforced wire mesh being sprayed with thick wet gray shotcrete by a bright yellow robotic concrete boom under crisp bright tunnel LED lights, zero text.",
+      "flowPrompt": "Smooth forward tracking glide through a brilliantly lit curved underground Alpine tunnel lined with heavy circular telescoping steel arch ribs as a yellow robotic nozzle smoothly sprays gray shotcrete across the reinforced rock wall.",
+      "shotImage": "shots/ep004/05_beat-05_yielding-steel-arches.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "YIELDING STEEL ARCH RINGS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "70 CM",
+        "label": "Controlled Rock Squeeze Allowance"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-06",
+      "label": "Surviving 46°C Geothermal Rock Heat Underground",
+      "chapterTitle": "CHAPTER 4 // THE 46°C GEOTHERMAL FURNACE",
+      "durationSec": 22,
+      "narration": "Pressure wasn't the only killer deep beneath the Alps—heat was. At two thousand three hundred meters below the surface, Earth's natural geothermal gradient heated the surrounding granite to a scorching forty-six degrees Celsius, with humidity nearing one hundred percent. Without intervention, tunnel workers could collapse from heatstroke within minutes, and diesel electronics would overheat and fail.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 atmospheric underground engineering photograph deep inside a warm mist-shrouded Alpine rock tunnel showing gigantic overhead silver insulated industrial chilled-air ventilation ducts blasting crisp cool airflow past glowing yellow work lamps and engineers in yellow hard hats and high-visibility vests inspecting wet steaming granite walls, vivid crisp lighting, zero text.",
+      "flowPrompt": "Steady tracking shot gliding down a brightly lit deep mountain tunnel beneath gigantic overhead silver chilled-air ventilation ducts pushing cool mist past engineers in yellow hard hats inspecting warm glistening granite walls.",
+      "shotImage": "shots/ep004/06_beat-06_geothermal-cooling.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "46°C GEOTHERMAL COOLING",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "46°C",
+        "label": "Raw Underground Rock Heat"
+      },
+      "diagramType": "pressure-depth",
+      "diagramData": {
+        "title": "Rock Temperature vs. Alpine Depth",
+        "items": [
+          {
+            "label": "500 m Depth (Portal Zone)",
+            "value": 21,
+            "unit": "°C",
+            "highlight": false
+          },
+          {
+            "label": "1,400 m Depth (Mid Alps)",
+            "value": 34,
+            "unit": "°C",
+            "highlight": false
+          },
+          {
+            "label": "2,300 m Depth (Piz Vatgira)",
+            "value": 46,
+            "unit": "°C",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-07",
+      "label": "The Piora Mulde Sugar-Rock & Pressurized Water Scare",
+      "chapterTitle": "CHAPTER 4 // THE 46°C GEOTHERMAL FURNACE",
+      "durationSec": 22,
+      "narration": "Midway through planning, geologists feared one catastrophic trap: the Piora Mulde, a fault pocket packed with powdery dolomite crushed as fine as granulated sugar and pressurized with groundwater at one hundred fifty bar—strong enough to blast a boring machine backward. By drilling exploratory test bores deep ahead of the main route, engineers discovered solid dry marble right at tunnel level, dodging disaster.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic underground geotechnical scene showing a sleek precision hydraulic core-drilling rig inside a brightly lit Alpine probe gallery extracting long gleaming cylindrical white marble and gray granite rock core samples arranged neatly in steel inspection trays while fine pressurized water sprays safely from a sealed steel valve, crisp documentary lighting, zero text.",
+      "flowPrompt": "Smooth close-up engineering pan across a hydraulic core-drilling rig inside a bright Alpine probe tunnel examining freshly extracted cylindrical white marble and gray granite rock core samples beside precision steel gauges.",
+      "shotImage": "shots/ep004/07_beat-07_piora-core-drilling.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "150-BAR FAULT PROBE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "150 BAR",
+        "label": "Water Pressure Dodged Safely"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-08",
+      "label": "Recycling 28 Million Tons Of Mountain Into Concrete",
+      "chapterTitle": "CHAPTER 5 // ZERO-WASTE MEGA-LOGISTICS",
+      "durationSec": 22,
+      "narration": "Digging one hundred fifty-two kilometers of total tubes, shafts, and side passages produced twenty-eight million metric tons of excavated rock—enough to build five Great Pyramids of Giza. Rather than hauling millions of dump trucks through quiet Swiss valleys, engineers built high-speed conveyor belts that crushed clean granite straight out of the tunnel into graded aggregate, turning the mountain itself into its own concrete walls.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 bright sunlit Swiss Alpine industrial engineering panorama showing massive enclosed high-speed conveyor belts emerging from a mountainside tunnel portal feeding crushed sparkling gray granite straight into a gleaming modern concrete batching plant and rows of neatly stacked curved precast concrete tunnel ring segments against emerald green alpine slopes, vivid daylight, zero text.",
+      "flowPrompt": "Sweeping sunlit aerial glide following long enclosed conveyor belts carrying crushed gray alpine granite from the mountainside portal straight into a huge concrete batching facility lined with curved precast concrete tunnel segments.",
+      "shotImage": "shots/ep004/08_beat-08_rock-recycling-plant.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "28M TONS RECYCLED ROCK",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "28 M T",
+        "label": "Excavated Alps Reused On Site"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-09",
+      "label": "Laser-Guided Breakthrough Accurate To 8 Centimeters",
+      "chapterTitle": "CHAPTER 5 // ZERO-WASTE MEGA-LOGISTICS",
+      "durationSec": 22,
+      "narration": "To slash construction time from fifty years down to seventeen, crews attacked the mountain simultaneously from five separate access points—including an eight-hundred-meter vertical elevator shaft dropped straight through the village of Sedrun. Guided by GPS surface stations, gyroscopic theodolites, and underground laser beams, when boring machine Sissi finally smashed through the last rock wall in two thousand ten, the alignment error across thirty kilometers was just eight centimeters.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 celebratory dramatic underground engineering moment as the colossal circular steel cutterhead of a Tunnel Boring Machine breaks cleanly through the final wall of fractured gray granite into a brilliantly floodlit waiting cavern, dust shimmering in crisp golden-white beams while cheering Swiss tunnel engineers in bright yellow hard hats and orange vests raise their arms in triumph, zero text.",
+      "flowPrompt": "Dramatic slow-motion push-in as a colossal circular Tunnel Boring Machine cutterhead bursts cleanly through the final fractured granite rock wall into a floodlit underground cavern while swirling rock dust catches bright spotlights.",
+      "shotImage": "shots/ep004/09_beat-09_final-breakthrough.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "8 CM LASER PRECISION",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "8 CM",
+        "label": "Error Across 30 KM Of Granite"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Excavated Rock Mass (Million Tons)",
+        "items": [
+          {
+            "label": "Great Pyramid of Giza",
+            "value": 5.8,
+            "unit": "M t",
+            "highlight": false
+          },
+          {
+            "label": "Channel Tunnel Spoil",
+            "value": 16.0,
+            "unit": "M t",
+            "highlight": false
+          },
+          {
+            "label": "Gotthard Base Tunnel",
+            "value": 28.2,
+            "unit": "M t",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-10",
+      "label": "176 Escape Passages & Two Underground Rescue Stations",
+      "chapterTitle": "CHAPTER 6 // SAFETY UNDER 2 KILOMETERS OF ROCK",
+      "durationSec": 22,
+      "narration": "What happens if a fire breaks out thirty kilometers inside solid rock? Instead of one wide two-track tunnel, Gotthard uses two completely separate single-track tubes linked every three hundred twenty-five meters by one hundred seventy-six pressurized steel cross-passages. If an emergency ever strikes one tube, passengers step through blast doors into the fresh-air opposite tunnel or evacuate via two massive underground rescue stations.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 crisp brightly illuminated modern underground interior view inside the finished Gotthard Base Tunnel showing smooth curved white-gray concrete walls, sleek embedded slab railway track, glowing green emergency walkway lighting along the side curb, and a heavy pressurized stainless-steel cross-passage rescue door recessed neatly into the curved tunnel wall, zero text.",
+      "flowPrompt": "Smooth steady forward gimbal glide down the brightly illuminated curved concrete interior of the finished Swiss railway tunnel showing gleaming embedded steel rails, glowing green emergency walkway strips, and pressurized steel cross-passage doors.",
+      "shotImage": "shots/ep004/10_beat-10_safety-cross-passage.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "176 PRESSURIZED ESCAPES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "176",
+        "label": "Pressurized Cross-Passages"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-11",
+      "label": "Ballastless Slab Track Built For 100 Years At 250 KM/H",
+      "chapterTitle": "CHAPTER 6 // SAFETY UNDER 2 KILOMETERS OF ROCK",
+      "durationSec": 21,
+      "narration": "At two hundred fifty kilometers per hour, ordinary loose gravel rail beds would scatter stones and demand constant maintenance closures. Instead, engineers laid two hundred ninety kilometers of ultra-precise ballastless concrete slab track with rubber-booted sleepers that lock every rail to sub-millimeter tolerances, while twin waterproof membrane linings channel warm mountain seepage safely away for a full century.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dynamic high-speed motion-crisp view inside the finished concrete Gotthard railway tunnel as a sleek gleaming white-and-red Swiss Tilting high-speed passenger train glides effortlessly along immaculate precision slab concrete rails illuminated by continuous warm-white overhead LED safety strips, crisp sharp reflections, zero text.",
+      "flowPrompt": "Dynamic smooth low-angle tracking shot gliding ahead of a sleek red-and-white Swiss high-speed bullet train streaking effortlessly down immaculate concrete slab tracks inside the brilliantly illuminated curved tunnel.",
+      "shotImage": "shots/ep004/11_beat-11_highspeed-slab-track.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "250 KM/H SLAB TRACK",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "250 KM/H",
+        "label": "Flat Bullet Train Cruise Speed"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-12",
+      "label": "Conclusion: Turning Europe's Tallest Wall Into A 20-Minute Sprint",
+      "chapterTitle": "CONCLUSION // ENGINEERING THE IMPOSSIBLE",
+      "durationSec": 21,
+      "narration": "By combining yielding steel arches, geothermal cooling plants, zero-waste rock recycling, and eight-centimeter laser alignment across fifty-seven kilometers of solid Alps, Switzerland flattened one of Earth's toughest mountain barriers into a smooth twenty-minute bullet ride. Every single day, hundreds of clean electric trains now glide effortlessly beneath the peaks. Subscribe to MegaBuild Lab to uncover the next impossible structure on Earth.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking golden-hour sunset aerial panorama over the Swiss Alps showing dramatic sunlit snow-capped alpine peaks glowing warm amber against a deep cobalt sky as a sleek illuminated red-and-white Swiss high-speed train glides gracefully along a clean modern railway line emerging from the mountain valley below, vivid cinematic lighting, zero text.",
+      "flowPrompt": "Majestic slow aerial pull-back at golden sunset over glowing snow-capped Swiss Alpine peaks as an illuminated high-speed train glides smoothly out of the mountain valley railway portal across lush green alpine terrain.",
+      "shotImage": "shots/ep004/12_beat-12_alps-sunset-finale.jpg",
+      "flowVideo": null,
+      "flowDurationSec": null,
+      "inventionTerm": "20-MIN ALPS CROSSING",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "20 MIN",
+        "label": "Full 57 KM Alps Transit Time"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    }
+  ]
+}

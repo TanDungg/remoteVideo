@@ -1,0 +1,29 @@
+{
+  "channel": "MegaBuild Lab",
+  "tagline": "How impossible megaprojects, machines, and modern engineering really work.",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "aspectRatio": "16:9",
+  "storageRoot": "D:\\Làm Youtube\\MegaBuild Lab",
+  "colors": {
+    "skyTop": "#38BDF8",
+    "skyBottom": "#BAE6FD",
+    "orangeShirt": "#F97316",
+    "hardHat": "#FACC15",
+    "kyleGreen": "#16A34A",
+    "kyleCap": "#EF4444",
+    "calloutBg": "rgba(15, 23, 42, 0.88)",
+    "alertBg": "#DC2626",
+    "captionWhite": "#FFFFFF",
+    "bgDark": "#060B18",
+    "accentCyan": "#0EA5E9",
+    "accentAmber": "#F59E0B",
+    "accentRed": "#EF4444"
+  },
+  "voice": {
+    "language": "en-US",
+    "elevenLabsVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "edgeVoice": "en-US-AndrewNeural"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "episodeId": "ep002",
+  "title": "How Japan Built a Giant Airport on the Ocean (And Why It's Slowly Sinking)",
+  "inventionName": "Kansai International Airport Artificial Ocean Islands",
+  "format": "documentary",
+  "renderMode": "flow",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "16:9",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "Hook: The Giant Airport Built On Open Ocean",
+      "chapterTitle": "INTRODUCTION // THE FLOATING AIRPORT",
+      "durationSec": 22,
+      "narration": "Five kilometers off the coast of Osaka, Japan carved an entire international airport straight out of open ocean, where jumbo jets touch down on two man-made islands built over eighteen meters of seawater. Yet underneath those concrete runways lies a terrifying geological secret: since opening day, the entire airport has already sunk more than eleven meters.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic dramatic wide 16:9 aerial photograph of Kansai International Airport artificial rectangular island surrounded by sparkling vibrant turquoise ocean in Osaka Bay, a sleek white widebody jumbo jet descending over bright runways beside the long silver-white ocean access bridge, crisp sunny morning light, zero text.",
+      "flowPrompt": "Sweeping cinematic aerial drone glide over a sunlit turquoise-ocean airport island as a white widebody jumbo jet smoothly descends toward the coastal runway while ocean swells shimmer around the long seawall perimeter, crisp documentary cinematography.",
+      "shotImage": "shots/ep002/01_beat-01_kansai-landing.jpg",
+      "flowVideo": "flow/ep002/01_beat-01.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "OFFSHORE OCEAN AIRPORT",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "5 KM",
+        "label": "Offshore In Osaka Bay"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-02",
+      "label": "Why Japan Had To Build Over Open Sea",
+      "chapterTitle": "CHAPTER 1 // WHY JAPAN BUILT ON WATER",
+      "durationSec": 22,
+      "narration": "By the late nineteen-eighties, Osaka's inland airport was completely trapped inside dense city neighborhoods with zero room to expand and strict nighttime noise curfews shutting down flights. To run twenty-four hours a day without rattling a single bedroom window, Japanese engineers took the boldest gamble in aviation history: build a brand-new airport far out at sea.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 daylight aerial shot of a commercial airliner flying low over densely packed colorful Japanese urban rooftops and suburban streets near Osaka with bright blue bay water stretching out on the far horizon, vivid natural daylight colors, zero text.",
+      "flowPrompt": "Smooth aerial tracking shot following a commercial passenger jet banking gently over tightly packed sunlit Japanese urban rooftops toward the bright blue open sea on the horizon, crisp natural colors.",
+      "shotImage": "shots/ep002/02_beat-02_osaka-city-bay.jpg",
+      "flowVideo": "flow/ep002/02_beat-02.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "24/7 ZERO-CURFEW HUB",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "24/7",
+        "label": "Zero-Curfew Ocean Operations"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Rock & Soil Volume Used (Million m3)",
+        "items": [
+          {
+            "label": "Great Pyramid of Giza",
+            "value": 2.6,
+            "unit": "M m3",
+            "highlight": false
+          },
+          {
+            "label": "Kansai Island 1 Fill",
+            "value": 180,
+            "unit": "M m3",
+            "highlight": false
+          },
+          {
+            "label": "Both Kansai Islands Total",
+            "value": 430,
+            "unit": "M m3",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-03",
+      "label": "The Soft Alluvial Clay Seabed Trap",
+      "chapterTitle": "CHAPTER 1 // WHY JAPAN BUILT ON WATER",
+      "durationSec": 22,
+      "narration": "Before dumping a single boulder into Osaka Bay, geological core samples revealed an engineer's worst nightmare beneath the seabed. Sitting right under eighteen meters of seawater was a twenty-meter-thick blanket of waterlogged alluvial clay, soft as toothpaste, stacked directly above hundreds of meters of compressible mud layers that squeeze down like a wet sponge under heavy loads.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 clean geological ocean cross-section illustration showing sunlit blue-turquoise seawater above a thick soft grey-brown waterlogged marine clay layer resting over deep layered Pleistocene mud strata beneath the bay floor, bright scientific lighting, zero text.",
+      "flowPrompt": "Slow steady underwater camera glide across a crystal-clear geological cross-section revealing shimmering sunlit ocean waves over soft shifting marine clay and deep layered seabed strata.",
+      "shotImage": "shots/ep002/03_beat-03_seabed-clay.jpg",
+      "flowVideo": "flow/ep002/03_beat-03.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "WATERLOGGED CLAY BED",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "20 M",
+        "label": "Soft Alluvial Seabed Clay"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-04",
+      "label": "One Million Vertical Sand Drains",
+      "chapterTitle": "CHAPTER 2 // HARDENING THE OCEAN FLOOR",
+      "durationSec": 22,
+      "narration": "How do you harden twenty meters of ocean mud before piling a mountain of rock on top? Engineers mobilized specialized barges to punch over one million vertical sand-filled columns straight into the soft seabed clay, spaced just two meters apart. As rock weight pressed downward, trapped pore water escaped upward through those sand wicks, accelerating decades of settling into just a few years.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 offshore marine construction scene showing bright yellow-and-red specialized Japanese sand-drain piling barges with tall vertical steel drilling towers operating across vivid blue Osaka Bay seawater under bright sunny skies, vivid colors, zero text.",
+      "flowPrompt": "Smooth wide maritime aerial pan across tall yellow offshore sand-drain piling barges anchored in sparkling blue bay waters with vertical steel towers slowly driving sand columns into the seabed.",
+      "shotImage": "shots/ep002/04_beat-04_sand-drain-barges.jpg",
+      "flowVideo": "flow/ep002/04_beat-04.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "SAND DRAIN WICK PILES",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "1.0 M+",
+        "label": "Vertical Sand Drain Piles"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-05",
+      "label": "Three Entire Mountains Dumped Into The Sea",
+      "chapterTitle": "CHAPTER 2 // HARDENING THE OCEAN FLOOR",
+      "durationSec": 22,
+      "narration": "Next came one of the largest earthmoving operations on Earth: eighty massive barges ran nonstop around the clock, flattening three entire coastal mountains and dumping one hundred eighty million cubic meters of crushed rock into a steel-walled ocean enclosure. After five relentless years of nonstop dumping, a rectangular island four kilometers long finally rose above the turquoise waves of Osaka Bay.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 aerial engineering view of dozens of colorful hopper barges unloading mountains of golden-brown crushed rock and gravel inside a massive rectangular seawall enclosure rising out of deep cobalt-blue sunlit seawater, bright excavators and yellow dump trucks on newly reclaimed land, vivid daylight, zero text.",
+      "flowPrompt": "Sweeping elevated documentary tracking shot gliding over dozens of marine barges and bright yellow excavators dumping crushed mountain rock inside a giant rectangular ocean reclamation seawall under clear sunlight.",
+      "shotImage": "shots/ep002/05_beat-05_rock-reclamation.jpg",
+      "flowVideo": "flow/ep002/05_beat-05.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "3 MOUNTAINS RECLAIMED",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "180 M m3",
+        "label": "Crushed Mountain Rock Used"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-06",
+      "label": "The 1.7 KM Terminal Built On Steel Columns",
+      "chapterTitle": "CHAPTER 3 // THE ADJUSTABLE TERMINAL",
+      "durationSec": 22,
+      "narration": "Even after draining the upper clay, engineers knew deep lower mud strata would keep compacting unevenly for decades, meaning an ordinary rigid building would snap in half like dry pasta. Architect Renzo Piano and Japanese structural engineers solved it by resting the entire one-point-seven-kilometer terminal building on nine hundred colossal steel columns, each equipped with its own built-in hydraulic jack slot.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 architectural exterior view of the sleek curved silver-metallic wave-shaped Kansai International Airport passenger terminal stretching dramatically alongside jetliners parked at sunlit gates with vivid blue ocean visible behind the runway, crisp commercial photography, zero text.",
+      "flowPrompt": "Graceful slow aerial tracking shot gliding alongside the sweeping curved silver metallic roof of the massive 1.7-kilometer airport terminal with parked widebody jets and shimmering blue ocean beyond.",
+      "shotImage": "shots/ep002/06_beat-06_curved-terminal.jpg",
+      "flowVideo": "flow/ep002/06_beat-06.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "900 JACK-READY COLUMNS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "900",
+        "label": "Adjustable Steel Columns"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-07",
+      "label": "Lifting A Giant Airport Millimeter By Millimeter",
+      "chapterTitle": "CHAPTER 3 // THE ADJUSTABLE TERMINAL",
+      "durationSec": 23,
+      "narration": "Whenever laser sensors detect one corner of the terminal sinking faster than its neighbors, maintenance crews descend beneath the basement floor and fire up synchronized hydraulic jacks. They literally lift massive structural columns off the foundation just millimeters at a time, slide thick custom steel spacer plates underneath, and keep the world's longest airport terminal razor-level while the entire island sinks beneath it.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 bright industrial engineering close-up inside a spotless illuminated airport basement foundation chamber showing massive brushed-steel structural column base lifted slightly by bright yellow heavy hydraulic jacks with thick stacked steel shim plates ready underneath, sharp commercial lighting, zero text.",
+      "flowPrompt": "Smooth tight industrial camera slide across bright yellow hydraulic jacks braced tightly beside a colossal steel structural column base and precision steel spacer plates inside a clean well-lit foundation hall.",
+      "shotImage": "shots/ep002/07_beat-07_hydraulic-jacks.jpg",
+      "flowVideo": "flow/ep002/07_beat-07.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "HYDRAULIC SHIM LIFTING",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "11.5 M",
+        "label": "Total Island Sinking Since 1994"
+      },
+      "diagramType": "pressure-depth",
+      "diagramData": {
+        "title": "Kansai Island 1 Sinking Over Time",
+        "items": [
+          {
+            "label": "1994 Opening Day",
+            "value": 8.2,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "2000 (6 Years Later)",
+            "value": 10.5,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Today (30+ Years Later)",
+            "value": 11.5,
+            "unit": "m",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-08",
+      "label": "Surviving The 1995 Kobe Earthquake Unscathed",
+      "chapterTitle": "CHAPTER 4 // EXTREME DISASTER TESTS",
+      "durationSec": 22,
+      "narration": "Just four months after opening in nineteen ninety-four, the catastrophic magnitude six-point-nine Great Hanshin earthquake tore straight through nearby Kobe, collapsing elevated highways and shattering buildings across the bay. Kansai Airport sat just twenty kilometers from the epicenter, yet thanks to its shock-absorbing crushed-rock cushion and flexible base joints, not a single window pane cracked and runways stayed completely operational.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic architectural interior view of Kansai Airport's soaring sunlit glass-and-curved-steel concourse terminal hall completely spotless and intact with gleaming floor reflections and parked airliners visible outside through towering panoramic glass walls, vivid bright lighting, zero text.",
+      "flowPrompt": "Smooth steady interior gimbal glide through the soaring sunlit curved-steel and panoramic glass concourse of a modern international airport terminal with gleaming floors and jets outside.",
+      "shotImage": "shots/ep002/08_beat-08_glass-concourse.jpg",
+      "flowVideo": "flow/ep002/08_beat-08.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "SEISMIC ROCK CUSHION",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "6.9 M",
+        "label": "1995 Quake Survived Intact"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-09",
+      "label": "Super Typhoon Jebi's Storm Surge Wake-Up Call",
+      "chapterTitle": "CHAPTER 4 // EXTREME DISASTER TESTS",
+      "durationSec": 22,
+      "narration": "Earthquakes couldn't break Kansai, but twenty-four years later nature exposed the island's hidden vulnerability. Because Island One had sunk several meters lower than early engineers originally predicted, Super Typhoon Jebi's record storm surge in twenty eighteen roared straight over the concrete seawall, flooding runway A in deep seawater and slamming a runaway fuel tanker straight into the only access bridge.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 dramatic storm scene of massive foaming typhoon ocean waves crashing fiercely over a concrete coastal airport seawall with wind-whipped spray flooding across the dark wet tarmac runway edge under brooding storm clouds and wind-swept rain, high cinematic contrast, zero text.",
+      "flowPrompt": "Dramatic dynamic telephoto shot of colossal foamy typhoon waves surging violently over a coastal concrete seawall and splashing sheets of ocean spray across a storm-swept airport runway edge.",
+      "shotImage": "shots/ep002/09_beat-09_typhoon-waves.jpg",
+      "flowVideo": "flow/ep002/09_beat-09.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "2018 STORM SURGE BREACH",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "3.3 M",
+        "label": "Typhoon Jebi Storm Surge"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-10",
+      "label": "Raising The Perimeter Fortress Seawall",
+      "chapterTitle": "CHAPTER 5 // FORTIFYING AGAINST THE SEA",
+      "durationSec": 22,
+      "narration": "Refusing to surrender a twenty-billion-dollar global aviation hub to rising tides, engineers launched an urgent multi-year fortification program surrounding the entire perimeter. Crews raised concrete seawalls by up to two-point-seven meters, stacked tens of thousands of interlocking wave-dissipating concrete tetrapods around vulnerable corners, and elevated critical underground power stations far above peak storm-surge height.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 sunlit coastal engineering photograph showing a towering newly reinforced bright white concrete airport seawall armored along the turquoise ocean edge by thousands of giant interlocking concrete tetrapod wave breakers with bright yellow cranes working in clear sunshine, vivid colors, zero text.",
+      "flowPrompt": "Crisp sweeping aerial drone flight tracing along a towering newly raised concrete ocean seawall lined with thousands of interlocking concrete tetrapod armor blocks beside vibrant turquoise bay water.",
+      "shotImage": "shots/ep002/10_beat-10_fortress-seawall.jpg",
+      "flowVideo": "flow/ep002/10_beat-10.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "+2.7 M SEAWALL ARMOR",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "+2.7 M",
+        "label": "Seawall Height Reinforcement"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-11",
+      "label": "Island Two & Slowing The Sinking Curve",
+      "chapterTitle": "CHAPTER 5 // FORTIFYING AGAINST THE SEA",
+      "durationSec": 22,
+      "narration": "When Japan built the second offshore island in deeper water to add a four-thousand-meter runway, it sank even faster—over seventeen meters from initial seabed elevation—yet engineering data reveals a hopeful curve. Because most water has finally squeezed out of the upper clay, sinking on Island One has slowed dramatically from fifty centimeters per year in nineteen ninety-four down to just six centimeters per year today.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 high-altitude sunny panorama showing both massive rectangular Kansai International Airport artificial islands side by side in radiant blue Osaka Bay, connected by taxiway bridges with white airplanes rolling smoothly along dual parallel runways, crystal-clear vivid colors, zero text.",
+      "flowPrompt": "Majestic high-altitude slow aerial pan revealing both colossal twin artificial airport islands side by side in sparkling blue ocean water as sleek passenger jets taxi across sunlit dual runways.",
+      "shotImage": "shots/ep002/11_beat-11_twin-islands.jpg",
+      "flowVideo": "flow/ep002/11_beat-11.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "STABILIZING SINK CURVE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "6 CM/YR",
+        "label": "Slowed Down From 50 cm/yr"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Island 1 Annual Sinking Rate",
+        "items": [
+          {
+            "label": "1994 Opening Year",
+            "value": 50,
+            "unit": "cm/yr",
+            "highlight": false
+          },
+          {
+            "label": "2004 (10 Years In)",
+            "value": 14,
+            "unit": "cm/yr",
+            "highlight": false
+          },
+          {
+            "label": "Today (Stabilizing)",
+            "value": 6,
+            "unit": "cm/yr",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-12",
+      "label": "Conclusion: Fighting Geology Every Single Day",
+      "chapterTitle": "CONCLUSION // ENGINEERING VS. GEOLOGY",
+      "durationSec": 22,
+      "narration": "Every single day, tens of thousands of travelers roll smoothly down Kansai's runways without realizing an entire army of sensors, seawalls, and hydraulic steel shims is quietly fighting gravity and ocean clay beneath their wheels. Building on the ocean was never a one-time victory; it is an ongoing engineering masterpiece. Subscribe to MegaBuild Lab to uncover the next impossible structure on Earth.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 breathtaking golden-hour sunset aerial panorama of Kansai International Airport's twin illuminated artificial islands glowing warmly in calm turquoise-and-gold Osaka Bay as a widebody passenger jet climbs gracefully off the glowing runway into orange-pink sunset skies, zero text.",
+      "flowPrompt": "Majestic slow aerial pull-back at golden sunset as an illuminated passenger jet lifts gracefully off the glowing offshore ocean runway across calm turquoise-and-amber bay waters toward the glowing horizon.",
+      "shotImage": "shots/ep002/12_beat-12_sunset-takeoff.jpg",
+      "flowVideo": "flow/ep002/12_beat-12.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "$20 BILLION OCEAN HUB",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "$20 B",
+        "label": "World's Boldest Ocean Airport"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    }
+  ]
+}

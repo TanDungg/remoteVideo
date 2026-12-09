@@ -1,0 +1,381 @@
+{
+  "episodeId": "ep001",
+  "title": "How China Built a 55 KM Highway Under the Ocean (And Why Water Pressure Doesn't Crush It)",
+  "inventionName": "Hong Kong-Zhuhai-Macau Immersed Sea Tunnel",
+  "format": "documentary",
+  "renderMode": "flow",
+  "flowModel": "Omni 1.2 Flash",
+  "aspectRatio": "16:9",
+  "beats": [
+    {
+      "id": "beat-01",
+      "label": "Hook: The Impossible Ocean Highway",
+      "chapterTitle": "INTRODUCTION // THE 55 KM CHALLENGE",
+      "durationSec": 50,
+      "narration": "Connecting Hong Kong, Zhuhai, and Macau across the Pearl River Estuary meant crossing fifty-five kilometers of storm-tossed open ocean, typhoon winds, and one of the busiest shipping lanes on Earth. Drivers plunge forty-eight meters below cargo ships through a six-lane concrete highway resting straight on the seabed, where every square meter faces crushing hydrostatic pressure.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic dramatic wide 16:9 architectural visualization of a colossal six-lane highway descending cleanly through an artificial island gateway straight down into deep turquoise ocean water with massive container ships sailing above, crisp morning sunbeams, vibrant blue sea, zero text.",
+      "flowPrompt": "Smooth aerial drone push-in over the sunlit artificial island gateway descending toward the crystal-blue sea tunnel entrance as colorful cars drive down into the ocean portal while a huge container ship glides across the horizon, vibrant documentary cinematography.",
+      "shotImage": "shots/ep001/01_beat-01.jpg",
+      "flowVideo": "flow/ep001/01_beat-01.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "55 KM SEA CROSSING",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "55 KM",
+        "label": "Total Open-Sea Crossing"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-02",
+      "label": "Why A Bridge Was Forbidden In The Middle",
+      "chapterTitle": "CHAPTER 1 // THE AIRPORT HEIGHT TRAP",
+      "durationSec": 50,
+      "narration": "Building a continuous suspension bridge was actually engineers' first instinct, until aviation radar engineers drew a strict red ceiling straight across the middle of the Pearl River Delta. Because Hong Kong International Airport sits immediately adjacent to the Lingdingyang shipping channel, tall bridge pylons capable of clearing four-thousand-container cargo vessels would violate flight approach safety zones.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 maritime scene showing a commercial widebody passenger jet climbing low over an open shipping channel crowded with tall red and blue cargo ships near Hong Kong bay under bright daylight, vibrant saturated colors, zero text.",
+      "flowPrompt": "Clean wide documentary shot as a commercial airliner banks smoothly overhead above tall ocean container vessels cruising across sunlit blue water, realistic smooth camera pan.",
+      "shotImage": "shots/ep001/02_beat-02.jpg",
+      "flowVideo": "flow/ep001/02_beat-02.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "FLIGHT CORRIDOR LIMIT",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "4,000+",
+        "label": "Vessels Passing Daily"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Structure Height vs. Flight Ceiling",
+        "items": [
+          {
+            "label": "Cable-Stayed Pylon Required",
+            "value": 210,
+            "unit": "m",
+            "highlight": false
+          },
+          {
+            "label": "Max Airport Clearance Limit",
+            "value": 88,
+            "unit": "m",
+            "highlight": true
+          },
+          {
+            "label": "Submerged Artificial Island",
+            "value": 12,
+            "unit": "m",
+            "highlight": false
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-03",
+      "label": "Why Not Bore Through Bedrock",
+      "chapterTitle": "CHAPTER 1 // THE AIRPORT HEIGHT TRAP",
+      "durationSec": 48,
+      "narration": "Normally, when bridges are banned, engineers drill a deep bored tunnel straight through solid granite bedrock underneath the seafloor. Here, however, the estuary floor is capped by thirty meters of treacherous soft marine mud and water-saturated silt that collapses boring shields and skyrockets excavation costs.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 geological cutaway illustration showing ocean waves above a soft muddy grey-brown marine silt layer lying over deep fractured bedrock beneath the seabed, bright clean scientific lighting, zero text.",
+      "flowPrompt": "Slow steady camera glide past an underwater geotechnical core visualization revealing soft shifting marine mud above deep solid rock beneath sunlit coastal waters.",
+      "shotImage": "shots/ep001/03_beat-03.jpg",
+      "flowVideo": "flow/ep001/03_beat-03.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "IMMERSED TUBE SOLUTION",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "30 M",
+        "label": "Unstable Marine Silt Layer"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-04",
+      "label": "Cast 80,000-Ton Concrete Tubes On Land",
+      "chapterTitle": "CHAPTER 2 // BUILDING GIGANTIC FLOATING BLOCKS",
+      "durationSec": 52,
+      "narration": "Instead of digging blindly beneath unstable seabed mud, engineers pivoted to the immersed tube technique: pre-casting thirty-three hollow double-bore reinforced concrete segments inside a dry dock like aircraft carriers. Each massive rectangular box stretches one hundred eighty meters long and weighs nearly eighty thousand metric tons, heavier than an entire naval cruiser.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 aerial photograph of an enormous sunny coastal dry dock containing giant twin-tube concrete tunnel segments sealed with temporary bulkheads, bright yellow gantry cranes towering alongside cobalt blue seawater, vivid commercial colors, zero text.",
+      "flowPrompt": "Sweeping aerial documentary reveal over massive concrete tunnel segments resting inside a sunlit coastal dry dock beside towering yellow shipyard cranes and blue bay waters.",
+      "shotImage": "shots/ep001/04_beat-04.jpg",
+      "flowVideo": "flow/ep001/04_beat-04.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "80,000-TON PREFAB SEGMENTS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "80,000 T",
+        "label": "Per Concrete Tunnel Segment"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Single Tunnel Segment Weight Comparison",
+        "items": [
+          {
+            "label": "Eiffel Tower Iron Frame",
+            "value": 10100,
+            "unit": "t",
+            "highlight": false
+          },
+          {
+            "label": "RMS Titanic Displacement",
+            "value": 52310,
+            "unit": "t",
+            "highlight": false
+          },
+          {
+            "label": "1 Tunnel Segment",
+            "value": 80000,
+            "unit": "t",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-05",
+      "label": "Archimedes Buoyancy Floats Concrete",
+      "chapterTitle": "CHAPTER 2 // BUILDING GIGANTIC FLOATING BLOCKS",
+      "durationSec": 48,
+      "narration": "How do you move an eighty-thousand-ton block of solid concrete twenty kilometers out to sea without snapping every crane cable on Earth? Engineers bolt watertight steel bulkheads across both ends, flood the dry dock, and trap massive chambers of air inside so the hollow concrete giant naturally floats upright like an ice cube.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 ocean tugboat operation pulling a colossal partially submerged hollow concrete tunnel segment sealed by bright blue steel bulkheads across sunlit ocean water accompanied by four yellow marine tugboats, vivid colors, zero text.",
+      "flowPrompt": "Steady maritime wide tracking shot as yellow tugboats tow a gigantic steel-capped concrete tunnel segment smoothly across open sparkling blue sea.",
+      "shotImage": "shots/ep001/05_beat-05.jpg",
+      "flowVideo": "flow/ep001/05_beat-05.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "POSITIVE BUOYANCY TOW",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "33 UNITS",
+        "label": "Floated & Positioned At Sea"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-06",
+      "label": "Precision Sinking Into Dredged Trench",
+      "chapterTitle": "CHAPTER 3 // SURGICAL SEABED INSTALLATION",
+      "durationSec": 52,
+      "narration": "Once aligned directly over a flat gravel bed dredged forty meters beneath passing ships, ballast tanks inside the segment gradually pump in seawater until the tube loses buoyancy and sinks millimeter by millimeter. Twin catamaran jack-up pontoons and acoustic sonar guide the giant concrete box onto the seabed within fifteen millimeters of GPS perfection.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 offshore engineering vista of twin specialized red-and-yellow installation pontoons hovering steadily in calm ocean water lowering a colossal concrete tunnel segment down beneath the turquoise sea surface, bright sunlight, zero text.",
+      "flowPrompt": "Slow controlled aerial shot panning around massive twin yellow offshore lowering rigs holding thick steel tension cables descending vertically into crisp blue water.",
+      "shotImage": "shots/ep001/06_beat-06.jpg",
+      "flowVideo": "flow/ep001/06_beat-06.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "±15 MM ACCURACY",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "±15 MM",
+        "label": "Underwater Placement Tolerance"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-07",
+      "label": "Water Pressure Physics At 48 Meters",
+      "chapterTitle": "CHAPTER 4 // DEFYING CRUSHING HYDROSTATIC FORCE",
+      "durationSec": 52,
+      "narration": "At forty-eight meters below the surface, every single square meter of tunnel roof and sidewall absorbs roughly four point eight atmospheres—over forty-eight metric tons of relentless downward and inward water weight. Why doesn't the concrete shatter? High-density C45 waterproof concrete combined with densely woven rebar ribs channels external sea pressure into pure axial compression across arched wall haunches.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 underwater cross-section visualization showing a sleek twin-bore concrete highway tunnel resting cleanly on a leveled gravel bed deep beneath clear blue sunlit ocean water with dramatic volumetric light rays pouring from above, zero text.",
+      "flowPrompt": "Clean slow underwater push-in past clear sunlit sea currents gliding over a massive smooth concrete twin-tube highway resting deep on a flat gravel trench.",
+      "shotImage": "shots/ep001/07_beat-07.jpg",
+      "flowVideo": "flow/ep001/07_beat-07.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "HYDROSTATIC COMPRESSION",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "480 KPA",
+        "label": "Peak Seabed Water Pressure"
+      },
+      "diagramType": "pressure-depth",
+      "diagramData": {
+        "title": "Water Pressure By Sea Depth",
+        "items": [
+          {
+            "label": "10m Depth (2 atm)",
+            "value": 100,
+            "unit": "kPa",
+            "highlight": false
+          },
+          {
+            "label": "25m Depth (3.5 atm)",
+            "value": 250,
+            "unit": "kPa",
+            "highlight": false
+          },
+          {
+            "label": "48m Tunnel Floor (5.8 atm)",
+            "value": 480,
+            "unit": "kPa",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-08",
+      "label": "The Rubber GINA Seal Miracle",
+      "chapterTitle": "CHAPTER 4 // DEFYING CRUSHING HYDROSTATIC FORCE",
+      "durationSec": 52,
+      "narration": "Joining thirty-three concrete blocks underwater without a single drop leaking inside uses a brilliant physics trick called the GINA rubber gasket. Hydraulic jacks briefly pull the fresh segment tightly against its neighbor so a nose-shaped elastomer gasket kisses steel, and then engineers drain the small pocket of trapped seawater between the two bulkheads.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 industrial close-up inside a bright spotless tunnel joint chamber showing heavy black industrial elastomer GINA rubber gasket compressing tightly against brushed steel flange plates with hydraulic pistons, sharp lighting, zero text.",
+      "flowPrompt": "Smooth tight industrial camera slide across shiny hydraulic steel pistons compressing a thick black rubber GINA gasket tightly against a gleaming steel tunnel bulkhead seam.",
+      "shotImage": "shots/ep001/08_beat-08.jpg",
+      "flowVideo": "flow/ep001/08_beat-08.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "GINA HYDRAULIC SEAL",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "4,000 T",
+        "label": "Water-Driven Compression Force"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "whoosh",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-09",
+      "label": "Ocean Pressure Locks Its Own Door",
+      "chapterTitle": "CHAPTER 4 // DEFYING CRUSHING HYDROSTATIC FORCE",
+      "durationSec": 48,
+      "narration": "The instant that tiny gap drops to atmospheric air pressure, the entire Pacific Ocean behind the opposite bulkhead suddenly slams forward with more than four thousand metric tons of natural force. In effect, engineers weaponized the exact crushing water pressure trying to destroy the tunnel and forced it to weld every underwater rubber joint bone-dry for one hundred twenty years.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 interior shot of a sleek brightly lit spotless three-lane underwater highway tunnel with smooth concrete ceiling arches, LED strip lighting, and crisp white lane stripes stretching into infinity, dry spotless asphalt, zero text.",
+      "flowPrompt": "Ultra-smooth forward gimbal glide through a brightly illuminated dry modern six-lane undersea highway tunnel with glowing LED strips overhead and crisp traffic flowing smoothly.",
+      "shotImage": "shots/ep001/09_beat-09.jpg",
+      "flowVideo": "flow/ep001/09_beat-09.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "120-YEAR DESIGN LIFE",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "120 YRS",
+        "label": "Zero-Leak Operational Lifespan"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "ding",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-10",
+      "label": "Two Artificial Islands Built In 219 Days",
+      "chapterTitle": "CHAPTER 5 // ARTIFICIAL ISLANDS IN TYPHOON SEAS",
+      "durationSec": 50,
+      "narration": "Where bridges suddenly dive beneath the waves, engineers raised two oval artificial islands straight out of deep muddy waters without dredging for years. One hundred twenty giant circular steel caissons—each as wide as a basketball court—were vibrated directly through soft silt into bedrock within just two hundred nineteen days, forming instant hurricane-proof seawalls.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 aerial photograph of an iconic oval emerald-and-sand artificial highway island sitting in vibrant deep blue ocean waters where a multi-lane white bridge seamlessly plunges into a monumental curved tunnel portal under clear sunny skies, zero text.",
+      "flowPrompt": "Dramatic sweeping helicopter reveal circling over an oval artificial ocean island where white highway bridge lanes curve gracefully downward into the underwater sea tunnel mouth.",
+      "shotImage": "shots/ep001/10_beat-10.jpg",
+      "flowVideo": "flow/ep001/10_beat-10.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "STEEL CAISSON ISLANDS",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "219 DAYS",
+        "label": "Two Islands Formed Above Sea"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "page-turn",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-11",
+      "label": "Survived Category 5 Super Typhoon Mangkhut",
+      "chapterTitle": "CHAPTER 5 // ARTIFICIAL ISLANDS IN TYPHOON SEAS",
+      "durationSec": 48,
+      "narration": "Just before opening in 2018, Super Typhoon Mangkhut slammed directly across the estuary with gusts exceeding two hundred fifty kilometers per hour and towering coastal swells. Thanks to its aerodynamic box-girder bridge deck and rock-armored island breakwaters weighing hundreds of tons per dolosse concrete unit, the crossing emerged completely unscathed.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 cinematic shot of colossal ocean storm waves crashing dramatically against jagged concrete tetrapod armor blocks protecting a sleek white elevated ocean bridge highway against dramatic storm clouds, high contrast, zero text.",
+      "flowPrompt": "Dramatic dynamic telephoto shot of foamy blue ocean swells exploding harmlessly against massive interlocking concrete breakwater blocks defending an ocean bridge deck.",
+      "shotImage": "shots/ep001/11_beat-11.jpg",
+      "flowVideo": "flow/ep001/11_beat-11.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "300 KM/H WIND RATED",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "16 LEVEL",
+        "label": "Super Typhoon Wind Resistance"
+      },
+      "diagramType": "none",
+      "diagramData": null,
+      "sfx": "vine-boom",
+      "kyleGag": null
+    },
+    {
+      "id": "beat-12",
+      "label": "Conclusion: Turning Constraints Into Brilliance",
+      "chapterTitle": "CONCLUSION // ENGINEERING TRIUMPH",
+      "durationSec": 50,
+      "narration": "By cutting travel time from four exhausting hours around the bay down to forty-five minutes straight across open sea, the Hong Kong-Zhuhai-Macau crossing proved that impossible constraints don't stop great engineering—they invent better physics. Subscribe to explore how engineers conquer oceans, deserts, and extreme altitudes next.",
+      "sceneMode": "flow-media",
+      "imagePrompt": "Photorealistic wide 16:9 golden sunset aerial panorama of the sweeping 55-kilometer sea bridge curving cleanly into illuminated artificial islands across calm turquoise ocean water toward shimmering distant Hong Kong skyline, warm golden hour colors, zero text.",
+      "flowPrompt": "Majestic slow aerial pull-back at golden sunset showcasing cars cruising smoothly along the illuminated ocean bridge and descending into the glowing island tunnel mouth across tranquil seas.",
+      "shotImage": "shots/ep001/12_beat-12.jpg",
+      "flowVideo": "flow/ep001/12_beat-12.mp4",
+      "flowDurationSec": 15.04,
+      "inventionTerm": "4 HRS -> 45 MIN",
+      "calloutPills": [],
+      "measurementLine": null,
+      "statBadge": {
+        "value": "45 MIN",
+        "label": "Down From 4-Hour Bay Detour"
+      },
+      "diagramType": "comparison-bar",
+      "diagramData": {
+        "title": "Travel Time Across Pearl River Delta",
+        "items": [
+          {
+            "label": "Old Coastal Highway Detour",
+            "value": 240,
+            "unit": "min",
+            "highlight": false
+          },
+          {
+            "label": "HZMB Ocean Crossing",
+            "value": 45,
+            "unit": "min",
+            "highlight": true
+          }
+        ]
+      },
+      "sfx": "ding",
+      "kyleGag": null
+    }
+  ]
+}
